@@ -1,0 +1,306 @@
+{
+  "gameweek": 14,
+  "modelVersion": "1.4.6",
+  "final": false,
+  "generatedAt": "2026-12-06T19:15:27.023Z",
+  "snapshotHash": "11c73e0cd7844a42723dee596749beaade8aecbe7cd5c62479aea57007752313",
+  "actualsFetchedAt": "2026-12-06T19:15:27.023Z",
+  "actualsSource": "https://fantasy.premierleague.com/api/event/14/live/",
+  "actualsFinality": {
+    "fixtureCount": 10,
+    "started": 10,
+    "finished": 0,
+    "finishedProvisional": 10,
+    "ninetyMinutes": 10
+  },
+  "forecastProvenance": "predeadline-fallback",
+  "provenanceNote": "The final deadline capture was missed, so this report uses the latest saved GW14 checkpoint from before the deadline. The forecast fingerprint is 11c73e0cd7844a42723dee596749beaade8aecbe7cd5c62479aea57007752313. These points are provisional and will be checked again until FPL marks every fixture finished.",
+  "training": {
+    "trainedThroughGameweek": 13,
+    "targetGameweek": 14,
+    "updatedAt": "2026-12-05T04:42:26.916Z",
+    "source": "Official FPL live feed + 3 completed-season priors",
+    "method": "Walk-forward, minutes-weighted current-season blending",
+    "validation": "Historical walk-forward replay and archived Modelbook reports"
+  },
+  "overall": {
+    "count": 677,
+    "mae": 1.061,
+    "rmse": 2.181,
+    "bias": 0.356,
+    "within1": 72.7,
+    "within2": 85.8,
+    "within3": 90
+  },
+  "activeCohort": {
+    "count": 309,
+    "mae": 2.028,
+    "rmse": 3.173,
+    "bias": 1.077,
+    "within1": 49.2,
+    "within2": 70.6,
+    "within3": 78
+  },
+  "flatTwoBaseline": {
+    "count": 309,
+    "mae": 1.919,
+    "rmse": 3.136,
+    "bias": 0.961,
+    "within1": 69.3,
+    "within2": 76.7,
+    "within3": 81.6
+  },
+  "topPickResults": [
+    {
+      "count": 10,
+      "matchedPlayers": 10,
+      "fieldPlayers": 677,
+      "playersWithMinutes": 10,
+      "totalActual": 57,
+      "averageActual": 5.7,
+      "fieldAverageActual": 1.35,
+      "uplift": 4.35
+    },
+    {
+      "count": 20,
+      "matchedPlayers": 20,
+      "fieldPlayers": 677,
+      "playersWithMinutes": 20,
+      "totalActual": 85,
+      "averageActual": 4.25,
+      "fieldAverageActual": 1.35,
+      "uplift": 2.9
+    },
+    {
+      "count": 50,
+      "matchedPlayers": 50,
+      "fieldPlayers": 677,
+      "playersWithMinutes": 49,
+      "totalActual": 181,
+      "averageActual": 3.62,
+      "fieldAverageActual": 1.35,
+      "uplift": 2.27
+    }
+  ],
+  "topPickResultsNote": "This is selection signal from the frozen forecast pool, not a guaranteed squad result.",
+  "byPosition": {
+    "GKP": {
+      "count": 20,
+      "mae": 2.133,
+      "rmse": 3.148,
+      "bias": 1.451,
+      "within1": 50,
+      "within2": 70,
+      "within3": 75
+    },
+    "DEF": {
+      "count": 105,
+      "mae": 2.389,
+      "rmse": 3.427,
+      "bias": 1.396,
+      "within1": 44.8,
+      "within2": 61.9,
+      "within3": 69.5
+    },
+    "MID": {
+      "count": 153,
+      "mae": 1.745,
+      "rmse": 2.94,
+      "bias": 0.745,
+      "within1": 52.3,
+      "within2": 77.1,
+      "within3": 84.3
+    },
+    "FWD": {
+      "count": 31,
+      "mae": 2.138,
+      "rmse": 3.395,
+      "bias": 1.394,
+      "within1": 48.4,
+      "within2": 67.7,
+      "within3": 77.4
+    }
+  },
+  "largestMisses": [
+    {
+      "id": 159,
+      "name": "Caicedo",
+      "position": "MID",
+      "projected": 1.980486232518127,
+      "actual": 16,
+      "error": 14.019513767481874,
+      "absoluteError": 14.019513767481874,
+      "minutes": 90
+    },
+    {
+      "id": 534,
+      "name": "Hume",
+      "position": "DEF",
+      "projected": 1.9529773548116178,
+      "actual": 14,
+      "error": 12.047022645188383,
+      "absoluteError": 12.047022645188383,
+      "minutes": 90
+    },
+    {
+      "id": 426,
+      "name": "B.Fernandes",
+      "position": "MID",
+      "projected": 3.97498188728953,
+      "actual": 16,
+      "error": 12.02501811271047,
+      "absoluteError": 12.02501811271047,
+      "minutes": 90
+    },
+    {
+      "id": 223,
+      "name": "Mateta",
+      "position": "FWD",
+      "projected": 1.4693254674471115,
+      "actual": 13,
+      "error": 11.530674532552888,
+      "absoluteError": 11.530674532552888,
+      "minutes": 77
+    },
+    {
+      "id": 428,
+      "name": "Cunha",
+      "position": "MID",
+      "projected": 2.7923287327930764,
+      "actual": 14,
+      "error": 11.207671267206923,
+      "absoluteError": 11.207671267206923,
+      "minutes": 68
+    },
+    {
+      "id": 387,
+      "name": "O'Reilly",
+      "position": "DEF",
+      "projected": 1.4186895745760506,
+      "actual": 11,
+      "error": 9.581310425423949,
+      "absoluteError": 9.581310425423949,
+      "minutes": 76
+    },
+    {
+      "id": 211,
+      "name": "Yeremy",
+      "position": "MID",
+      "projected": 2.628663329494564,
+      "actual": 12,
+      "error": 9.371336670505436,
+      "absoluteError": 9.371336670505436,
+      "minutes": 76
+    },
+    {
+      "id": 631,
+      "name": "Mbaye",
+      "position": "MID",
+      "projected": 0.6649343448760919,
+      "actual": 10,
+      "error": 9.335065655123907,
+      "absoluteError": 9.335065655123907,
+      "minutes": 45
+    },
+    {
+      "id": 346,
+      "name": "Calvert-Lewin",
+      "position": "FWD",
+      "projected": 3.7893288034952133,
+      "actual": 13,
+      "error": 9.210671196504787,
+      "absoluteError": 9.210671196504787,
+      "minutes": 90
+    },
+    {
+      "id": 572,
+      "name": "Tzolakis",
+      "position": "GKP",
+      "projected": 2.5373146029298,
+      "actual": 11,
+      "error": 8.4626853970702,
+      "absoluteError": 8.4626853970702,
+      "minutes": 90
+    },
+    {
+      "id": 589,
+      "name": "Gourna-Douath",
+      "position": "MID",
+      "projected": 1.0285119893031056,
+      "actual": 9,
+      "error": 7.971488010696895,
+      "absoluteError": 7.971488010696895,
+      "minutes": 63
+    },
+    {
+      "id": 472,
+      "name": "Murillo",
+      "position": "DEF",
+      "projected": 3.052984385669569,
+      "actual": 11,
+      "error": 7.9470156143304305,
+      "absoluteError": 7.9470156143304305,
+      "minutes": 90
+    }
+  ],
+  "bestPredictions": [
+    {
+      "id": 411,
+      "name": "Haaland",
+      "position": "FWD",
+      "projected": 4.709177516245388,
+      "actual": 6,
+      "error": 1.2908224837546118,
+      "absoluteError": 1.2908224837546118,
+      "minutes": 90
+    },
+    {
+      "id": 334,
+      "name": "Muharemović",
+      "position": "DEF",
+      "projected": 3.365463297355488,
+      "actual": 4,
+      "error": 0.6345367026445121,
+      "absoluteError": 0.6345367026445121,
+      "minutes": 90
+    },
+    {
+      "id": 239,
+      "name": "Garner",
+      "position": "MID",
+      "projected": 3.0623150405460047,
+      "actual": 4,
+      "error": 0.9376849594539953,
+      "absoluteError": 0.9376849594539953,
+      "minutes": 90
+    },
+    {
+      "id": 43,
+      "name": "Tielemans",
+      "position": "MID",
+      "projected": 2.818852968698168,
+      "actual": 4,
+      "error": 1.181147031301832,
+      "absoluteError": 1.181147031301832,
+      "minutes": 90
+    },
+    {
+      "id": 412,
+      "name": "Lammens",
+      "position": "GKP",
+      "projected": 2.757248424373921,
+      "actual": 4,
+      "error": 1.242751575626079,
+      "absoluteError": 1.242751575626079,
+      "minutes": 90
+    }
+  ],
+  "bestPredictionsNote": "High-output players scoring at least 4 points where the pre-deadline forecast was within 1.5 points of the official result.",
+  "kickoffCapture": {
+    "captured": 9,
+    "total": 10,
+    "missingFixtures": [
+      137
+    ]
+  }
+}
