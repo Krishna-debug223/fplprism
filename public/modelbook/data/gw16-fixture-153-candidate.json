@@ -3,18 +3,18 @@
   "fixtureId": 153,
   "fixtureKickoffTime": "2026-12-19T12:30:00Z",
   "contentHashAlgorithm": "sha256",
-  "contentHash": "edbba45b8bd9e052e177574c607c30c8e32a6dbefccd8e5b17a0e53290e49a75",
+  "contentHash": "94998d0a954bfb8da80dd7dd5ad36c0951d309eefb8812ec637a377bb5c8411f",
   "snapshot": {
     "schemaVersion": 2,
     "gameweek": 16,
     "eventName": "Gameweek 16",
     "deadlineTime": "2026-12-19T11:00:00Z",
-    "generatedAt": "2026-12-17T13:50:02.036Z",
+    "generatedAt": "2026-12-17T18:46:26.105Z",
     "modelVersion": "1.4.6",
     "training": {
       "trainedThroughGameweek": 15,
       "targetGameweek": 16,
-      "updatedAt": "2026-12-17T13:50:02.036Z",
+      "updatedAt": "2026-12-17T18:46:26.105Z",
       "source": "Official FPL live feed + 3 completed-season priors",
       "method": "Walk-forward, minutes-weighted current-season blending",
       "validation": "Historical walk-forward replay and archived Modelbook reports"
@@ -226,7 +226,7 @@
       "deadlineTime": "2026-12-19T11:00:00Z",
       "scanWindowStart": "2026-12-19T10:00:00.000Z",
       "windowState": "scheduled",
-      "scannedAt": "2026-12-17T13:50:01.939Z",
+      "scannedAt": "2026-12-17T18:46:26.064Z",
       "source": "official-fpl-bootstrap",
       "alerts": [
         {
@@ -251,6 +251,18 @@
           "news": "Muscular injury - Expected back 30 Jan",
           "newsAdded": "2026-12-15T15:30:05.386794Z",
           "kickoffTime": "2026-12-19T17:30:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 295,
+          "playerName": "McBurnie",
+          "teamId": 11,
+          "team": "HUL",
+          "status": "i",
+          "chanceOfPlaying": 100,
+          "news": "Thigh injury - Unknown return date",
+          "newsAdded": "2026-12-14T21:30:06.231567Z",
+          "kickoffTime": "2026-12-19T15:00:00Z",
           "severity": "high"
         },
         {
@@ -287,6 +299,18 @@
           "news": "Hamstring injury - Expected back 16 Jan",
           "newsAdded": "2026-12-13T15:00:06.260755Z",
           "kickoffTime": "2026-12-20T14:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 170,
+          "playerName": "Emegha",
+          "teamId": 6,
+          "team": "CHE",
+          "status": "i",
+          "chanceOfPlaying": 100,
+          "news": "Hamstring injury - Unknown return date",
+          "newsAdded": "2026-12-12T18:00:05.679898Z",
+          "kickoffTime": "2026-12-21T20:00:00Z",
           "severity": "high"
         },
         {
@@ -342,9 +366,9 @@
           "playerName": "Larsson",
           "teamId": 10,
           "team": "FUL",
-          "status": "i",
+          "status": "d",
           "chanceOfPlaying": 0,
-          "news": "Muscular injury - Expected back 26 Dec",
+          "news": "Muscular injury - 75% chance of playing",
           "newsAdded": "2026-12-06T15:00:05.894880Z",
           "kickoffTime": "2026-12-19T15:00:00Z",
           "severity": "high"
@@ -642,9 +666,9 @@
           "playerName": "Smith Rowe",
           "teamId": 10,
           "team": "FUL",
-          "status": "i",
+          "status": "d",
           "chanceOfPlaying": 0,
-          "news": "Hip injury - Expected back 26 Dec",
+          "news": "Hip injury - 75% chance of playing",
           "newsAdded": "2026-11-20T11:30:05.541395Z",
           "kickoffTime": "2026-12-19T15:00:00Z",
           "severity": "high"
@@ -683,30 +707,6 @@
           "news": "Knee injury - Expected back 19 Dec",
           "newsAdded": "2026-11-16T19:00:05.204970Z",
           "kickoffTime": "2026-12-19T12:30:00Z",
-          "severity": "high"
-        },
-        {
-          "playerId": 544,
-          "playerName": "Xhaka",
-          "teamId": 20,
-          "team": "SUN",
-          "status": "i",
-          "chanceOfPlaying": 0,
-          "news": "Calf injury - Unknown return date",
-          "newsAdded": "2026-11-08T14:30:09.504002Z",
-          "kickoffTime": "2026-12-20T14:00:00Z",
-          "severity": "high"
-        },
-        {
-          "playerId": 573,
-          "playerName": "Sanchez",
-          "teamId": 3,
-          "team": "BOU",
-          "status": "i",
-          "chanceOfPlaying": 0,
-          "news": "Ankle injury - Unknown return date",
-          "newsAdded": "2026-11-05T21:30:08.441541Z",
-          "kickoffTime": "2026-12-19T15:00:00Z",
           "severity": "high"
         }
       ],
@@ -920,7 +920,7 @@
         "team": "BRE",
         "position": "MID",
         "price": 56,
-        "ownership": 3.4,
+        "ownership": 3.5,
         "status": "a",
         "fixture": "NEW (H)",
         "kickoffTime": "2026-12-19T12:30:00Z",
@@ -1256,7 +1256,7 @@
         "team": "BRE",
         "position": "MID",
         "price": 58,
-        "ownership": 7.3,
+        "ownership": 7.2,
         "status": "a",
         "fixture": "NEW (H)",
         "kickoffTime": "2026-12-19T12:30:00Z",
