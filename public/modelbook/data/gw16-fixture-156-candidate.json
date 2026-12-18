@@ -3,18 +3,18 @@
   "fixtureId": 156,
   "fixtureKickoffTime": "2026-12-19T15:00:00Z",
   "contentHashAlgorithm": "sha256",
-  "contentHash": "3d7f50843ba340d45902f64f6ece74be9dbddd10e930d97fcb77d34bc7c5df69",
+  "contentHash": "54708270fa6639b77777318267ee9eaa3f02045b0f9ff3c8a03bc16b63c82b0e",
   "snapshot": {
     "schemaVersion": 2,
     "gameweek": 16,
     "eventName": "Gameweek 16",
     "deadlineTime": "2026-12-19T11:00:00Z",
-    "generatedAt": "2026-12-17T18:46:26.367Z",
+    "generatedAt": "2026-12-18T01:46:26.930Z",
     "modelVersion": "1.4.6",
     "training": {
       "trainedThroughGameweek": 15,
       "targetGameweek": 16,
-      "updatedAt": "2026-12-17T18:46:26.367Z",
+      "updatedAt": "2026-12-18T01:46:26.930Z",
       "source": "Official FPL live feed + 3 completed-season priors",
       "method": "Walk-forward, minutes-weighted current-season blending",
       "validation": "Historical walk-forward replay and archived Modelbook reports"
@@ -226,9 +226,21 @@
       "deadlineTime": "2026-12-19T11:00:00Z",
       "scanWindowStart": "2026-12-19T10:00:00.000Z",
       "windowState": "scheduled",
-      "scannedAt": "2026-12-17T18:46:26.335Z",
+      "scannedAt": "2026-12-18T01:46:26.896Z",
       "source": "official-fpl-bootstrap",
       "alerts": [
+        {
+          "playerId": 282,
+          "playerName": "Giles",
+          "teamId": 11,
+          "team": "HUL",
+          "status": "i",
+          "chanceOfPlaying": 100,
+          "news": "Calf injury - Expected back 26 Dec",
+          "newsAdded": "2026-12-17T22:00:06.258956Z",
+          "kickoffTime": "2026-12-19T15:00:00Z",
+          "severity": "high"
+        },
         {
           "playerId": 673,
           "playerName": "Browne",
@@ -694,18 +706,6 @@
           "chanceOfPlaying": 0,
           "news": "Hamstring injury - Expected back 19 Dec",
           "newsAdded": "2026-11-17T11:00:05.107723Z",
-          "kickoffTime": "2026-12-19T12:30:00Z",
-          "severity": "high"
-        },
-        {
-          "playerId": 84,
-          "playerName": "Collins",
-          "teamId": 4,
-          "team": "BRE",
-          "status": "i",
-          "chanceOfPlaying": 0,
-          "news": "Knee injury - Expected back 19 Dec",
-          "newsAdded": "2026-11-16T19:00:05.204970Z",
           "kickoffTime": "2026-12-19T12:30:00Z",
           "severity": "high"
         }
@@ -2552,7 +2552,7 @@
         "team": "LEE",
         "position": "DEF",
         "price": 54,
-        "ownership": 13.5,
+        "ownership": 13.6,
         "status": "a",
         "fixture": "FUL (H)",
         "kickoffTime": "2026-12-19T15:00:00Z",
