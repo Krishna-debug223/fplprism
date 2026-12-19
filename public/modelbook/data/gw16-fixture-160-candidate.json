@@ -3,18 +3,18 @@
   "fixtureId": 160,
   "fixtureKickoffTime": "2026-12-20T14:00:00Z",
   "contentHashAlgorithm": "sha256",
-  "contentHash": "0786a003b4b3e65769d8e4244efe1478dd6d474bfacbfd19556aa62c736389ef",
+  "contentHash": "fba9d59897c5b2b6115855e2054ca03be97e827a11d19f761eff1efceff34e8e",
   "snapshot": {
     "schemaVersion": 2,
     "gameweek": 16,
     "eventName": "Gameweek 16",
     "deadlineTime": "2026-12-19T11:00:00Z",
-    "generatedAt": "2026-12-19T13:10:38.433Z",
+    "generatedAt": "2026-12-19T17:40:30.297Z",
     "modelVersion": "1.4.6",
     "training": {
       "trainedThroughGameweek": 15,
       "targetGameweek": 16,
-      "updatedAt": "2026-12-19T13:10:38.433Z",
+      "updatedAt": "2026-12-19T17:40:30.297Z",
       "source": "Official FPL live feed + 3 completed-season priors",
       "method": "Walk-forward, minutes-weighted current-season blending",
       "validation": "Historical walk-forward replay and archived Modelbook reports"
@@ -32,14 +32,14 @@
         "code": 2645347,
         "event": 16,
         "finished": false,
-        "finished_provisional": false,
+        "finished_provisional": true,
         "id": 153,
         "kickoff_time": "2026-12-19T12:30:00Z",
-        "minutes": 38,
+        "minutes": 90,
         "provisional_start_time": false,
         "started": true,
         "team_a": 17,
-        "team_a_score": 1,
+        "team_a_score": 4,
         "team_h": 4,
         "team_h_score": 1,
         "stats": [
@@ -47,8 +47,16 @@
             "identifier": "goals_scored",
             "a": [
               {
-                "value": 1,
+                "value": 2,
                 "element": 453
+              },
+              {
+                "value": 1,
+                "element": 458
+              },
+              {
+                "value": 1,
+                "element": 634
               }
             ],
             "h": [
@@ -64,6 +72,18 @@
               {
                 "value": 1,
                 "element": 449
+              },
+              {
+                "value": 1,
+                "element": 453
+              },
+              {
+                "value": 1,
+                "element": 456
+              },
+              {
+                "value": 1,
+                "element": 457
               }
             ],
             "h": [
@@ -90,7 +110,24 @@
           },
           {
             "identifier": "yellow_cards",
-            "a": [],
+            "a": [
+              {
+                "value": 1,
+                "element": 405
+              },
+              {
+                "value": 1,
+                "element": 456
+              },
+              {
+                "value": 1,
+                "element": 458
+              },
+              {
+                "value": 1,
+                "element": 464
+              }
+            ],
             "h": []
           },
           {
@@ -107,11 +144,15 @@
             "identifier": "saves",
             "a": [
               {
-                "value": 1,
+                "value": 2,
                 "element": 567
               }
             ],
             "h": [
+              {
+                "value": 5,
+                "element": 83
+              },
               {
                 "value": 1,
                 "element": 82
@@ -122,93 +163,132 @@
             "identifier": "bonus",
             "a": [
               {
-                "value": 2,
-                "element": 453
-              }
-            ],
-            "h": [
-              {
                 "value": 3,
-                "element": 95
+                "element": 453
+              },
+              {
+                "value": 2,
+                "element": 456
               },
               {
                 "value": 1,
-                "element": 106
+                "element": 634
               }
-            ]
+            ],
+            "h": []
           },
           {
             "identifier": "bps",
             "a": [
               {
-                "value": 23,
+                "value": 68,
                 "element": 453
               },
               {
-                "value": 12,
-                "element": 449
-              },
-              {
-                "value": 8,
-                "element": 458
-              },
-              {
-                "value": 6,
+                "value": 33,
                 "element": 456
               },
               {
-                "value": 6,
-                "element": 457
-              },
-              {
-                "value": 5,
-                "element": 567
-              },
-              {
-                "value": 4,
-                "element": 459
-              },
-              {
-                "value": 3,
-                "element": 405
-              },
-              {
-                "value": 1,
+                "value": 31,
                 "element": 634
               },
               {
-                "value": -1,
+                "value": 29,
+                "element": 458
+              },
+              {
+                "value": 25,
+                "element": 449
+              },
+              {
+                "value": 24,
+                "element": 457
+              },
+              {
+                "value": 16,
+                "element": 459
+              },
+              {
+                "value": 12,
+                "element": 567
+              },
+              {
+                "value": 10,
+                "element": 405
+              },
+              {
+                "value": 9,
+                "element": 447
+              },
+              {
+                "value": 7,
                 "element": 445
+              },
+              {
+                "value": 5,
+                "element": 559
+              },
+              {
+                "value": 3,
+                "element": 448
+              },
+              {
+                "value": 3,
+                "element": 454
+              },
+              {
+                "value": 3,
+                "element": 464
               }
             ],
             "h": [
               {
-                "value": 26,
+                "value": 30,
                 "element": 95
               },
               {
-                "value": 14,
+                "value": 13,
                 "element": 106
               },
               {
-                "value": 6,
+                "value": 12,
                 "element": 86
               },
               {
-                "value": 4,
-                "element": 96
+                "value": 12,
+                "element": 98
               },
               {
-                "value": 4,
-                "element": 565
-              },
-              {
-                "value": 3,
+                "value": 12,
                 "element": 105
               },
               {
-                "value": 2,
-                "element": 98
+                "value": 10,
+                "element": 102
+              },
+              {
+                "value": 10,
+                "element": 565
+              },
+              {
+                "value": 5,
+                "element": 96
+              },
+              {
+                "value": 5,
+                "element": 97
+              },
+              {
+                "value": 4,
+                "element": 94
+              },
+              {
+                "value": 3,
+                "element": 620
+              },
+              {
+                "value": 1,
+                "element": 87
               },
               {
                 "value": 1,
@@ -219,11 +299,11 @@
                 "element": 83
               },
               {
-                "value": -1,
-                "element": 87
+                "value": -8,
+                "element": 85
               },
               {
-                "value": -8,
+                "value": -20,
                 "element": 82
               }
             ]
@@ -232,86 +312,122 @@
             "identifier": "defensive_contribution",
             "a": [
               {
-                "value": 7,
+                "value": 13,
                 "element": 448
               },
               {
-                "value": 4,
-                "element": 456
-              },
-              {
-                "value": 3,
-                "element": 405
-              },
-              {
-                "value": 3,
-                "element": 449
-              },
-              {
-                "value": 3,
-                "element": 458
-              },
-              {
-                "value": 3,
+                "value": 12,
                 "element": 459
               },
               {
-                "value": 2,
-                "element": 445
+                "value": 11,
+                "element": 449
               },
               {
-                "value": 2,
+                "value": 10,
+                "element": 405
+              },
+              {
+                "value": 10,
+                "element": 456
+              },
+              {
+                "value": 7,
                 "element": 453
               },
               {
-                "value": 2,
+                "value": 6,
+                "element": 445
+              },
+              {
+                "value": 6,
                 "element": 457
               },
               {
-                "value": 1,
+                "value": 6,
+                "element": 458
+              },
+              {
+                "value": 5,
+                "element": 447
+              },
+              {
+                "value": 5,
                 "element": 634
+              },
+              {
+                "value": 2,
+                "element": 460
+              },
+              {
+                "value": 2,
+                "element": 464
+              },
+              {
+                "value": 2,
+                "element": 559
+              },
+              {
+                "value": 1,
+                "element": 454
               }
             ],
             "h": [
               {
-                "value": 4,
+                "value": 12,
+                "element": 87
+              },
+              {
+                "value": 8,
+                "element": 98
+              },
+              {
+                "value": 8,
+                "element": 105
+              },
+              {
+                "value": 7,
+                "element": 88
+              },
+              {
+                "value": 6,
+                "element": 95
+              },
+              {
+                "value": 6,
+                "element": 102
+              },
+              {
+                "value": 5,
                 "element": 96
               },
               {
                 "value": 4,
-                "element": 105
-              },
-              {
-                "value": 3,
                 "element": 85
               },
               {
-                "value": 3,
+                "value": 4,
                 "element": 86
               },
               {
-                "value": 3,
-                "element": 98
-              },
-              {
-                "value": 2,
-                "element": 87
-              },
-              {
-                "value": 2,
-                "element": 88
+                "value": 4,
+                "element": 565
               },
               {
                 "value": 2,
                 "element": 106
               },
               {
-                "value": 2,
-                "element": 565
+                "value": 1,
+                "element": 94
               },
               {
                 "value": 1,
-                "element": 95
+                "element": 97
+              },
+              {
+                "value": 1,
+                "element": 620
               }
             ]
           }
@@ -324,17 +440,359 @@
         "code": 2645345,
         "event": 16,
         "finished": false,
-        "finished_provisional": false,
+        "finished_provisional": true,
         "id": 152,
         "kickoff_time": "2026-12-19T15:00:00Z",
-        "minutes": 0,
+        "minutes": 90,
         "provisional_start_time": false,
-        "started": false,
+        "started": true,
         "team_a": 7,
-        "team_a_score": null,
+        "team_a_score": 1,
         "team_h": 3,
-        "team_h_score": null,
-        "stats": [],
+        "team_h_score": 1,
+        "stats": [
+          {
+            "identifier": "goals_scored",
+            "a": [
+              {
+                "value": 1,
+                "element": 185
+              }
+            ],
+            "h": [
+              {
+                "value": 1,
+                "element": 566
+              }
+            ]
+          },
+          {
+            "identifier": "assists",
+            "a": [
+              {
+                "value": 1,
+                "element": 584
+              }
+            ],
+            "h": [
+              {
+                "value": 1,
+                "element": 60
+              }
+            ]
+          },
+          {
+            "identifier": "own_goals",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "penalties_saved",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "penalties_missed",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "yellow_cards",
+            "a": [
+              {
+                "value": 1,
+                "element": 575
+              }
+            ],
+            "h": [
+              {
+                "value": 1,
+                "element": 71
+              }
+            ]
+          },
+          {
+            "identifier": "red_cards",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "saves",
+            "a": [
+              {
+                "value": 6,
+                "element": 110
+              }
+            ],
+            "h": [
+              {
+                "value": 2,
+                "element": 57
+              }
+            ]
+          },
+          {
+            "identifier": "bonus",
+            "a": [
+              {
+                "value": 3,
+                "element": 188
+              },
+              {
+                "value": 2,
+                "element": 185
+              }
+            ],
+            "h": [
+              {
+                "value": 2,
+                "element": 566
+              }
+            ]
+          },
+          {
+            "identifier": "bps",
+            "a": [
+              {
+                "value": 25,
+                "element": 188
+              },
+              {
+                "value": 24,
+                "element": 185
+              },
+              {
+                "value": 23,
+                "element": 110
+              },
+              {
+                "value": 23,
+                "element": 584
+              },
+              {
+                "value": 12,
+                "element": 656
+              },
+              {
+                "value": 11,
+                "element": 183
+              },
+              {
+                "value": 10,
+                "element": 91
+              },
+              {
+                "value": 8,
+                "element": 173
+              },
+              {
+                "value": 5,
+                "element": 175
+              },
+              {
+                "value": 4,
+                "element": 104
+              },
+              {
+                "value": 4,
+                "element": 194
+              },
+              {
+                "value": 4,
+                "element": 599
+              },
+              {
+                "value": 3,
+                "element": 182
+              },
+              {
+                "value": 3,
+                "element": 655
+              }
+            ],
+            "h": [
+              {
+                "value": 24,
+                "element": 566
+              },
+              {
+                "value": 23,
+                "element": 64
+              },
+              {
+                "value": 23,
+                "element": 73
+              },
+              {
+                "value": 21,
+                "element": 60
+              },
+              {
+                "value": 21,
+                "element": 70
+              },
+              {
+                "value": 16,
+                "element": 68
+              },
+              {
+                "value": 14,
+                "element": 61
+              },
+              {
+                "value": 14,
+                "element": 77
+              },
+              {
+                "value": 13,
+                "element": 69
+              },
+              {
+                "value": 11,
+                "element": 57
+              },
+              {
+                "value": 9,
+                "element": 78
+              },
+              {
+                "value": 8,
+                "element": 79
+              },
+              {
+                "value": 4,
+                "element": 67
+              },
+              {
+                "value": -1,
+                "element": 62
+              },
+              {
+                "value": -1,
+                "element": 74
+              },
+              {
+                "value": -2,
+                "element": 71
+              }
+            ]
+          },
+          {
+            "identifier": "defensive_contribution",
+            "a": [
+              {
+                "value": 18,
+                "element": 173
+              },
+              {
+                "value": 14,
+                "element": 91
+              },
+              {
+                "value": 12,
+                "element": 188
+              },
+              {
+                "value": 12,
+                "element": 584
+              },
+              {
+                "value": 10,
+                "element": 656
+              },
+              {
+                "value": 6,
+                "element": 104
+              },
+              {
+                "value": 5,
+                "element": 175
+              },
+              {
+                "value": 4,
+                "element": 182
+              },
+              {
+                "value": 4,
+                "element": 183
+              },
+              {
+                "value": 4,
+                "element": 185
+              },
+              {
+                "value": 3,
+                "element": 575
+              },
+              {
+                "value": 2,
+                "element": 194
+              }
+            ],
+            "h": [
+              {
+                "value": 17,
+                "element": 73
+              },
+              {
+                "value": 7,
+                "element": 69
+              },
+              {
+                "value": 5,
+                "element": 61
+              },
+              {
+                "value": 5,
+                "element": 566
+              },
+              {
+                "value": 4,
+                "element": 60
+              },
+              {
+                "value": 4,
+                "element": 68
+              },
+              {
+                "value": 4,
+                "element": 70
+              },
+              {
+                "value": 4,
+                "element": 77
+              },
+              {
+                "value": 4,
+                "element": 79
+              },
+              {
+                "value": 2,
+                "element": 62
+              },
+              {
+                "value": 2,
+                "element": 78
+              },
+              {
+                "value": 1,
+                "element": 64
+              },
+              {
+                "value": 1,
+                "element": 67
+              },
+              {
+                "value": 1,
+                "element": 71
+              },
+              {
+                "value": 1,
+                "element": 74
+              }
+            ]
+          }
+        ],
         "team_h_difficulty": 2,
         "team_a_difficulty": 3,
         "pulse_id": 0
@@ -343,17 +801,387 @@
         "code": 2645350,
         "event": 16,
         "finished": false,
-        "finished_provisional": false,
+        "finished_provisional": true,
         "id": 156,
         "kickoff_time": "2026-12-19T15:00:00Z",
-        "minutes": 0,
+        "minutes": 90,
         "provisional_start_time": false,
-        "started": false,
+        "started": true,
         "team_a": 10,
-        "team_a_score": null,
+        "team_a_score": 0,
         "team_h": 13,
-        "team_h_score": null,
-        "stats": [],
+        "team_h_score": 3,
+        "stats": [
+          {
+            "identifier": "goals_scored",
+            "a": [],
+            "h": [
+              {
+                "value": 2,
+                "element": 346
+              },
+              {
+                "value": 1,
+                "element": 343
+              }
+            ]
+          },
+          {
+            "identifier": "assists",
+            "a": [],
+            "h": [
+              {
+                "value": 1,
+                "element": 260
+              },
+              {
+                "value": 1,
+                "element": 343
+              }
+            ]
+          },
+          {
+            "identifier": "own_goals",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "penalties_saved",
+            "a": [
+              {
+                "value": 1,
+                "element": 250
+              }
+            ],
+            "h": []
+          },
+          {
+            "identifier": "penalties_missed",
+            "a": [],
+            "h": [
+              {
+                "value": 1,
+                "element": 346
+              }
+            ]
+          },
+          {
+            "identifier": "yellow_cards",
+            "a": [
+              {
+                "value": 1,
+                "element": 580
+              }
+            ],
+            "h": [
+              {
+                "value": 1,
+                "element": 338
+              },
+              {
+                "value": 1,
+                "element": 339
+              },
+              {
+                "value": 1,
+                "element": 598
+              }
+            ]
+          },
+          {
+            "identifier": "red_cards",
+            "a": [
+              {
+                "value": 1,
+                "element": 254
+              }
+            ],
+            "h": []
+          },
+          {
+            "identifier": "saves",
+            "a": [
+              {
+                "value": 4,
+                "element": 250
+              }
+            ],
+            "h": [
+              {
+                "value": 2,
+                "element": 385
+              }
+            ]
+          },
+          {
+            "identifier": "bonus",
+            "a": [],
+            "h": [
+              {
+                "value": 3,
+                "element": 346
+              },
+              {
+                "value": 2,
+                "element": 343
+              },
+              {
+                "value": 1,
+                "element": 330
+              }
+            ]
+          },
+          {
+            "identifier": "bps",
+            "a": [
+              {
+                "value": 19,
+                "element": 250
+              },
+              {
+                "value": 13,
+                "element": 266
+              },
+              {
+                "value": 11,
+                "element": 580
+              },
+              {
+                "value": 10,
+                "element": 265
+              },
+              {
+                "value": 9,
+                "element": 257
+              },
+              {
+                "value": 8,
+                "element": 650
+              },
+              {
+                "value": 7,
+                "element": 261
+              },
+              {
+                "value": 6,
+                "element": 271
+              },
+              {
+                "value": 6,
+                "element": 626
+              },
+              {
+                "value": 5,
+                "element": 258
+              },
+              {
+                "value": 4,
+                "element": 263
+              },
+              {
+                "value": 4,
+                "element": 636
+              },
+              {
+                "value": 3,
+                "element": 569
+              },
+              {
+                "value": -3,
+                "element": 256
+              },
+              {
+                "value": -6,
+                "element": 253
+              },
+              {
+                "value": -16,
+                "element": 254
+              }
+            ],
+            "h": [
+              {
+                "value": 54,
+                "element": 346
+              },
+              {
+                "value": 36,
+                "element": 343
+              },
+              {
+                "value": 28,
+                "element": 330
+              },
+              {
+                "value": 25,
+                "element": 332
+              },
+              {
+                "value": 25,
+                "element": 385
+              },
+              {
+                "value": 24,
+                "element": 260
+              },
+              {
+                "value": 23,
+                "element": 334
+              },
+              {
+                "value": 23,
+                "element": 598
+              },
+              {
+                "value": 20,
+                "element": 331
+              },
+              {
+                "value": 16,
+                "element": 345
+              },
+              {
+                "value": 13,
+                "element": 338
+              },
+              {
+                "value": 9,
+                "element": 339
+              },
+              {
+                "value": 7,
+                "element": 641
+              },
+              {
+                "value": 3,
+                "element": 347
+              },
+              {
+                "value": 3,
+                "element": 648
+              },
+              {
+                "value": 1,
+                "element": 335
+              }
+            ]
+          },
+          {
+            "identifier": "defensive_contribution",
+            "a": [
+              {
+                "value": 11,
+                "element": 265
+              },
+              {
+                "value": 10,
+                "element": 257
+              },
+              {
+                "value": 9,
+                "element": 256
+              },
+              {
+                "value": 8,
+                "element": 580
+              },
+              {
+                "value": 7,
+                "element": 650
+              },
+              {
+                "value": 4,
+                "element": 253
+              },
+              {
+                "value": 4,
+                "element": 254
+              },
+              {
+                "value": 3,
+                "element": 266
+              },
+              {
+                "value": 3,
+                "element": 271
+              },
+              {
+                "value": 3,
+                "element": 569
+              },
+              {
+                "value": 2,
+                "element": 261
+              },
+              {
+                "value": 2,
+                "element": 636
+              },
+              {
+                "value": 1,
+                "element": 258
+              },
+              {
+                "value": 1,
+                "element": 626
+              }
+            ],
+            "h": [
+              {
+                "value": 7,
+                "element": 338
+              },
+              {
+                "value": 7,
+                "element": 345
+              },
+              {
+                "value": 7,
+                "element": 598
+              },
+              {
+                "value": 6,
+                "element": 330
+              },
+              {
+                "value": 5,
+                "element": 260
+              },
+              {
+                "value": 5,
+                "element": 334
+              },
+              {
+                "value": 4,
+                "element": 332
+              },
+              {
+                "value": 4,
+                "element": 339
+              },
+              {
+                "value": 3,
+                "element": 346
+              },
+              {
+                "value": 2,
+                "element": 331
+              },
+              {
+                "value": 2,
+                "element": 343
+              },
+              {
+                "value": 1,
+                "element": 641
+              },
+              {
+                "value": 1,
+                "element": 648
+              }
+            ]
+          }
+        ],
         "team_h_difficulty": 2,
         "team_a_difficulty": 4,
         "pulse_id": 0
@@ -362,17 +1190,378 @@
         "code": 2645352,
         "event": 16,
         "finished": false,
-        "finished_provisional": false,
+        "finished_provisional": true,
         "id": 158,
         "kickoff_time": "2026-12-19T15:00:00Z",
-        "minutes": 0,
+        "minutes": 90,
         "provisional_start_time": false,
-        "started": false,
+        "started": true,
         "team_a": 11,
-        "team_a_score": null,
+        "team_a_score": 1,
         "team_h": 15,
-        "team_h_score": null,
-        "stats": [],
+        "team_h_score": 2,
+        "stats": [
+          {
+            "identifier": "goals_scored",
+            "a": [
+              {
+                "value": 1,
+                "element": 632
+              }
+            ],
+            "h": [
+              {
+                "value": 2,
+                "element": 411
+              }
+            ]
+          },
+          {
+            "identifier": "assists",
+            "a": [],
+            "h": [
+              {
+                "value": 1,
+                "element": 155
+              },
+              {
+                "value": 1,
+                "element": 391
+              }
+            ]
+          },
+          {
+            "identifier": "own_goals",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "penalties_saved",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "penalties_missed",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "yellow_cards",
+            "a": [
+              {
+                "value": 1,
+                "element": 277
+              },
+              {
+                "value": 1,
+                "element": 572
+              },
+              {
+                "value": 1,
+                "element": 638
+              },
+              {
+                "value": 1,
+                "element": 642
+              }
+            ],
+            "h": [
+              {
+                "value": 1,
+                "element": 390
+              }
+            ]
+          },
+          {
+            "identifier": "red_cards",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "saves",
+            "a": [
+              {
+                "value": 2,
+                "element": 572
+              }
+            ],
+            "h": [
+              {
+                "value": 3,
+                "element": 384
+              }
+            ]
+          },
+          {
+            "identifier": "bonus",
+            "a": [
+              {
+                "value": 2,
+                "element": 632
+              }
+            ],
+            "h": [
+              {
+                "value": 3,
+                "element": 411
+              },
+              {
+                "value": 1,
+                "element": 400
+              }
+            ]
+          },
+          {
+            "identifier": "bps",
+            "a": [
+              {
+                "value": 31,
+                "element": 632
+              },
+              {
+                "value": 18,
+                "element": 289
+              },
+              {
+                "value": 16,
+                "element": 290
+              },
+              {
+                "value": 16,
+                "element": 589
+              },
+              {
+                "value": 14,
+                "element": 286
+              },
+              {
+                "value": 4,
+                "element": 280
+              },
+              {
+                "value": 4,
+                "element": 285
+              },
+              {
+                "value": 4,
+                "element": 572
+              },
+              {
+                "value": 4,
+                "element": 617
+              },
+              {
+                "value": 4,
+                "element": 638
+              },
+              {
+                "value": 3,
+                "element": 340
+              },
+              {
+                "value": 3,
+                "element": 586
+              },
+              {
+                "value": 1,
+                "element": 585
+              },
+              {
+                "value": -2,
+                "element": 642
+              },
+              {
+                "value": -3,
+                "element": 277
+              }
+            ],
+            "h": [
+              {
+                "value": 61,
+                "element": 411
+              },
+              {
+                "value": 28,
+                "element": 400
+              },
+              {
+                "value": 27,
+                "element": 390
+              },
+              {
+                "value": 23,
+                "element": 155
+              },
+              {
+                "value": 23,
+                "element": 391
+              },
+              {
+                "value": 19,
+                "element": 481
+              },
+              {
+                "value": 15,
+                "element": 237
+              },
+              {
+                "value": 15,
+                "element": 399
+              },
+              {
+                "value": 14,
+                "element": 388
+              },
+              {
+                "value": 13,
+                "element": 393
+              },
+              {
+                "value": 9,
+                "element": 384
+              },
+              {
+                "value": 6,
+                "element": 616
+              },
+              {
+                "value": 4,
+                "element": 398
+              },
+              {
+                "value": 2,
+                "element": 397
+              },
+              {
+                "value": -1,
+                "element": 389
+              },
+              {
+                "value": -2,
+                "element": 387
+              }
+            ]
+          },
+          {
+            "identifier": "defensive_contribution",
+            "a": [
+              {
+                "value": 11,
+                "element": 589
+              },
+              {
+                "value": 10,
+                "element": 290
+              },
+              {
+                "value": 9,
+                "element": 586
+              },
+              {
+                "value": 8,
+                "element": 638
+              },
+              {
+                "value": 7,
+                "element": 585
+              },
+              {
+                "value": 6,
+                "element": 286
+              },
+              {
+                "value": 6,
+                "element": 289
+              },
+              {
+                "value": 5,
+                "element": 277
+              },
+              {
+                "value": 3,
+                "element": 279
+              },
+              {
+                "value": 3,
+                "element": 280
+              },
+              {
+                "value": 3,
+                "element": 285
+              },
+              {
+                "value": 3,
+                "element": 617
+              },
+              {
+                "value": 2,
+                "element": 632
+              },
+              {
+                "value": 1,
+                "element": 340
+              }
+            ],
+            "h": [
+              {
+                "value": 14,
+                "element": 481
+              },
+              {
+                "value": 11,
+                "element": 400
+              },
+              {
+                "value": 9,
+                "element": 393
+              },
+              {
+                "value": 5,
+                "element": 155
+              },
+              {
+                "value": 5,
+                "element": 388
+              },
+              {
+                "value": 5,
+                "element": 390
+              },
+              {
+                "value": 5,
+                "element": 399
+              },
+              {
+                "value": 5,
+                "element": 616
+              },
+              {
+                "value": 4,
+                "element": 237
+              },
+              {
+                "value": 2,
+                "element": 391
+              },
+              {
+                "value": 2,
+                "element": 411
+              },
+              {
+                "value": 1,
+                "element": 387
+              },
+              {
+                "value": 1,
+                "element": 397
+              },
+              {
+                "value": 1,
+                "element": 398
+              }
+            ]
+          }
+        ],
         "team_h_difficulty": 3,
         "team_a_difficulty": 5,
         "pulse_id": 0
@@ -384,14 +1573,206 @@
         "finished_provisional": false,
         "id": 157,
         "kickoff_time": "2026-12-19T17:30:00Z",
-        "minutes": 0,
+        "minutes": 8,
         "provisional_start_time": false,
-        "started": false,
+        "started": true,
         "team_a": 19,
-        "team_a_score": null,
+        "team_a_score": 0,
         "team_h": 14,
-        "team_h_score": null,
-        "stats": [],
+        "team_h_score": 0,
+        "stats": [
+          {
+            "identifier": "goals_scored",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "assists",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "own_goals",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "penalties_saved",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "penalties_missed",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "yellow_cards",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "red_cards",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "saves",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "bonus",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "bps",
+            "a": [
+              {
+                "value": 7,
+                "element": 455
+              },
+              {
+                "value": 5,
+                "element": 499
+              },
+              {
+                "value": 5,
+                "element": 502
+              },
+              {
+                "value": 4,
+                "element": 112
+              },
+              {
+                "value": 4,
+                "element": 515
+              },
+              {
+                "value": 3,
+                "element": 496
+              },
+              {
+                "value": 3,
+                "element": 503
+              },
+              {
+                "value": 3,
+                "element": 512
+              },
+              {
+                "value": 3,
+                "element": 514
+              },
+              {
+                "value": 1,
+                "element": 525
+              },
+              {
+                "value": -1,
+                "element": 526
+              }
+            ],
+            "h": [
+              {
+                "value": 4,
+                "element": 358
+              },
+              {
+                "value": 4,
+                "element": 379
+              },
+              {
+                "value": 3,
+                "element": 350
+              },
+              {
+                "value": 3,
+                "element": 362
+              },
+              {
+                "value": 3,
+                "element": 366
+              },
+              {
+                "value": 3,
+                "element": 367
+              },
+              {
+                "value": 3,
+                "element": 368
+              },
+              {
+                "value": 3,
+                "element": 372
+              },
+              {
+                "value": 3,
+                "element": 375
+              },
+              {
+                "value": 3,
+                "element": 579
+              },
+              {
+                "value": 3,
+                "element": 627
+              }
+            ]
+          },
+          {
+            "identifier": "defensive_contribution",
+            "a": [
+              {
+                "value": 3,
+                "element": 112
+              },
+              {
+                "value": 3,
+                "element": 502
+              },
+              {
+                "value": 2,
+                "element": 525
+              },
+              {
+                "value": 1,
+                "element": 455
+              },
+              {
+                "value": 1,
+                "element": 499
+              },
+              {
+                "value": 1,
+                "element": 512
+              },
+              {
+                "value": 1,
+                "element": 514
+              },
+              {
+                "value": 1,
+                "element": 515
+              }
+            ],
+            "h": [
+              {
+                "value": 2,
+                "element": 627
+              },
+              {
+                "value": 1,
+                "element": 368
+              },
+              {
+                "value": 1,
+                "element": 579
+              }
+            ]
+          }
+        ],
         "team_h_difficulty": 3,
         "team_a_difficulty": 4,
         "pulse_id": 0
@@ -499,9 +1880,69 @@
       "deadlineTime": "2026-12-19T11:00:00Z",
       "scanWindowStart": "2026-12-19T10:00:00.000Z",
       "windowState": "closed",
-      "scannedAt": "2026-12-19T13:10:38.404Z",
+      "scannedAt": "2026-12-19T17:40:30.250Z",
       "source": "official-fpl-bootstrap",
       "alerts": [
+        {
+          "playerId": 580,
+          "playerName": "Charles",
+          "teamId": 10,
+          "team": "FUL",
+          "status": "s",
+          "chanceOfPlaying": 0,
+          "news": "Suspended until 30 Dec",
+          "newsAdded": "2026-12-19T17:00:07.303262Z",
+          "kickoffTime": "2026-12-19T15:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 338,
+          "playerName": "Ampadu",
+          "teamId": 13,
+          "team": "LEE",
+          "status": "s",
+          "chanceOfPlaying": 0,
+          "news": "Suspended until 29 Dec",
+          "newsAdded": "2026-12-19T17:00:06.985867Z",
+          "kickoffTime": "2026-12-19T15:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 254,
+          "playerName": "Robinson",
+          "teamId": 10,
+          "team": "FUL",
+          "status": "s",
+          "chanceOfPlaying": 100,
+          "news": "Suspended until 30 Dec",
+          "newsAdded": "2026-12-19T16:00:06.510309Z",
+          "kickoffTime": "2026-12-19T15:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 464,
+          "playerName": "Wissa",
+          "teamId": 17,
+          "team": "NEW",
+          "status": "s",
+          "chanceOfPlaying": 0,
+          "news": "Suspended until 30 Dec",
+          "newsAdded": "2026-12-19T15:30:06.535492Z",
+          "kickoffTime": "2026-12-19T12:30:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 82,
+          "playerName": "Kelleher",
+          "teamId": 4,
+          "team": "BRE",
+          "status": "s",
+          "chanceOfPlaying": 0,
+          "news": "Suspended until 30 Dec",
+          "newsAdded": "2026-12-19T13:30:06.583768Z",
+          "kickoffTime": "2026-12-19T12:30:00Z",
+          "severity": "high"
+        },
         {
           "playerId": 644,
           "playerName": "Timber",
@@ -921,66 +2362,6 @@
           "newsAdded": "2026-11-23T14:30:06.034940Z",
           "kickoffTime": "2026-12-20T14:00:00Z",
           "severity": "high"
-        },
-        {
-          "playerId": 240,
-          "playerName": "Iroegbunam",
-          "teamId": 11,
-          "team": "HUL",
-          "status": "i",
-          "chanceOfPlaying": 0,
-          "news": "Hamstring injury - Unknown return date",
-          "newsAdded": "2026-11-22T15:00:05.901794Z",
-          "kickoffTime": "2026-12-19T15:00:00Z",
-          "severity": "high"
-        },
-        {
-          "playerId": 403,
-          "playerName": "Sávio",
-          "teamId": 19,
-          "team": "TOT",
-          "status": "i",
-          "chanceOfPlaying": 0,
-          "news": "Hamstring injury - Unknown return date",
-          "newsAdded": "2026-11-21T17:30:05.822258Z",
-          "kickoffTime": "2026-12-19T17:30:00Z",
-          "severity": "high"
-        },
-        {
-          "playerId": 492,
-          "playerName": "Awoniyi",
-          "teamId": 7,
-          "team": "COV",
-          "status": "i",
-          "chanceOfPlaying": 0,
-          "news": "Ankle injury - Unknown return date",
-          "newsAdded": "2026-11-21T16:30:05.778377Z",
-          "kickoffTime": "2026-12-19T15:00:00Z",
-          "severity": "high"
-        },
-        {
-          "playerId": 251,
-          "playerName": "Lecomte",
-          "teamId": 10,
-          "team": "FUL",
-          "status": "i",
-          "chanceOfPlaying": 0,
-          "news": "Achilles injury - Unknown return date",
-          "newsAdded": "2026-11-20T11:30:05.525769Z",
-          "kickoffTime": "2026-12-19T15:00:00Z",
-          "severity": "high"
-        },
-        {
-          "playerId": 90,
-          "playerName": "Hickey",
-          "teamId": 4,
-          "team": "BRE",
-          "status": "i",
-          "chanceOfPlaying": 0,
-          "news": "Hamstring injury - Unknown return date",
-          "newsAdded": "2026-11-17T11:00:05.107723Z",
-          "kickoffTime": "2026-12-19T12:30:00Z",
-          "severity": "high"
         }
       ],
       "summary": {
@@ -1006,8 +2387,8 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.5242752370311591,
-        "volatility": 1.9790899820321461,
+        "projected": 0.5241919711823305,
+        "volatility": 1.9789619325380159,
         "risk": "High",
         "confidence": "Low",
         "dataQuality": 48,
@@ -1024,14 +2405,14 @@
         "simulations": 768,
         "components": {
           "appearance": 0.4262310342470914,
-          "attack": 0.16264549991372007,
-          "cleanSheet": 0.022060779305857692,
+          "attack": 0.1625309246968672,
+          "cleanSheet": 0.022095657092693406,
           "saves": 0,
           "defensiveContribution": 0.037964797787721605,
-          "bonus": 0.007009187069489523,
+          "bonus": 0.007008801819118345,
           "discipline": -0.0027595242499433834,
-          "empiricalAnchor": 0.027319587558450868,
-          "calibrationAdjustment": -0.15619612460122878,
+          "empiricalAnchor": 0.027303524859500595,
+          "calibrationAdjustment": -0.15618324507071868,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -1054,32 +2435,32 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 1.634344816307733,
-        "volatility": 2.363688459101118,
+        "projected": 1.6349927684054766,
+        "volatility": 2.364239722666608,
         "risk": "High",
         "confidence": "High",
         "dataQuality": 82,
         "floor": 0,
         "median": 1,
         "ceiling": 4,
-        "sharpe": 0.8047841474716405,
+        "sharpe": 0.816209801819678,
         "probabilities": {
-          "bust": 74.73958333333334,
-          "floor": 18.880208333333336,
-          "middle": 5.338541666666666,
-          "haul": 1.0416666666666665
+          "bust": 73.17708333333334,
+          "floor": 21.875,
+          "middle": 3.7760416666666665,
+          "haul": 1.171875
         },
         "simulations": 768,
         "components": {
           "appearance": 1.178568420000163,
-          "attack": 0.3047635138260734,
-          "cleanSheet": 0.18402003164289912,
+          "attack": 0.30454882392869553,
+          "cleanSheet": 0.18505448926840526,
           "saves": 0,
           "defensiveContribution": 0.5500624976939775,
-          "bonus": 0.10818746080139928,
+          "bonus": 0.10818151442573297,
           "discipline": -0.06710824128986295,
-          "empiricalAnchor": 0.05461322429850332,
-          "calibrationAdjustment": -0.6787620906654199,
+          "empiricalAnchor": 0.05463740759941802,
+          "calibrationAdjustment": -0.6789521432210526,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -1102,32 +2483,32 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 1.7822209897503256,
-        "volatility": 2.0732916983582883,
+        "projected": 1.7833387513787757,
+        "volatility": 2.074051328365287,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 73,
         "floor": 0,
         "median": 2,
         "ceiling": 4,
-        "sharpe": 1.05061132695772,
+        "sharpe": 1.0917146520123784,
         "probabilities": {
-          "bust": 75,
-          "floor": 21.484375,
-          "middle": 3.3854166666666665,
-          "haul": 0.13020833333333331
+          "bust": 71.74479166666666,
+          "floor": 25.78125,
+          "middle": 2.473958333333333,
+          "haul": 0
         },
         "simulations": 768,
         "components": {
           "appearance": 1.4004735340574133,
-          "attack": 0.04415360792028444,
-          "cleanSheet": 0.1788720038013202,
+          "attack": 0.0441225040212833,
+          "cleanSheet": 0.18021785785916303,
           "saves": 0.7493761325272097,
           "defensiveContribution": 0,
-          "bonus": 0.167158047760367,
+          "bonus": 0.16714886014712357,
           "discipline": -0.02791952015706353,
-          "empiricalAnchor": 0.0708055120303043,
-          "calibrationAdjustment": -0.8006983281895101,
+          "empiricalAnchor": 0.07083686544380155,
+          "calibrationAdjustment": -0.8009174825201555,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -1150,32 +2531,32 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.45426452568666315,
-        "volatility": 1.3809267919807122,
+        "projected": 0.4547240852351739,
+        "volatility": 1.3814062042762423,
         "risk": "High",
         "confidence": "Low",
         "dataQuality": 40,
         "floor": 0,
         "median": 0,
-        "ceiling": 2,
-        "sharpe": 0.532456243320751,
+        "ceiling": 1,
+        "sharpe": 0.5932326643114649,
         "probabilities": {
-          "bust": 97.13541666666666,
-          "floor": 2.864583333333333,
+          "bust": 97.65625,
+          "floor": 2.34375,
           "middle": 0,
           "haul": 0
         },
         "simulations": 768,
         "components": {
           "appearance": 0.6225938681440443,
-          "attack": 0.019361052458490402,
-          "cleanSheet": 0.1361308696363033,
+          "attack": 0.019347413613363368,
+          "cleanSheet": 0.13665977525846568,
           "saves": 0.196228244779602,
           "defensiveContribution": 0,
-          "bonus": 0.03664882536202106,
+          "bonus": 0.03664681100950999,
           "discipline": -0.006121258486426593,
-          "empiricalAnchor": 0.08222669174570499,
-          "calibrationAdjustment": -0.6328037679530765,
+          "empiricalAnchor": 0.08226310257577864,
+          "calibrationAdjustment": -0.6328938716591637,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -1198,32 +2579,32 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 2.6595080291666022,
-        "volatility": 2.501580528270619,
+        "projected": 2.6607468618041143,
+        "volatility": 2.502215082088191,
         "risk": "High",
         "confidence": "High",
         "dataQuality": 86,
         "floor": 1,
         "median": 2,
         "ceiling": 5,
-        "sharpe": 1.1716171031828877,
+        "sharpe": 1.2603043953404645,
         "probabilities": {
-          "bust": 64.32291666666666,
-          "floor": 29.036458333333332,
-          "middle": 5.338541666666666,
-          "haul": 1.3020833333333335
+          "bust": 60.416666666666664,
+          "floor": 30.989583333333332,
+          "middle": 7.161458333333333,
+          "haul": 1.4322916666666665
         },
         "simulations": 768,
         "components": {
           "appearance": 1.8423174736842105,
-          "attack": 0.3064678549550683,
-          "cleanSheet": 0.1786142533968997,
+          "attack": 0.3062519644388318,
+          "cleanSheet": 0.1804173427007195,
           "saves": 0,
           "defensiveContribution": 1.0905769811645296,
-          "bonus": 0.20152162231566512,
+          "bonus": 0.20151054595559256,
           "discipline": -0.1175008070362573,
-          "empiricalAnchor": 0.05888640732979519,
-          "calibrationAdjustment": -0.9013757566433087,
+          "empiricalAnchor": 0.05891248284037956,
+          "calibrationAdjustment": -0.9017391219438919,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -1246,32 +2627,32 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 1.685638323033154,
-        "volatility": 2.268111939498487,
+        "projected": 1.6865100265012287,
+        "volatility": 2.2687540939264843,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 73,
         "floor": 0,
         "median": 1,
-        "ceiling": 3.300000000000068,
-        "sharpe": 0.7904483904755929,
+        "ceiling": 4,
+        "sharpe": 0.8056899265987234,
         "probabilities": {
-          "bust": 80.46875,
-          "floor": 16.015625,
-          "middle": 2.994791666666667,
-          "haul": 0.5208333333333333
+          "bust": 78.515625,
+          "floor": 16.666666666666664,
+          "middle": 4.036458333333334,
+          "haul": 0.78125
         },
         "simulations": 768,
         "components": {
           "appearance": 1.3388243897795016,
-          "attack": 0.22292967150983492,
-          "cleanSheet": 0.1606040711706489,
+          "attack": 0.22277262925862146,
+          "cleanSheet": 0.16185745938183851,
           "saves": 0,
           "defensiveContribution": 0.5022490870832944,
-          "bonus": 0.1459535085344331,
+          "bonus": 0.14594548639965765,
           "discipline": -0.10040736342418552,
-          "empiricalAnchor": 0.0882122764112867,
-          "calibrationAdjustment": -0.6727273180316602,
+          "empiricalAnchor": 0.08825133772019543,
+          "calibrationAdjustment": -0.6729829996976944,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -1312,14 +2693,14 @@
         "simulations": 768,
         "components": {
           "appearance": 0.20592555330849308,
-          "attack": 0.05917969637855518,
-          "cleanSheet": 0.062176851694413324,
+          "attack": 0.05913800738900762,
+          "cleanSheet": 0.06231158302050046,
           "saves": 0,
           "defensiveContribution": 0.021776804732238534,
-          "bonus": 0.02113797352914015,
+          "bonus": 0.021136811709364572,
           "discipline": -0.011061159572649444,
-          "empiricalAnchor": 0.005807386301185125,
-          "calibrationAdjustment": -0.342239561274423,
+          "empiricalAnchor": 0.005809957871940257,
+          "calibrationAdjustment": -0.34233401336194214,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -1438,8 +2819,8 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.8507420000769771,
-        "volatility": 1.8671498938416828,
+        "projected": 0.8511549390643103,
+        "volatility": 1.8675673922498817,
         "risk": "High",
         "confidence": "Low",
         "dataQuality": 49,
@@ -1456,14 +2837,14 @@
         "simulations": 768,
         "components": {
           "appearance": 0.8240289280000002,
-          "attack": 0.1737902669072746,
-          "cleanSheet": 0.16574397684351458,
+          "attack": 0.17366784078710287,
+          "cleanSheet": 0.16637405614417708,
           "saves": 0,
           "defensiveContribution": 0.0844634540296145,
-          "bonus": 0.07389635321415092,
+          "bonus": 0.07389229160226608,
           "discipline": -0.05158636328421053,
-          "empiricalAnchor": 0.06880519627554534,
-          "calibrationAdjustment": -0.48839981190891246,
+          "empiricalAnchor": 0.068835663928525,
+          "calibrationAdjustment": -0.4885209321431647,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -1534,32 +2915,32 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 2.7266262014578273,
-        "volatility": 2.9407113472741284,
+        "projected": 2.726335386663521,
+        "volatility": 2.940540177600421,
         "risk": "High",
         "confidence": "High",
         "dataQuality": 86,
-        "floor": 0,
+        "floor": 1,
         "median": 2,
         "ceiling": 5,
-        "sharpe": 0.9490058293895558,
+        "sharpe": 1.1058600332968673,
         "probabilities": {
-          "bust": 64.97395833333334,
-          "floor": 25.651041666666668,
-          "middle": 7.682291666666667,
-          "haul": 1.6927083333333333
+          "bust": 60.807291666666664,
+          "floor": 31.380208333333332,
+          "middle": 6.770833333333333,
+          "haul": 1.0416666666666665
         },
         "simulations": 768,
         "components": {
           "appearance": 1.8219422640999483,
-          "attack": 0.7997050832537156,
-          "cleanSheet": 0.17289736027771552,
+          "attack": 0.7991417330019056,
+          "cleanSheet": 0.1731707086119977,
           "saves": 0,
           "defensiveContribution": 0.15932255789691321,
-          "bonus": 0.22004504388832255,
+          "bonus": 0.22003294941374318,
           "discipline": -0.14755990985917003,
-          "empiricalAnchor": 0.057319869034203025,
-          "calibrationAdjustment": -0.3570460671338207,
+          "empiricalAnchor": 0.05728616750784596,
+          "calibrationAdjustment": -0.35700108400966224,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -1582,8 +2963,8 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 2.6571245753956028,
-        "volatility": 3.0465386202323512,
+        "projected": 2.6566092347957646,
+        "volatility": 3.0461946115664067,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 73,
@@ -1600,14 +2981,14 @@
         "simulations": 768,
         "components": {
           "appearance": 1.6140729279069255,
-          "attack": 1.0731886372582855,
-          "cleanSheet": 0.15082953080630196,
+          "attack": 1.072432632198796,
+          "cleanSheet": 0.15106799020753425,
           "saves": 0,
           "defensiveContribution": 0.04329325372433405,
-          "bonus": 0.29491775484752997,
+          "bonus": 0.294901545096899,
           "discipline": -0.25980484580860097,
-          "empiricalAnchor": 0.1042560089759044,
-          "calibrationAdjustment": -0.36362869231507755,
+          "empiricalAnchor": 0.1041947110927517,
+          "calibrationAdjustment": -0.3635489796228746,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -1630,8 +3011,8 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.38944412806806694,
-        "volatility": 1.7816698669000857,
+        "projected": 0.3894136155958268,
+        "volatility": 1.7816280194210399,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 58,
@@ -1648,14 +3029,14 @@
         "simulations": 768,
         "components": {
           "appearance": 0.42202096116383203,
-          "attack": 0.08418775754890417,
-          "cleanSheet": 0.02126363625788591,
+          "attack": 0.08412845169302349,
+          "cleanSheet": 0.02129725377259255,
           "saves": 0,
           "defensiveContribution": 0.02918022450544125,
-          "bonus": 0.00908366086505632,
+          "bonus": 0.009083161594073075,
           "discipline": -0.05526646848501584,
-          "empiricalAnchor": 0.015383000104178306,
-          "calibrationAdjustment": -0.13640864389221508,
+          "empiricalAnchor": 0.015373955586244171,
+          "calibrationAdjustment": -0.13640392423436393,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -1678,8 +3059,8 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 1.2630156641670285,
-        "volatility": 2.620562436106689,
+        "projected": 1.2628393466830035,
+        "volatility": 2.620348975255478,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 70,
@@ -1696,14 +3077,14 @@
         "simulations": 768,
         "components": {
           "appearance": 0.7844953323550491,
-          "attack": 0.38563153926694915,
-          "cleanSheet": 0.06046677929057954,
+          "attack": 0.38535988209069605,
+          "cleanSheet": 0.06056237643198148,
           "saves": 0,
           "defensiveContribution": 0.28526333184586916,
-          "bonus": 0.07042389170926243,
+          "bonus": 0.07042002095647015,
           "discipline": -0.12923990951660197,
-          "empiricalAnchor": 0.04024015990699445,
-          "calibrationAdjustment": -0.23426546069107324,
+          "empiricalAnchor": 0.04021650048779883,
+          "calibrationAdjustment": -0.23423818796825957,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -1726,8 +3107,8 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 2.700018003918839,
-        "volatility": 2.949712354018029,
+        "projected": 2.6996784959266567,
+        "volatility": 2.949508082869155,
         "risk": "High",
         "confidence": "High",
         "dataQuality": 80,
@@ -1744,14 +3125,14 @@
         "simulations": 768,
         "components": {
           "appearance": 1.7826266825456347,
-          "attack": 0.8689919176475087,
-          "cleanSheet": 0.16873786791813777,
+          "attack": 0.8683797584579788,
+          "cleanSheet": 0.16900464015255284,
           "saves": 0,
           "defensiveContribution": 0.15145087755083833,
-          "bonus": 0.16340389645719983,
+          "bonus": 0.16339491518574312,
           "discipline": -0.14319115115645892,
-          "empiricalAnchor": 0.06404352385376468,
-          "calibrationAdjustment": -0.3560456108977861,
+          "empiricalAnchor": 0.0640058691182685,
+          "calibrationAdjustment": -0.3559930959279005,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -1936,14 +3317,14 @@
         "simulations": 768,
         "components": {
           "appearance": 0.124312968,
-          "attack": 0.015396352020672549,
-          "cleanSheet": 0.0048465673666881195,
+          "attack": 0.01538550609888284,
+          "cleanSheet": 0.004854229722634692,
           "saves": 0,
           "defensiveContribution": 0.001323322779710718,
           "bonus": 0,
           "discipline": -0.007695294643352633,
-          "empiricalAnchor": 0.004934399009534222,
-          "calibrationAdjustment": -0.12195571453325296,
+          "empiricalAnchor": 0.004931497803005349,
+          "calibrationAdjustment": -0.12194962976088095,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -2062,8 +3443,8 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.2380568190492151,
-        "volatility": 1.6653048617908979,
+        "projected": 0.2379891464293607,
+        "volatility": 1.66519203406299,
         "risk": "High",
         "confidence": "Low",
         "dataQuality": 18,
@@ -2080,14 +3461,14 @@
         "simulations": 768,
         "components": {
           "appearance": 0.2182976,
-          "attack": 0.1277504101245262,
-          "cleanSheet": 0.014114726107480437,
+          "attack": 0.12766041666666333,
+          "cleanSheet": 0.014137041294156114,
           "saves": 0,
           "defensiveContribution": 0.0017177421694645652,
-          "bonus": 0.021574196076307485,
+          "bonus": 0.02157301028015682,
           "discipline": -0.008493783466666667,
-          "empiricalAnchor": 0.015776924947548798,
-          "calibrationAdjustment": -0.15268099690944575,
+          "empiricalAnchor": 0.015767648819376975,
+          "calibrationAdjustment": -0.15267052933379055,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -2110,32 +3491,32 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 1.9616092913832877,
-        "volatility": 3.0588516222252626,
+        "projected": 1.9609651801742891,
+        "volatility": 3.0582588422006944,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 73,
         "floor": 0,
         "median": 1,
-        "ceiling": 5,
-        "sharpe": 0.7569737451600285,
+        "ceiling": 4,
+        "sharpe": 0.621552827632767,
         "probabilities": {
-          "bust": 73.69791666666666,
-          "floor": 18.75,
-          "middle": 5.598958333333334,
-          "haul": 1.953125
+          "bust": 75.78125,
+          "floor": 17.447916666666664,
+          "middle": 4.427083333333334,
+          "haul": 2.34375
         },
         "simulations": 768,
         "components": {
           "appearance": 1.1796146782521937,
-          "attack": 0.8710064676148026,
+          "attack": 0.8703928892805713,
           "cleanSheet": 0,
           "saves": 0,
           "defensiveContribution": 0.0004878284547436861,
-          "bonus": 0.17547644769652032,
+          "bonus": 0.17546680287381294,
           "discipline": -0.06498295412231116,
-          "empiricalAnchor": 0.08796016458276447,
-          "calibrationAdjustment": -0.2879533410954258,
+          "empiricalAnchor": 0.08789820126415537,
+          "calibrationAdjustment": -0.2879122658288762,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -2158,32 +3539,32 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 1.961987810382406,
-        "volatility": 3.2481145054722993,
+        "projected": 1.9612671220343936,
+        "volatility": 3.2473550676669203,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 70,
         "floor": 0,
         "median": 1,
-        "ceiling": 5,
-        "sharpe": 0.600956760620217,
+        "ceiling": 6,
+        "sharpe": 0.6119026339464421,
         "probabilities": {
-          "bust": 75.13020833333334,
-          "floor": 15.755208333333334,
-          "middle": 5.078125,
-          "haul": 4.036458333333334
+          "bust": 69.921875,
+          "floor": 19.010416666666664,
+          "middle": 7.291666666666667,
+          "haul": 3.7760416666666665
         },
         "simulations": 768,
         "components": {
           "appearance": 0.9834343295897506,
-          "attack": 0.9989032513775044,
+          "attack": 0.9981995764728661,
           "cleanSheet": 0,
           "saves": 0,
           "defensiveContribution": 0.00012099881467272596,
-          "bonus": 0.24568012062700742,
+          "bonus": 0.24566661715553145,
           "discipline": -0.03146490964814891,
-          "empiricalAnchor": 0.07022325608510045,
-          "calibrationAdjustment": -0.30490923646348045,
+          "empiricalAnchor": 0.07017378748745506,
+          "calibrationAdjustment": -0.30486327783773337,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -2206,8 +3587,8 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.9422713718463099,
-        "volatility": 2.5202424268481938,
+        "projected": 0.9418834245261307,
+        "volatility": 2.5196929588021373,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 67,
@@ -2224,14 +3605,14 @@
         "simulations": 768,
         "components": {
           "appearance": 0.5977371009165335,
-          "attack": 0.5470797429515621,
+          "attack": 0.5466943539907994,
           "cleanSheet": 0,
           "saves": 0,
           "defensiveContribution": 0.009579798665680568,
-          "bonus": 0.10236529891616074,
+          "bonus": 0.10235967254765148,
           "discipline": -0.06669952922599642,
-          "empiricalAnchor": 0.03076392327918601,
-          "calibrationAdjustment": -0.27855496365681665,
+          "empiricalAnchor": 0.030742251710142734,
+          "calibrationAdjustment": -0.27853022407868044,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -2302,8 +3683,8 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 1.484125287564571,
-        "volatility": 2.7025986679321874,
+        "projected": 1.483889057869463,
+        "volatility": 2.7023464543620492,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 74,
@@ -2320,14 +3701,14 @@
         "simulations": 768,
         "components": {
           "appearance": 0.9420851267829818,
-          "attack": 0.506654634985147,
-          "cleanSheet": 0.07754263781849154,
+          "attack": 0.5062977233908899,
+          "cleanSheet": 0.07766523165595375,
           "saves": 0,
           "defensiveContribution": 0.07954484473878509,
-          "bonus": 0.11680902231406716,
+          "bonus": 0.11680260206607586,
           "discipline": -0.04057889495735007,
-          "empiricalAnchor": 0.05447966259089046,
-          "calibrationAdjustment": -0.2524117467084419,
+          "empiricalAnchor": 0.05444763097924048,
+          "calibrationAdjustment": -0.2523752067871139,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -2368,14 +3749,14 @@
         "simulations": 768,
         "components": {
           "appearance": 0.1531248,
-          "attack": 0.0046891335854947255,
-          "cleanSheet": 0.04899151566604298,
+          "attack": 0.004685830337032915,
+          "cleanSheet": 0.04909445110380646,
           "saves": 0.05138606665216372,
           "defensiveContribution": 0,
-          "bonus": 0.01775226199530511,
+          "bonus": 0.0177512862665287,
           "discipline": -0.002965065955555556,
-          "empiricalAnchor": 0.017345372946446204,
-          "calibrationAdjustment": -0.2730360848898972,
+          "empiricalAnchor": 0.01735305365709513,
+          "calibrationAdjustment": -0.2731424220610713,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -2398,15 +3779,15 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.473265670878601,
-        "volatility": 1.6609589253815171,
+        "projected": 0.47340363361512827,
+        "volatility": 1.6611486304101302,
         "risk": "High",
         "confidence": "Low",
         "dataQuality": 44,
         "floor": 0,
         "median": 0,
         "ceiling": 2,
-        "sharpe": 0.3784575092659748,
+        "sharpe": 0.3782076996226912,
         "probabilities": {
           "bust": 93.88020833333334,
           "floor": 5.078125,
@@ -2416,14 +3797,14 @@
         "simulations": 768,
         "components": {
           "appearance": 0.46411996005761774,
-          "attack": 0.17345582334224013,
-          "cleanSheet": 0.08531904097227627,
+          "attack": 0.17333363282000386,
+          "cleanSheet": 0.08560515828706301,
           "saves": 0,
           "defensiveContribution": 0.08038596487684913,
-          "bonus": 0.058388277267578025,
+          "bonus": 0.058385068035855886,
           "discipline": -0.004987069718208884,
-          "empiricalAnchor": 0.03999769530246628,
-          "calibrationAdjustment": -0.4234140212222178,
+          "empiricalAnchor": 0.04001540669588461,
+          "calibrationAdjustment": -0.4234544874399372,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -2446,32 +3827,32 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 1.7344325059238315,
-        "volatility": 2.403111923893769,
+        "projected": 1.735028366806814,
+        "volatility": 2.4036009704335366,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 66,
         "floor": 0,
         "median": 1,
         "ceiling": 4,
-        "sharpe": 0.8028664126271754,
+        "sharpe": 0.7684160428560722,
         "probabilities": {
-          "bust": 76.30208333333334,
-          "floor": 18.75,
-          "middle": 3.90625,
-          "haul": 1.0416666666666665
+          "bust": 77.34375,
+          "floor": 18.619791666666664,
+          "middle": 3.515625,
+          "haul": 0.5208333333333333
         },
         "simulations": 768,
         "components": {
           "appearance": 1.2041158433684211,
-          "attack": 0.5295061078100203,
-          "cleanSheet": 0.15374040174940223,
+          "attack": 0.5291330985527126,
+          "cleanSheet": 0.1548461483763818,
           "saves": 0,
           "defensiveContribution": 0.4717427552816386,
-          "bonus": 0.13086462586928654,
+          "bonus": 0.130857433074289,
           "discipline": -0.15550877897909995,
-          "empiricalAnchor": 0.10182655190728279,
-          "calibrationAdjustment": -0.7018550010831206,
+          "empiricalAnchor": 0.10187164175827605,
+          "calibrationAdjustment": -0.7020297746258048,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -2494,8 +3875,8 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.5643237775264651,
-        "volatility": 2.0306426014878,
+        "projected": 0.5641884454013933,
+        "volatility": 2.0304332034185126,
         "risk": "High",
         "confidence": "Low",
         "dataQuality": 37,
@@ -2512,14 +3893,14 @@
         "simulations": 768,
         "components": {
           "appearance": 0.41217845221052635,
-          "attack": 0.24115767020030435,
-          "cleanSheet": 0.020825067153671984,
+          "attack": 0.24098778728086553,
+          "cleanSheet": 0.02085799129669318,
           "saves": 0,
           "defensiveContribution": 0.0019170856404094063,
-          "bonus": 0.03658590070113643,
+          "bonus": 0.0365838898071932,
           "discipline": -0.014403907213473684,
-          "empiricalAnchor": 0.029416478768221052,
-          "calibrationAdjustment": -0.1633529699343308,
+          "empiricalAnchor": 0.029399183190766957,
+          "calibrationAdjustment": -0.1633320368115876,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -2590,8 +3971,8 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.3531270994588812,
-        "volatility": 1.5194485594620546,
+        "projected": 0.3532252796574493,
+        "volatility": 1.519575772709052,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 57,
@@ -2608,14 +3989,14 @@
         "simulations": 768,
         "components": {
           "appearance": 0.43524888259632355,
-          "attack": 0.19017629105566924,
-          "cleanSheet": 0.08115584452378156,
+          "attack": 0.1900423218416452,
+          "cleanSheet": 0.08140811874978185,
           "saves": 0,
           "defensiveContribution": 0.07007498262830457,
-          "bonus": 0.025894384760276702,
+          "bonus": 0.025892961510869682,
           "discipline": -0.07984813040651802,
-          "empiricalAnchor": 0.02279967387557474,
-          "calibrationAdjustment": -0.39237482957453107,
+          "empiricalAnchor": 0.02280976980712195,
+          "calibrationAdjustment": -0.3924036270700795,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -2686,8 +4067,8 @@
         "fixture": "SUN (A)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.9372597568897998,
-        "volatility": 2.394063405794772,
+        "projected": 0.9370465212519474,
+        "volatility": 2.3937679594233026,
         "risk": "High",
         "confidence": "Low",
         "dataQuality": 44,
@@ -2704,14 +4085,14 @@
         "simulations": 768,
         "components": {
           "appearance": 0.590014076631579,
-          "attack": 0.3845196713590527,
-          "cleanSheet": 0.040047361939037386,
+          "attack": 0.3842487974353749,
+          "cleanSheet": 0.04011067626414246,
           "saves": 0,
           "defensiveContribution": 0.027966692772825177,
-          "bonus": 0.07601562259071132,
+          "bonus": 0.07601144449608663,
           "discipline": -0.037755338061598455,
-          "empiricalAnchor": 0.05864586656836756,
-          "calibrationAdjustment": -0.20219419691017504,
+          "empiricalAnchor": 0.05861138541460379,
+          "calibrationAdjustment": -0.2021612137010662,
           "fixtureDifficulty": 0,
           "sportsbookMarket": 0
         },
@@ -2734,33 +4115,33 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 1.4604828552130071,
-        "volatility": 2.2953413443024937,
+        "projected": 1.4609909704112278,
+        "volatility": 2.2958053673095686,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 71,
         "floor": 0,
         "median": 1,
         "ceiling": 4,
-        "sharpe": 0.7656937526266411,
+        "sharpe": 0.6966999501581904,
         "probabilities": {
-          "bust": 78.38541666666666,
-          "floor": 18.359375,
-          "middle": 2.734375,
-          "haul": 0.5208333333333333
+          "bust": 80.46875,
+          "floor": 14.192708333333334,
+          "middle": 4.296875,
+          "haul": 1.0416666666666665
         },
         "simulations": 768,
         "components": {
           "appearance": 1.0660635323776644,
-          "attack": 0.2387583090068887,
-          "cleanSheet": 0.46874330978015893,
+          "attack": 0.2385763451635513,
+          "cleanSheet": 0.46955128005375363,
           "saves": 0,
           "defensiveContribution": 0.24182484427900278,
-          "bonus": 0.07938326872027208,
+          "bonus": 0.07937792243502033,
           "discipline": -0.07841011269833514,
-          "empiricalAnchor": 0.08403061359700123,
-          "calibrationAdjustment": -0.6399109098496456,
-          "fixtureDifficulty": 0.041184191471816955,
+          "empiricalAnchor": 0.08406710527238886,
+          "calibrationAdjustment": -0.6400599464718184,
+          "fixtureDifficulty": 0.04119707680162854,
           "sportsbookMarket": 0
         },
         "news": "",
@@ -2782,33 +4163,33 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 2.817138817464675,
-        "volatility": 2.186650940742933,
+        "projected": 2.8185368379487628,
+        "volatility": 2.1872358285093227,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 60,
         "floor": 1,
         "median": 2,
         "ceiling": 5,
-        "sharpe": 1.6387836117055314,
+        "sharpe": 1.561951234319467,
         "probabilities": {
-          "bust": 51.822916666666664,
-          "floor": 41.66666666666667,
-          "middle": 6.119791666666666,
-          "haul": 0.390625
+          "bust": 55.208333333333336,
+          "floor": 38.80208333333333,
+          "middle": 5.208333333333334,
+          "haul": 0.78125
         },
         "simulations": 768,
         "components": {
           "appearance": 1.9025782759002772,
-          "attack": 0.06684399691052685,
-          "cleanSheet": 0.7585256284644686,
+          "attack": 0.06679305338260329,
+          "cleanSheet": 0.7602135336563132,
           "saves": 0.5508948424623196,
           "defensiveContribution": 0,
-          "bonus": 0.3784658786111819,
+          "bonus": 0.3784403897823931,
           "discipline": -0.03804584788033242,
-          "empiricalAnchor": 0.13966317938708425,
-          "calibrationAdjustment": -0.9417871363908512,
-          "fixtureDifficulty": 0.07370443046775543,
+          "empiricalAnchor": 0.13972383041874564,
+          "calibrationAdjustment": -0.9420612397735577,
+          "fixtureDifficulty": 0.07373721721024173,
           "sportsbookMarket": 0
         },
         "news": "",
@@ -2896,15 +4277,15 @@
         "simulations": 768,
         "components": {
           "appearance": 0.1655552,
-          "attack": 0.007262744205187802,
-          "cleanSheet": 0.08308389137437486,
+          "attack": 0.00725720908117788,
+          "cleanSheet": 0.08318640137256005,
           "saves": 0.057581574192212166,
           "defensiveContribution": 0,
-          "bonus": 0.07645321303221607,
+          "bonus": 0.07644806407964869,
           "discipline": 0,
-          "empiricalAnchor": 0.033756689146100805,
-          "calibrationAdjustment": -0.4040133119500917,
-          "fixtureDifficulty": 0.008307711999021417,
+          "empiricalAnchor": 0.033771348543310355,
+          "calibrationAdjustment": -0.4041197972689091,
+          "fixtureDifficulty": 0.008309799946449203,
           "sportsbookMarket": 0
         },
         "news": "",
@@ -2974,33 +4355,33 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 3.057000734319288,
-        "volatility": 2.8834066894453865,
+        "projected": 3.05775510026987,
+        "volatility": 2.883856060921345,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 73,
         "floor": 0,
         "median": 2,
         "ceiling": 6,
-        "sharpe": 1.0866807256846513,
+        "sharpe": 1.104765011913029,
         "probabilities": {
-          "bust": 52.083333333333336,
-          "floor": 33.85416666666667,
-          "middle": 10.807291666666668,
-          "haul": 3.2552083333333335
+          "bust": 51.692708333333336,
+          "floor": 36.06770833333333,
+          "middle": 9.635416666666668,
+          "haul": 2.604166666666667
         },
         "simulations": 768,
         "components": {
           "appearance": 1.6546728500609418,
-          "attack": 0.6468347955528495,
-          "cleanSheet": 0.6843961772934595,
+          "attack": 0.6463418261316269,
+          "cleanSheet": 0.6858135739589273,
           "saves": 0,
           "defensiveContribution": 0.9276222335305032,
-          "bonus": 0.18171626871674512,
+          "bonus": 0.18170403053327008,
           "discipline": -0.14750765222500659,
-          "empiricalAnchor": 0.14608998132877205,
-          "calibrationAdjustment": -1.036823919938978,
-          "fixtureDifficulty": 0.0802710716521231,
+          "empiricalAnchor": 0.14615342330483097,
+          "calibrationAdjustment": -1.0370451850252236,
+          "fixtureDifficulty": 0.08029020167245271,
           "sportsbookMarket": 0
         },
         "news": "",
@@ -3022,33 +4403,33 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 2.533122635936388,
-        "volatility": 2.6499494264284436,
+        "projected": 2.5337428713525796,
+        "volatility": 2.6503411831715904,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 73,
         "floor": 0,
         "median": 2,
-        "ceiling": 5,
-        "sharpe": 1.027501848081794,
+        "ceiling": 6,
+        "sharpe": 1.0092599640524114,
         "probabilities": {
           "bust": 61.848958333333336,
-          "floor": 29.947916666666668,
-          "middle": 6.25,
-          "haul": 1.953125
+          "floor": 27.473958333333332,
+          "middle": 8.463541666666668,
+          "haul": 2.213541666666667
         },
         "simulations": 768,
         "components": {
           "appearance": 1.5724456575290857,
-          "attack": 0.7818497717872377,
-          "cleanSheet": 0.6360854374817739,
+          "attack": 0.7812539039827676,
+          "cleanSheet": 0.6374408007069583,
           "saves": 0,
           "defensiveContribution": 0.27583656101760046,
-          "bonus": 0.18231297779736522,
+          "bonus": 0.18230069942687083,
           "discipline": -0.14890576380700624,
-          "empiricalAnchor": 0.12651511352982578,
-          "calibrationAdjustment": -0.8930171193994947,
-          "fixtureDifficulty": 0.06717921088893908,
+          "empiricalAnchor": 0.1265700547977392,
+          "calibrationAdjustment": -0.8931990423014371,
+          "fixtureDifficulty": 0.06719493948341215,
           "sportsbookMarket": 0
         },
         "news": "",
@@ -3070,15 +4451,15 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.09346250643242178,
-        "volatility": 1.265142720989216,
+        "projected": 0.09354001024359966,
+        "volatility": 1.2652255043446823,
         "risk": "High",
         "confidence": "Low",
         "dataQuality": 45,
         "floor": 0,
         "median": 0,
         "ceiling": 0,
-        "sharpe": 0.20461309523809523,
+        "sharpe": 0.25410245139307464,
         "probabilities": {
           "bust": 99.609375,
           "floor": 0.390625,
@@ -3088,15 +4469,15 @@
         "simulations": 768,
         "components": {
           "appearance": 0.21521631865866483,
-          "attack": 0.039153043687721475,
-          "cleanSheet": 0.09335163128279311,
+          "attack": 0.03912320414690126,
+          "cleanSheet": 0.09347088046152657,
           "saves": 0,
           "defensiveContribution": 0.07977135130073626,
-          "bonus": 0.016321815396749567,
+          "bonus": 0.016320716159059504,
           "discipline": -0.020753591648306095,
-          "empiricalAnchor": 0.02746300233386255,
-          "calibrationAdjustment": -0.3570610645797999,
-          "fixtureDifficulty": 0.008833795510043596,
+          "empiricalAnchor": 0.027474928594107932,
+          "calibrationAdjustment": -0.35708379742909063,
+          "fixtureDifficulty": 0.00883576093475863,
           "sportsbookMarket": 0
         },
         "news": "Illness - 75% chance of playing",
@@ -3118,33 +4499,33 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 2.425280425110194,
-        "volatility": 2.481733012883434,
+        "projected": 2.426266144857323,
+        "volatility": 2.4822954795981658,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 73,
         "floor": 0,
         "median": 2,
         "ceiling": 5,
-        "sharpe": 1.1236759299600707,
+        "sharpe": 1.190070094938152,
         "probabilities": {
-          "bust": 64.0625,
-          "floor": 27.734375,
-          "middle": 7.161458333333333,
-          "haul": 1.0416666666666665
+          "bust": 64.19270833333334,
+          "floor": 29.036458333333332,
+          "middle": 6.25,
+          "haul": 0.5208333333333333
         },
         "simulations": 768,
         "components": {
           "appearance": 1.6910987278182827,
-          "attack": 0.2986937282206699,
-          "cleanSheet": 0.6892295311483523,
+          "attack": 0.2984660860540208,
+          "cleanSheet": 0.6906930705912837,
           "saves": 0,
           "defensiveContribution": 0.3686952077728396,
-          "bonus": 0.1836415752529874,
+          "bonus": 0.18362920740443178,
           "discipline": -0.07645847637150822,
-          "empiricalAnchor": 0.11816341132557476,
-          "calibrationAdjustment": -0.8477832800570044,
-          "fixtureDifficulty": 0.06417771970916064,
+          "empiricalAnchor": 0.11821472572950696,
+          "calibrationAdjustment": -0.8480724041415342,
+          "fixtureDifficulty": 0.06420271664703625,
           "sportsbookMarket": 0
         },
         "news": "",
@@ -3262,15 +4643,15 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 1.764518208778354,
-        "volatility": 2.5520558220250997,
+        "projected": 1.7649241789394783,
+        "volatility": 2.5524293028396725,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 70,
         "floor": 0,
         "median": 1,
         "ceiling": 5,
-        "sharpe": 0.769085934494013,
+        "sharpe": 0.7697081674303098,
         "probabilities": {
           "bust": 72.91666666666666,
           "floor": 20.442708333333336,
@@ -3280,15 +4661,15 @@
         "simulations": 768,
         "components": {
           "appearance": 1.0852024002836567,
-          "attack": 0.4877983156036766,
-          "cleanSheet": 0.45227582320686116,
+          "attack": 0.48742655197103063,
+          "cleanSheet": 0.45313600182202,
           "saves": 0,
           "defensiveContribution": 0.38648817885081477,
-          "bonus": 0.09631585190298171,
+          "bonus": 0.09630936524619824,
           "discipline": -0.11653307929136485,
-          "empiricalAnchor": 0.09928933192926567,
-          "calibrationAdjustment": -0.7263186137075377,
-          "fixtureDifficulty": 0.04883993769580197,
+          "empiricalAnchor": 0.09933244995393693,
+          "calibrationAdjustment": -0.7264376898968135,
+          "fixtureDifficulty": 0.048850232722280396,
           "sportsbookMarket": 0
         },
         "news": "",
@@ -3358,33 +4739,33 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 1.6090792313143334,
-        "volatility": 2.303285916859717,
+        "projected": 1.6095957251322064,
+        "volatility": 2.303706542053421,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 57,
         "floor": 0,
         "median": 1,
         "ceiling": 4,
-        "sharpe": 0.8213740328990495,
+        "sharpe": 0.8167994845599913,
         "probabilities": {
-          "bust": 77.99479166666666,
-          "floor": 17.057291666666664,
-          "middle": 4.427083333333334,
+          "bust": 75.13020833333334,
+          "floor": 20.3125,
+          "middle": 4.036458333333334,
           "haul": 0.5208333333333333
         },
         "simulations": 768,
         "components": {
           "appearance": 1.1942343663157897,
-          "attack": 0.35482057782906967,
-          "cleanSheet": 0.5524153892887347,
+          "attack": 0.3545501599478845,
+          "cleanSheet": 0.5533141267529346,
           "saves": 0,
           "defensiveContribution": 0.023223950052065925,
-          "bonus": 0.10124833018564777,
+          "bonus": 0.10124151133750554,
           "discipline": -0.05882386903455817,
-          "empiricalAnchor": 0.10704778490211628,
-          "calibrationAdjustment": -0.6650872982245328,
-          "fixtureDifficulty": 0.0445915005791937,
+          "empiricalAnchor": 0.1070942721625372,
+          "calibrationAdjustment": -0.6652387924019525,
+          "fixtureDifficulty": 0.044604598383022775,
           "sportsbookMarket": 0
         },
         "news": "",
@@ -3406,33 +4787,33 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.6886244693426226,
-        "volatility": 2.252073320274585,
+        "projected": 0.6884004433676407,
+        "volatility": 2.2516933074411996,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 73,
         "floor": 0,
         "median": 0,
         "ceiling": 2,
-        "sharpe": 0.34896679230159094,
+        "sharpe": 0.3576494162823163,
         "probabilities": {
-          "bust": 92.70833333333334,
-          "floor": 4.817708333333334,
+          "bust": 90.234375,
+          "floor": 6.380208333333333,
           "middle": 2.213541666666667,
-          "haul": 0.26041666666666663
+          "haul": 1.171875
         },
         "simulations": 768,
         "components": {
           "appearance": 0.3858225074338088,
-          "attack": 0.3851026831561088,
-          "cleanSheet": 0.05053211846717106,
+          "attack": 0.3848091865042096,
+          "cleanSheet": 0.05058707043469435,
           "saves": 0,
           "defensiveContribution": 0.007049792335623026,
-          "bonus": 0.058124570569385796,
+          "bonus": 0.05812065600981412,
           "discipline": -0.01675639135642164,
-          "empiricalAnchor": 0.025853997433282636,
-          "calibrationAdjustment": -0.20710480869633585,
-          "fixtureDifficulty": 0.017563319177234527,
+          "empiricalAnchor": 0.025837778447807738,
+          "calibrationAdjustment": -0.2070701564418953,
+          "fixtureDifficulty": 0.017558247055088905,
           "sportsbookMarket": 0
         },
         "news": "Knee injury - 50% chance of playing",
@@ -3454,15 +4835,15 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.4433926043950406,
-        "volatility": 1.8962493840301717,
+        "projected": 0.44328251421134945,
+        "volatility": 1.8960747634412671,
         "risk": "High",
         "confidence": "Low",
         "dataQuality": 46,
         "floor": 0,
         "median": 0,
         "ceiling": 1,
-        "sharpe": 0.28145382822834186,
+        "sharpe": 0.2803204403077475,
         "probabilities": {
           "bust": 96.35416666666666,
           "floor": 2.473958333333333,
@@ -3472,15 +4853,15 @@
         "simulations": 768,
         "components": {
           "appearance": 0.37728054790470916,
-          "attack": 0.17280124321042623,
-          "cleanSheet": 0.025750993033954245,
+          "attack": 0.17266954694201633,
+          "cleanSheet": 0.02577899636680113,
           "saves": 0,
           "defensiveContribution": 0.0018913479223267127,
-          "bonus": 0.025829109466905982,
+          "bonus": 0.02582736993426598,
           "discipline": -0.045891300264601996,
-          "empiricalAnchor": 0.03456940970324788,
-          "calibrationAdjustment": -0.14883874658192753,
-          "fixtureDifficulty": 0.011612379430920972,
+          "empiricalAnchor": 0.03454772327911561,
+          "calibrationAdjustment": -0.14882171787328347,
+          "fixtureDifficulty": 0.011609886903620303,
           "sportsbookMarket": 0
         },
         "news": "",
@@ -3550,8 +4931,8 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.8838373299507258,
-        "volatility": 2.2601143933398813,
+        "projected": 0.8837184237198134,
+        "volatility": 2.2599641179741203,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 73,
@@ -3568,15 +4949,15 @@
         "simulations": 768,
         "components": {
           "appearance": 0.6400139877260526,
-          "attack": 0.2693014820324079,
-          "cleanSheet": 0.08619995832341791,
+          "attack": 0.2690962404519539,
+          "cleanSheet": 0.08629369785886555,
           "saves": 0,
           "defensiveContribution": 0.039807645881702464,
-          "bonus": 0.057641714378579866,
+          "bonus": 0.05763783233829057,
           "discipline": -0.03835297292004454,
-          "empiricalAnchor": 0.034933003139204576,
-          "calibrationAdjustment": -0.20570748861059496,
-          "fixtureDifficulty": 0.021363623893359218,
+          "empiricalAnchor": 0.034911088622040586,
+          "calibrationAdjustment": -0.20568909623904752,
+          "fixtureDifficulty": 0.021360931763899194,
           "sportsbookMarket": 0
         },
         "news": "Calf injury - 75% chance of playing",
@@ -3694,8 +5075,8 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.38431470384351213,
-        "volatility": 1.8296158130666773,
+        "projected": 0.38424000213729126,
+        "volatility": 1.8294959244686908,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 60,
@@ -3712,15 +5093,15 @@
         "simulations": 768,
         "components": {
           "appearance": 0.3171067970589474,
-          "attack": 0.14426097021410608,
-          "cleanSheet": 0.036918733376914786,
+          "attack": 0.1441510252212263,
+          "cleanSheet": 0.03695888124918036,
           "saves": 0,
           "defensiveContribution": 0.017110300990748385,
-          "bonus": 0.028504747208534832,
+          "bonus": 0.02850282747768899,
           "discipline": -0.018052243467906307,
-          "empiricalAnchor": 0.023177098705828146,
-          "calibrationAdjustment": -0.16471170024366127,
-          "fixtureDifficulty": 0.010765223609552454,
+          "empiricalAnchor": 0.02316255901894877,
+          "calibrationAdjustment": -0.16470014541154265,
+          "fixtureDifficulty": 0.010763532304879142,
           "sportsbookMarket": 0
         },
         "news": "Unspecified injury - 75% chance of playing",
@@ -3790,8 +5171,8 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.5840270722044787,
-        "volatility": 2.061307635405578,
+        "projected": 0.5838731861762847,
+        "volatility": 2.061066784357964,
         "risk": "High",
         "confidence": "Low",
         "dataQuality": 37,
@@ -3808,15 +5189,15 @@
         "simulations": 768,
         "components": {
           "appearance": 0.41203077894736845,
-          "attack": 0.24673744764368327,
-          "cleanSheet": 0.03195409898783018,
+          "attack": 0.24654940269372838,
+          "cleanSheet": 0.031988847988328864,
           "saves": 0,
           "defensiveContribution": 0.0022032087341061633,
-          "bonus": 0.03698779564582205,
+          "bonus": 0.036985304600674326,
           "discipline": -0.01439874665263158,
-          "empiricalAnchor": 0.03491315712098647,
-          "calibrationAdjustment": -0.1664006682226864,
-          "fixtureDifficulty": 0.014714269420140536,
+          "empiricalAnchor": 0.03489125505382299,
+          "calibrationAdjustment": -0.16637686518911288,
+          "fixtureDifficulty": 0.014710785320890207,
           "sportsbookMarket": 0
         },
         "news": "",
@@ -3838,8 +5219,8 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 1.604414463676103,
-        "volatility": 2.6482234761421988,
+        "projected": 1.6041546767862735,
+        "volatility": 2.647984795014796,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 65,
@@ -3856,15 +5237,15 @@
         "simulations": 768,
         "components": {
           "appearance": 1.1092286331213297,
-          "attack": 0.5388846932915501,
-          "cleanSheet": 0.1474693189244069,
+          "attack": 0.5384739954175581,
+          "cleanSheet": 0.14762968681457322,
           "saves": 0,
           "defensiveContribution": 0.010255326291226417,
-          "bonus": 0.09063366227985371,
+          "bonus": 0.09062755830580767,
           "discipline": -0.10927922117439824,
-          "empiricalAnchor": 0.06939996292235429,
-          "calibrationAdjustment": -0.2521779119802199,
-          "fixtureDifficulty": 0.03640377207169254,
+          "empiricalAnchor": 0.06935642625095556,
+          "calibrationAdjustment": -0.2521377282407786,
+          "fixtureDifficulty": 0.036397890294648017,
           "sportsbookMarket": 0
         },
         "news": "",
@@ -3886,33 +5267,33 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 2.1227247230018245,
-        "volatility": 3.2455717849614705,
+        "projected": 2.1218521595325113,
+        "volatility": 3.2447402596189487,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 65,
         "floor": 0,
         "median": 1,
-        "ceiling": 5,
-        "sharpe": 0.6877424647821736,
+        "ceiling": 6,
+        "sharpe": 0.6337229623279446,
         "probabilities": {
-          "bust": 72.52604166666666,
-          "floor": 19.140625,
-          "middle": 6.510416666666667,
-          "haul": 1.8229166666666667
+          "bust": 72.00520833333334,
+          "floor": 17.578125,
+          "middle": 6.640625,
+          "haul": 3.7760416666666665
         },
         "simulations": 768,
         "components": {
           "appearance": 1.1328867630803325,
-          "attack": 1.102402774385532,
+          "attack": 1.1015626048996305,
           "cleanSheet": 0,
           "saves": 0,
           "defensiveContribution": 0.00007478058658910324,
-          "bonus": 0.1889783741617266,
+          "bonus": 0.18896564689172415,
           "discipline": -0.09880508757091307,
-          "empiricalAnchor": 0.09881635688043548,
-          "calibrationAdjustment": -0.3016292385218784,
-          "fixtureDifficulty": 0.04753635218673935,
+          "empiricalAnchor": 0.09874104639529525,
+          "calibrationAdjustment": -0.3015735947501472,
+          "fixtureDifficulty": 0.047518152044757844,
           "sportsbookMarket": 0
         },
         "news": "",
@@ -3934,8 +5315,8 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.4279405669045725,
-        "volatility": 1.9951153727975077,
+        "projected": 0.427692273328843,
+        "volatility": 1.994702590504424,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 64,
@@ -3952,15 +5333,15 @@
         "simulations": 768,
         "components": {
           "appearance": 0.31849620315270394,
-          "attack": 0.31147623249964046,
+          "attack": 0.31123884845797234,
           "cleanSheet": 0,
           "saves": 0,
           "defensiveContribution": 0.00015968506507897196,
-          "bonus": 0.07134988777486893,
+          "bonus": 0.07134508251982119,
           "discipline": -0.013216692750728374,
-          "empiricalAnchor": 0.028785374859789194,
-          "calibrationAdjustment": -0.2891101236967806,
-          "fixtureDifficulty": 0.014059817462771629,
+          "empiricalAnchor": 0.028763436785829873,
+          "calibrationAdjustment": -0.2890942899018348,
+          "fixtureDifficulty": 0.014054638494719218,
           "sportsbookMarket": 0
         },
         "news": "Hamstring injury - 75% chance of playing",
@@ -3982,8 +5363,8 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.44130081481642425,
-        "volatility": 1.6134532068258824,
+        "projected": 0.44143856962415146,
+        "volatility": 1.6136355477368305,
         "risk": "High",
         "confidence": "Low",
         "dataQuality": 40,
@@ -4000,15 +5381,15 @@
         "simulations": 768,
         "components": {
           "appearance": 0.4588599983157895,
-          "attack": 0.12313074143903836,
-          "cleanSheet": 0.1778210642686157,
+          "attack": 0.12303690033655094,
+          "cleanSheet": 0.17807271588305149,
           "saves": 0,
           "defensiveContribution": 0.038197191009488124,
-          "bonus": 0.03876568501983677,
+          "bonus": 0.03876307423782393,
           "discipline": -0.03429738645547202,
-          "empiricalAnchor": 0.05287147535482213,
-          "calibrationAdjustment": -0.4140479541356943,
-          "fixtureDifficulty": 0.016771544489257217,
+          "empiricalAnchor": 0.05289443566218304,
+          "calibrationAdjustment": -0.4140883593652636,
+          "fixtureDifficulty": 0.016775037823321903,
           "sportsbookMarket": 0
         },
         "news": "",
@@ -4030,8 +5411,8 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 1.6001774524170391,
-        "volatility": 2.9121064288662777,
+        "projected": 1.599877116716855,
+        "volatility": 2.9117600677238116,
         "risk": "High",
         "confidence": "Medium",
         "dataQuality": 55,
@@ -4048,15 +5429,15 @@
         "simulations": 768,
         "components": {
           "appearance": 0.8531267048421053,
-          "attack": 0.5255430620891662,
-          "cleanSheet": 0.10508390090402193,
+          "attack": 0.525142532215191,
+          "cleanSheet": 0.10519817608750646,
           "saves": 0,
           "defensiveContribution": 0.24924854322674758,
-          "bonus": 0.11054174493259127,
+          "bonus": 0.11053430019379223,
           "discipline": -0.050607100992629425,
-          "empiricalAnchor": 0.0846318431816452,
-          "calibrationAdjustment": -0.27739124576660923,
-          "fixtureDifficulty": 0.03681507251340488,
+          "empiricalAnchor": 0.08457875109641469,
+          "calibrationAdjustment": -0.27734478995227274,
+          "fixtureDifficulty": 0.036808272679786924,
           "sportsbookMarket": 0
         },
         "news": "",
@@ -4078,8 +5459,8 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.574850288778783,
-        "volatility": 2.0444751106845613,
+        "projected": 0.5747083010595806,
+        "volatility": 2.0442550150749144,
         "risk": "High",
         "confidence": "Low",
         "dataQuality": 43,
@@ -4096,15 +5477,15 @@
         "simulations": 768,
         "components": {
           "appearance": 0.41688589052631575,
-          "attack": 0.228989542468347,
-          "cleanSheet": 0.03256141867251727,
+          "attack": 0.22881502365304404,
+          "cleanSheet": 0.0325968281126057,
           "saves": 0,
           "defensiveContribution": 0.0026275293010437615,
-          "bonus": 0.03753194648138308,
+          "bonus": 0.03752941878889602,
           "discipline": -0.014610575713684213,
-          "empiricalAnchor": 0.03556862070964854,
-          "calibrationAdjustment": -0.16470408366678813,
-          "fixtureDifficulty": 0.0145010661263838,
+          "empiricalAnchor": 0.03554630745058132,
+          "calibrationAdjustment": -0.16468212105922164,
+          "fixtureDifficulty": 0.01449785141409421,
           "sportsbookMarket": 0
         },
         "news": "",
@@ -4126,8 +5507,8 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.4769863331560531,
-        "volatility": 1.9947134444942944,
+        "projected": 0.4767660265126783,
+        "volatility": 1.9943945739638909,
         "risk": "High",
         "confidence": "Low",
         "dataQuality": 19,
@@ -4144,15 +5525,15 @@
         "simulations": 768,
         "components": {
           "appearance": 0.41181598147368426,
-          "attack": 0.27126480791087204,
+          "attack": 0.27105807002930904,
           "cleanSheet": 0,
           "saves": 0,
           "defensiveContribution": 0.00000740938938791393,
-          "bonus": 0.03960912148362823,
+          "bonus": 0.039606453898059675,
           "discipline": -0.013082945802105264,
-          "empiricalAnchor": 0.03273768580663658,
-          "calibrationAdjustment": -0.2653657271060508,
-          "fixtureDifficulty": 0.014555922750237316,
+          "empiricalAnchor": 0.032712735574931026,
+          "calibrationAdjustment": -0.26535167805058835,
+          "fixtureDifficulty": 0.014551327540456183,
           "sportsbookMarket": 0
         },
         "news": "",
@@ -4174,8 +5555,8 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.7497408463190064,
-        "volatility": 2.2256670891824992,
+        "projected": 0.7495527315770253,
+        "volatility": 2.2253888801076256,
         "risk": "High",
         "confidence": "Low",
         "dataQuality": 39,
@@ -4192,15 +5573,15 @@
         "simulations": 768,
         "components": {
           "appearance": 0.49840695915789485,
-          "attack": 0.31124581110084487,
-          "cleanSheet": 0.046320218667678215,
+          "attack": 0.31100860266924657,
+          "cleanSheet": 0.046370590336808834,
           "saves": 0,
           "defensiveContribution": 0.003114595044113121,
-          "bonus": 0.04972334125493597,
+          "bonus": 0.049719992499331615,
           "discipline": -0.019356487212912287,
-          "empiricalAnchor": 0.04308218441712436,
-          "calibrationAdjustment": -0.18279577611067277,
-          "fixtureDifficulty": 0.01828503181234664,
+          "empiricalAnchor": 0.04305515767493134,
+          "calibrationAdjustment": -0.1827666785923887,
+          "fixtureDifficulty": 0.018280772748419882,
           "sportsbookMarket": 0
         },
         "news": "",
@@ -4270,8 +5651,8 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.2637562550047723,
-        "volatility": 1.7092799386796946,
+        "projected": 0.2636684401807644,
+        "volatility": 1.7091259451858574,
         "risk": "High",
         "confidence": "Low",
         "dataQuality": 18,
@@ -4288,15 +5669,15 @@
         "simulations": 768,
         "components": {
           "appearance": 0.2182976,
-          "attack": 0.146329668903985,
-          "cleanSheet": 0.021665476525630174,
+          "attack": 0.14621814730266855,
+          "cleanSheet": 0.02168903699763347,
           "saves": 0,
           "defensiveContribution": 0.0017177421694645652,
-          "bonus": 0.02181900513316624,
+          "bonus": 0.021817535672066544,
           "discipline": -0.008493783466666667,
-          "empiricalAnchor": 0.0190767218383837,
-          "calibrationAdjustment": -0.15665617609919075,
-          "fixtureDifficulty": 0.008243381002038475,
+          "empiricalAnchor": 0.019064754440490828,
+          "calibrationAdjustment": -0.1566425929348929,
+          "fixtureDifficulty": 0.008241392806189352,
           "sportsbookMarket": 0
         },
         "news": "",
@@ -4318,8 +5699,8 @@
         "fixture": "CRY (H)",
         "kickoffTime": "2026-12-20T14:00:00Z",
         "fixtureId": 160,
-        "projected": 0.03541021609613399,
-        "volatility": 1.2141348367450973,
+        "projected": 0.0354609219594732,
+        "volatility": 1.2141713298817682,
         "risk": "High",
         "confidence": "Low",
         "dataQuality": 18,
@@ -4336,15 +5717,15 @@
         "simulations": 768,
         "components": {
           "appearance": 0.1945984,
-          "attack": 0.05716570683127512,
-          "cleanSheet": 0.0826256635230911,
+          "attack": 0.057122139376951174,
+          "cleanSheet": 0.08272685315945814,
           "saves": 0,
           "defensiveContribution": 0.014931389191205149,
-          "bonus": 0.01614963034827959,
+          "bonus": 0.01614854270686668,
           "discipline": -0.008728763733333334,
-          "empiricalAnchor": 0.020825911736066547,
-          "calibrationAdjustment": -0.34215772180045023,
-          "fixtureDifficulty": 0.007403292899933023,
+          "empiricalAnchor": 0.02083495573060845,
+          "calibrationAdjustment": -0.34217259447228304,
+          "fixtureDifficulty": 0.007404578753563873,
           "sportsbookMarket": 0
         },
         "news": "",
