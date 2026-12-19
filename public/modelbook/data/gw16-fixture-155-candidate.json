@@ -1,0 +1,6042 @@
+{
+  "gameweek": 16,
+  "fixtureId": 155,
+  "fixtureKickoffTime": "2026-12-21T20:00:00Z",
+  "contentHashAlgorithm": "sha256",
+  "contentHash": "6388ef5d477cf734cf03092b8bf1e5ae534caa6957389a5337e38c43e6fdba57",
+  "snapshot": {
+    "schemaVersion": 2,
+    "gameweek": 16,
+    "eventName": "Gameweek 16",
+    "deadlineTime": "2026-12-19T11:00:00Z",
+    "generatedAt": "2026-12-19T20:34:38.965Z",
+    "modelVersion": "1.4.6",
+    "training": {
+      "trainedThroughGameweek": 15,
+      "targetGameweek": 16,
+      "updatedAt": "2026-12-19T20:34:38.965Z",
+      "source": "Official FPL live feed + 3 completed-season priors",
+      "method": "Walk-forward, minutes-weighted current-season blending",
+      "validation": "Historical walk-forward replay and archived Modelbook reports"
+    },
+    "source": "FPL Prism production projection engine",
+    "sportsbook": {
+      "available": false,
+      "configuredWeight": 0,
+      "calibrationStatus": "disabled-until-calibrated",
+      "fixtures": []
+    },
+    "playerCount": 73,
+    "fixtures": [
+      {
+        "code": 2645347,
+        "event": 16,
+        "finished": false,
+        "finished_provisional": true,
+        "id": 153,
+        "kickoff_time": "2026-12-19T12:30:00Z",
+        "minutes": 90,
+        "provisional_start_time": false,
+        "started": true,
+        "team_a": 17,
+        "team_a_score": 4,
+        "team_h": 4,
+        "team_h_score": 1,
+        "stats": [
+          {
+            "identifier": "goals_scored",
+            "a": [
+              {
+                "value": 2,
+                "element": 453
+              },
+              {
+                "value": 1,
+                "element": 458
+              },
+              {
+                "value": 1,
+                "element": 634
+              }
+            ],
+            "h": [
+              {
+                "value": 1,
+                "element": 95
+              }
+            ]
+          },
+          {
+            "identifier": "assists",
+            "a": [
+              {
+                "value": 1,
+                "element": 449
+              },
+              {
+                "value": 1,
+                "element": 453
+              },
+              {
+                "value": 1,
+                "element": 456
+              },
+              {
+                "value": 1,
+                "element": 457
+              }
+            ],
+            "h": [
+              {
+                "value": 1,
+                "element": 106
+              }
+            ]
+          },
+          {
+            "identifier": "own_goals",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "penalties_saved",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "penalties_missed",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "yellow_cards",
+            "a": [
+              {
+                "value": 1,
+                "element": 405
+              },
+              {
+                "value": 1,
+                "element": 456
+              },
+              {
+                "value": 1,
+                "element": 458
+              },
+              {
+                "value": 1,
+                "element": 464
+              }
+            ],
+            "h": []
+          },
+          {
+            "identifier": "red_cards",
+            "a": [],
+            "h": [
+              {
+                "value": 1,
+                "element": 82
+              }
+            ]
+          },
+          {
+            "identifier": "saves",
+            "a": [
+              {
+                "value": 2,
+                "element": 567
+              }
+            ],
+            "h": [
+              {
+                "value": 5,
+                "element": 83
+              },
+              {
+                "value": 1,
+                "element": 82
+              }
+            ]
+          },
+          {
+            "identifier": "bonus",
+            "a": [
+              {
+                "value": 3,
+                "element": 453
+              },
+              {
+                "value": 2,
+                "element": 456
+              },
+              {
+                "value": 1,
+                "element": 634
+              }
+            ],
+            "h": []
+          },
+          {
+            "identifier": "bps",
+            "a": [
+              {
+                "value": 67,
+                "element": 453
+              },
+              {
+                "value": 33,
+                "element": 456
+              },
+              {
+                "value": 31,
+                "element": 634
+              },
+              {
+                "value": 30,
+                "element": 458
+              },
+              {
+                "value": 25,
+                "element": 449
+              },
+              {
+                "value": 24,
+                "element": 457
+              },
+              {
+                "value": 14,
+                "element": 459
+              },
+              {
+                "value": 14,
+                "element": 567
+              },
+              {
+                "value": 12,
+                "element": 447
+              },
+              {
+                "value": 9,
+                "element": 405
+              },
+              {
+                "value": 7,
+                "element": 445
+              },
+              {
+                "value": 5,
+                "element": 559
+              },
+              {
+                "value": 3,
+                "element": 448
+              },
+              {
+                "value": 3,
+                "element": 454
+              },
+              {
+                "value": 3,
+                "element": 464
+              }
+            ],
+            "h": [
+              {
+                "value": 30,
+                "element": 95
+              },
+              {
+                "value": 15,
+                "element": 106
+              },
+              {
+                "value": 14,
+                "element": 98
+              },
+              {
+                "value": 12,
+                "element": 86
+              },
+              {
+                "value": 12,
+                "element": 105
+              },
+              {
+                "value": 10,
+                "element": 102
+              },
+              {
+                "value": 10,
+                "element": 565
+              },
+              {
+                "value": 5,
+                "element": 97
+              },
+              {
+                "value": 4,
+                "element": 94
+              },
+              {
+                "value": 4,
+                "element": 96
+              },
+              {
+                "value": 3,
+                "element": 87
+              },
+              {
+                "value": 3,
+                "element": 620
+              },
+              {
+                "value": 1,
+                "element": 88
+              },
+              {
+                "value": -8,
+                "element": 85
+              },
+              {
+                "value": -20,
+                "element": 82
+              }
+            ]
+          },
+          {
+            "identifier": "defensive_contribution",
+            "a": [
+              {
+                "value": 13,
+                "element": 448
+              },
+              {
+                "value": 13,
+                "element": 459
+              },
+              {
+                "value": 11,
+                "element": 449
+              },
+              {
+                "value": 10,
+                "element": 456
+              },
+              {
+                "value": 9,
+                "element": 405
+              },
+              {
+                "value": 7,
+                "element": 447
+              },
+              {
+                "value": 7,
+                "element": 453
+              },
+              {
+                "value": 7,
+                "element": 458
+              },
+              {
+                "value": 6,
+                "element": 445
+              },
+              {
+                "value": 6,
+                "element": 457
+              },
+              {
+                "value": 5,
+                "element": 634
+              },
+              {
+                "value": 2,
+                "element": 460
+              },
+              {
+                "value": 2,
+                "element": 464
+              },
+              {
+                "value": 2,
+                "element": 559
+              },
+              {
+                "value": 1,
+                "element": 454
+              }
+            ],
+            "h": [
+              {
+                "value": 12,
+                "element": 87
+              },
+              {
+                "value": 8,
+                "element": 98
+              },
+              {
+                "value": 8,
+                "element": 105
+              },
+              {
+                "value": 7,
+                "element": 88
+              },
+              {
+                "value": 6,
+                "element": 95
+              },
+              {
+                "value": 6,
+                "element": 102
+              },
+              {
+                "value": 5,
+                "element": 85
+              },
+              {
+                "value": 4,
+                "element": 86
+              },
+              {
+                "value": 4,
+                "element": 96
+              },
+              {
+                "value": 4,
+                "element": 106
+              },
+              {
+                "value": 4,
+                "element": 565
+              },
+              {
+                "value": 1,
+                "element": 94
+              },
+              {
+                "value": 1,
+                "element": 97
+              },
+              {
+                "value": 1,
+                "element": 620
+              }
+            ]
+          }
+        ],
+        "team_h_difficulty": 3,
+        "team_a_difficulty": 4,
+        "pulse_id": 0
+      },
+      {
+        "code": 2645345,
+        "event": 16,
+        "finished": false,
+        "finished_provisional": true,
+        "id": 152,
+        "kickoff_time": "2026-12-19T15:00:00Z",
+        "minutes": 90,
+        "provisional_start_time": false,
+        "started": true,
+        "team_a": 7,
+        "team_a_score": 1,
+        "team_h": 3,
+        "team_h_score": 1,
+        "stats": [
+          {
+            "identifier": "goals_scored",
+            "a": [
+              {
+                "value": 1,
+                "element": 185
+              }
+            ],
+            "h": [
+              {
+                "value": 1,
+                "element": 566
+              }
+            ]
+          },
+          {
+            "identifier": "assists",
+            "a": [
+              {
+                "value": 1,
+                "element": 584
+              }
+            ],
+            "h": [
+              {
+                "value": 1,
+                "element": 60
+              }
+            ]
+          },
+          {
+            "identifier": "own_goals",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "penalties_saved",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "penalties_missed",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "yellow_cards",
+            "a": [
+              {
+                "value": 1,
+                "element": 575
+              }
+            ],
+            "h": [
+              {
+                "value": 1,
+                "element": 71
+              }
+            ]
+          },
+          {
+            "identifier": "red_cards",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "saves",
+            "a": [
+              {
+                "value": 6,
+                "element": 110
+              }
+            ],
+            "h": [
+              {
+                "value": 2,
+                "element": 57
+              }
+            ]
+          },
+          {
+            "identifier": "bonus",
+            "a": [
+              {
+                "value": 3,
+                "element": 188
+              },
+              {
+                "value": 2,
+                "element": 185
+              }
+            ],
+            "h": [
+              {
+                "value": 2,
+                "element": 566
+              }
+            ]
+          },
+          {
+            "identifier": "bps",
+            "a": [
+              {
+                "value": 25,
+                "element": 188
+              },
+              {
+                "value": 24,
+                "element": 185
+              },
+              {
+                "value": 23,
+                "element": 110
+              },
+              {
+                "value": 23,
+                "element": 584
+              },
+              {
+                "value": 12,
+                "element": 656
+              },
+              {
+                "value": 11,
+                "element": 183
+              },
+              {
+                "value": 10,
+                "element": 91
+              },
+              {
+                "value": 8,
+                "element": 173
+              },
+              {
+                "value": 5,
+                "element": 175
+              },
+              {
+                "value": 4,
+                "element": 104
+              },
+              {
+                "value": 4,
+                "element": 194
+              },
+              {
+                "value": 4,
+                "element": 599
+              },
+              {
+                "value": 3,
+                "element": 182
+              },
+              {
+                "value": 3,
+                "element": 655
+              }
+            ],
+            "h": [
+              {
+                "value": 24,
+                "element": 566
+              },
+              {
+                "value": 23,
+                "element": 64
+              },
+              {
+                "value": 23,
+                "element": 73
+              },
+              {
+                "value": 21,
+                "element": 60
+              },
+              {
+                "value": 21,
+                "element": 70
+              },
+              {
+                "value": 16,
+                "element": 68
+              },
+              {
+                "value": 14,
+                "element": 61
+              },
+              {
+                "value": 14,
+                "element": 77
+              },
+              {
+                "value": 13,
+                "element": 69
+              },
+              {
+                "value": 11,
+                "element": 57
+              },
+              {
+                "value": 9,
+                "element": 78
+              },
+              {
+                "value": 8,
+                "element": 79
+              },
+              {
+                "value": 4,
+                "element": 67
+              },
+              {
+                "value": -1,
+                "element": 62
+              },
+              {
+                "value": -1,
+                "element": 74
+              },
+              {
+                "value": -2,
+                "element": 71
+              }
+            ]
+          },
+          {
+            "identifier": "defensive_contribution",
+            "a": [
+              {
+                "value": 18,
+                "element": 173
+              },
+              {
+                "value": 14,
+                "element": 91
+              },
+              {
+                "value": 12,
+                "element": 188
+              },
+              {
+                "value": 12,
+                "element": 584
+              },
+              {
+                "value": 10,
+                "element": 656
+              },
+              {
+                "value": 6,
+                "element": 104
+              },
+              {
+                "value": 5,
+                "element": 175
+              },
+              {
+                "value": 4,
+                "element": 182
+              },
+              {
+                "value": 4,
+                "element": 183
+              },
+              {
+                "value": 4,
+                "element": 185
+              },
+              {
+                "value": 3,
+                "element": 575
+              },
+              {
+                "value": 2,
+                "element": 194
+              }
+            ],
+            "h": [
+              {
+                "value": 17,
+                "element": 73
+              },
+              {
+                "value": 7,
+                "element": 69
+              },
+              {
+                "value": 5,
+                "element": 61
+              },
+              {
+                "value": 5,
+                "element": 566
+              },
+              {
+                "value": 4,
+                "element": 60
+              },
+              {
+                "value": 4,
+                "element": 68
+              },
+              {
+                "value": 4,
+                "element": 70
+              },
+              {
+                "value": 4,
+                "element": 77
+              },
+              {
+                "value": 4,
+                "element": 79
+              },
+              {
+                "value": 2,
+                "element": 62
+              },
+              {
+                "value": 2,
+                "element": 78
+              },
+              {
+                "value": 1,
+                "element": 64
+              },
+              {
+                "value": 1,
+                "element": 67
+              },
+              {
+                "value": 1,
+                "element": 71
+              },
+              {
+                "value": 1,
+                "element": 74
+              }
+            ]
+          }
+        ],
+        "team_h_difficulty": 2,
+        "team_a_difficulty": 3,
+        "pulse_id": 0
+      },
+      {
+        "code": 2645350,
+        "event": 16,
+        "finished": false,
+        "finished_provisional": true,
+        "id": 156,
+        "kickoff_time": "2026-12-19T15:00:00Z",
+        "minutes": 90,
+        "provisional_start_time": false,
+        "started": true,
+        "team_a": 10,
+        "team_a_score": 0,
+        "team_h": 13,
+        "team_h_score": 3,
+        "stats": [
+          {
+            "identifier": "goals_scored",
+            "a": [],
+            "h": [
+              {
+                "value": 2,
+                "element": 346
+              },
+              {
+                "value": 1,
+                "element": 343
+              }
+            ]
+          },
+          {
+            "identifier": "assists",
+            "a": [],
+            "h": [
+              {
+                "value": 1,
+                "element": 260
+              },
+              {
+                "value": 1,
+                "element": 343
+              }
+            ]
+          },
+          {
+            "identifier": "own_goals",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "penalties_saved",
+            "a": [
+              {
+                "value": 1,
+                "element": 250
+              }
+            ],
+            "h": []
+          },
+          {
+            "identifier": "penalties_missed",
+            "a": [],
+            "h": [
+              {
+                "value": 1,
+                "element": 346
+              }
+            ]
+          },
+          {
+            "identifier": "yellow_cards",
+            "a": [
+              {
+                "value": 1,
+                "element": 580
+              }
+            ],
+            "h": [
+              {
+                "value": 1,
+                "element": 338
+              },
+              {
+                "value": 1,
+                "element": 339
+              },
+              {
+                "value": 1,
+                "element": 598
+              }
+            ]
+          },
+          {
+            "identifier": "red_cards",
+            "a": [
+              {
+                "value": 1,
+                "element": 254
+              }
+            ],
+            "h": []
+          },
+          {
+            "identifier": "saves",
+            "a": [
+              {
+                "value": 4,
+                "element": 250
+              }
+            ],
+            "h": [
+              {
+                "value": 2,
+                "element": 385
+              }
+            ]
+          },
+          {
+            "identifier": "bonus",
+            "a": [],
+            "h": [
+              {
+                "value": 3,
+                "element": 346
+              },
+              {
+                "value": 2,
+                "element": 343
+              },
+              {
+                "value": 1,
+                "element": 330
+              }
+            ]
+          },
+          {
+            "identifier": "bps",
+            "a": [
+              {
+                "value": 19,
+                "element": 250
+              },
+              {
+                "value": 12,
+                "element": 580
+              },
+              {
+                "value": 11,
+                "element": 266
+              },
+              {
+                "value": 10,
+                "element": 265
+              },
+              {
+                "value": 8,
+                "element": 257
+              },
+              {
+                "value": 8,
+                "element": 650
+              },
+              {
+                "value": 7,
+                "element": 261
+              },
+              {
+                "value": 6,
+                "element": 271
+              },
+              {
+                "value": 6,
+                "element": 626
+              },
+              {
+                "value": 5,
+                "element": 258
+              },
+              {
+                "value": 4,
+                "element": 263
+              },
+              {
+                "value": 4,
+                "element": 569
+              },
+              {
+                "value": 4,
+                "element": 636
+              },
+              {
+                "value": -3,
+                "element": 256
+              },
+              {
+                "value": -6,
+                "element": 253
+              },
+              {
+                "value": -16,
+                "element": 254
+              }
+            ],
+            "h": [
+              {
+                "value": 54,
+                "element": 346
+              },
+              {
+                "value": 36,
+                "element": 343
+              },
+              {
+                "value": 28,
+                "element": 330
+              },
+              {
+                "value": 25,
+                "element": 332
+              },
+              {
+                "value": 25,
+                "element": 385
+              },
+              {
+                "value": 25,
+                "element": 598
+              },
+              {
+                "value": 24,
+                "element": 260
+              },
+              {
+                "value": 23,
+                "element": 334
+              },
+              {
+                "value": 20,
+                "element": 331
+              },
+              {
+                "value": 16,
+                "element": 345
+              },
+              {
+                "value": 13,
+                "element": 338
+              },
+              {
+                "value": 9,
+                "element": 339
+              },
+              {
+                "value": 7,
+                "element": 641
+              },
+              {
+                "value": 3,
+                "element": 347
+              },
+              {
+                "value": 3,
+                "element": 648
+              },
+              {
+                "value": 1,
+                "element": 335
+              }
+            ]
+          },
+          {
+            "identifier": "defensive_contribution",
+            "a": [
+              {
+                "value": 11,
+                "element": 265
+              },
+              {
+                "value": 10,
+                "element": 257
+              },
+              {
+                "value": 9,
+                "element": 256
+              },
+              {
+                "value": 8,
+                "element": 580
+              },
+              {
+                "value": 8,
+                "element": 650
+              },
+              {
+                "value": 5,
+                "element": 254
+              },
+              {
+                "value": 4,
+                "element": 253
+              },
+              {
+                "value": 3,
+                "element": 266
+              },
+              {
+                "value": 3,
+                "element": 271
+              },
+              {
+                "value": 3,
+                "element": 569
+              },
+              {
+                "value": 2,
+                "element": 261
+              },
+              {
+                "value": 2,
+                "element": 636
+              },
+              {
+                "value": 1,
+                "element": 258
+              }
+            ],
+            "h": [
+              {
+                "value": 7,
+                "element": 338
+              },
+              {
+                "value": 7,
+                "element": 345
+              },
+              {
+                "value": 7,
+                "element": 598
+              },
+              {
+                "value": 6,
+                "element": 330
+              },
+              {
+                "value": 5,
+                "element": 260
+              },
+              {
+                "value": 5,
+                "element": 334
+              },
+              {
+                "value": 4,
+                "element": 332
+              },
+              {
+                "value": 4,
+                "element": 339
+              },
+              {
+                "value": 3,
+                "element": 346
+              },
+              {
+                "value": 2,
+                "element": 331
+              },
+              {
+                "value": 2,
+                "element": 343
+              },
+              {
+                "value": 2,
+                "element": 641
+              },
+              {
+                "value": 1,
+                "element": 648
+              }
+            ]
+          }
+        ],
+        "team_h_difficulty": 2,
+        "team_a_difficulty": 4,
+        "pulse_id": 0
+      },
+      {
+        "code": 2645352,
+        "event": 16,
+        "finished": false,
+        "finished_provisional": true,
+        "id": 158,
+        "kickoff_time": "2026-12-19T15:00:00Z",
+        "minutes": 90,
+        "provisional_start_time": false,
+        "started": true,
+        "team_a": 11,
+        "team_a_score": 1,
+        "team_h": 15,
+        "team_h_score": 2,
+        "stats": [
+          {
+            "identifier": "goals_scored",
+            "a": [
+              {
+                "value": 1,
+                "element": 632
+              }
+            ],
+            "h": [
+              {
+                "value": 2,
+                "element": 411
+              }
+            ]
+          },
+          {
+            "identifier": "assists",
+            "a": [],
+            "h": [
+              {
+                "value": 1,
+                "element": 155
+              },
+              {
+                "value": 1,
+                "element": 391
+              }
+            ]
+          },
+          {
+            "identifier": "own_goals",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "penalties_saved",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "penalties_missed",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "yellow_cards",
+            "a": [
+              {
+                "value": 1,
+                "element": 277
+              },
+              {
+                "value": 1,
+                "element": 572
+              },
+              {
+                "value": 1,
+                "element": 638
+              },
+              {
+                "value": 1,
+                "element": 642
+              }
+            ],
+            "h": [
+              {
+                "value": 1,
+                "element": 390
+              }
+            ]
+          },
+          {
+            "identifier": "red_cards",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "saves",
+            "a": [
+              {
+                "value": 2,
+                "element": 572
+              }
+            ],
+            "h": [
+              {
+                "value": 3,
+                "element": 384
+              }
+            ]
+          },
+          {
+            "identifier": "bonus",
+            "a": [
+              {
+                "value": 2,
+                "element": 632
+              }
+            ],
+            "h": [
+              {
+                "value": 3,
+                "element": 411
+              },
+              {
+                "value": 1,
+                "element": 400
+              }
+            ]
+          },
+          {
+            "identifier": "bps",
+            "a": [
+              {
+                "value": 31,
+                "element": 632
+              },
+              {
+                "value": 18,
+                "element": 289
+              },
+              {
+                "value": 16,
+                "element": 290
+              },
+              {
+                "value": 16,
+                "element": 589
+              },
+              {
+                "value": 14,
+                "element": 286
+              },
+              {
+                "value": 4,
+                "element": 280
+              },
+              {
+                "value": 4,
+                "element": 285
+              },
+              {
+                "value": 4,
+                "element": 572
+              },
+              {
+                "value": 4,
+                "element": 617
+              },
+              {
+                "value": 4,
+                "element": 638
+              },
+              {
+                "value": 3,
+                "element": 340
+              },
+              {
+                "value": 3,
+                "element": 586
+              },
+              {
+                "value": 1,
+                "element": 585
+              },
+              {
+                "value": -2,
+                "element": 642
+              },
+              {
+                "value": -3,
+                "element": 277
+              }
+            ],
+            "h": [
+              {
+                "value": 61,
+                "element": 411
+              },
+              {
+                "value": 28,
+                "element": 400
+              },
+              {
+                "value": 27,
+                "element": 390
+              },
+              {
+                "value": 23,
+                "element": 155
+              },
+              {
+                "value": 23,
+                "element": 391
+              },
+              {
+                "value": 19,
+                "element": 481
+              },
+              {
+                "value": 15,
+                "element": 237
+              },
+              {
+                "value": 15,
+                "element": 399
+              },
+              {
+                "value": 14,
+                "element": 388
+              },
+              {
+                "value": 13,
+                "element": 393
+              },
+              {
+                "value": 9,
+                "element": 384
+              },
+              {
+                "value": 6,
+                "element": 616
+              },
+              {
+                "value": 4,
+                "element": 398
+              },
+              {
+                "value": 2,
+                "element": 397
+              },
+              {
+                "value": -1,
+                "element": 389
+              },
+              {
+                "value": -2,
+                "element": 387
+              }
+            ]
+          },
+          {
+            "identifier": "defensive_contribution",
+            "a": [
+              {
+                "value": 11,
+                "element": 589
+              },
+              {
+                "value": 10,
+                "element": 290
+              },
+              {
+                "value": 9,
+                "element": 586
+              },
+              {
+                "value": 8,
+                "element": 638
+              },
+              {
+                "value": 7,
+                "element": 585
+              },
+              {
+                "value": 6,
+                "element": 286
+              },
+              {
+                "value": 6,
+                "element": 289
+              },
+              {
+                "value": 5,
+                "element": 277
+              },
+              {
+                "value": 3,
+                "element": 279
+              },
+              {
+                "value": 3,
+                "element": 280
+              },
+              {
+                "value": 3,
+                "element": 285
+              },
+              {
+                "value": 3,
+                "element": 617
+              },
+              {
+                "value": 2,
+                "element": 632
+              },
+              {
+                "value": 1,
+                "element": 340
+              }
+            ],
+            "h": [
+              {
+                "value": 14,
+                "element": 481
+              },
+              {
+                "value": 11,
+                "element": 400
+              },
+              {
+                "value": 9,
+                "element": 393
+              },
+              {
+                "value": 5,
+                "element": 155
+              },
+              {
+                "value": 5,
+                "element": 388
+              },
+              {
+                "value": 5,
+                "element": 390
+              },
+              {
+                "value": 5,
+                "element": 399
+              },
+              {
+                "value": 5,
+                "element": 616
+              },
+              {
+                "value": 4,
+                "element": 237
+              },
+              {
+                "value": 2,
+                "element": 391
+              },
+              {
+                "value": 2,
+                "element": 411
+              },
+              {
+                "value": 1,
+                "element": 387
+              },
+              {
+                "value": 1,
+                "element": 397
+              },
+              {
+                "value": 1,
+                "element": 398
+              }
+            ]
+          }
+        ],
+        "team_h_difficulty": 3,
+        "team_a_difficulty": 5,
+        "pulse_id": 0
+      },
+      {
+        "code": 2645351,
+        "event": 16,
+        "finished": false,
+        "finished_provisional": true,
+        "id": 157,
+        "kickoff_time": "2026-12-19T17:30:00Z",
+        "minutes": 90,
+        "provisional_start_time": false,
+        "started": true,
+        "team_a": 19,
+        "team_a_score": 1,
+        "team_h": 14,
+        "team_h_score": 2,
+        "stats": [
+          {
+            "identifier": "goals_scored",
+            "a": [
+              {
+                "value": 1,
+                "element": 515
+              }
+            ],
+            "h": [
+              {
+                "value": 2,
+                "element": 367
+              }
+            ]
+          },
+          {
+            "identifier": "assists",
+            "a": [
+              {
+                "value": 1,
+                "element": 512
+              }
+            ],
+            "h": [
+              {
+                "value": 1,
+                "element": 366
+              },
+              {
+                "value": 1,
+                "element": 627
+              }
+            ]
+          },
+          {
+            "identifier": "own_goals",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "penalties_saved",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "penalties_missed",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "yellow_cards",
+            "a": [
+              {
+                "value": 1,
+                "element": 512
+              },
+              {
+                "value": 1,
+                "element": 514
+              },
+              {
+                "value": 1,
+                "element": 525
+              }
+            ],
+            "h": [
+              {
+                "value": 1,
+                "element": 350
+              },
+              {
+                "value": 1,
+                "element": 358
+              },
+              {
+                "value": 1,
+                "element": 362
+              },
+              {
+                "value": 1,
+                "element": 579
+              }
+            ]
+          },
+          {
+            "identifier": "red_cards",
+            "a": [],
+            "h": []
+          },
+          {
+            "identifier": "saves",
+            "a": [
+              {
+                "value": 5,
+                "element": 496
+              }
+            ],
+            "h": [
+              {
+                "value": 6,
+                "element": 350
+              }
+            ]
+          },
+          {
+            "identifier": "bonus",
+            "a": [
+              {
+                "value": 2,
+                "element": 515
+              }
+            ],
+            "h": [
+              {
+                "value": 3,
+                "element": 367
+              },
+              {
+                "value": 1,
+                "element": 366
+              }
+            ]
+          },
+          {
+            "identifier": "bps",
+            "a": [
+              {
+                "value": 37,
+                "element": 515
+              },
+              {
+                "value": 24,
+                "element": 496
+              },
+              {
+                "value": 22,
+                "element": 455
+              },
+              {
+                "value": 21,
+                "element": 512
+              },
+              {
+                "value": 17,
+                "element": 525
+              },
+              {
+                "value": 15,
+                "element": 112
+              },
+              {
+                "value": 11,
+                "element": 502
+              },
+              {
+                "value": 10,
+                "element": 514
+              },
+              {
+                "value": 9,
+                "element": 503
+              },
+              {
+                "value": 8,
+                "element": 499
+              },
+              {
+                "value": 5,
+                "element": 526
+              },
+              {
+                "value": 4,
+                "element": 401
+              },
+              {
+                "value": 4,
+                "element": 521
+              },
+              {
+                "value": 3,
+                "element": 520
+              },
+              {
+                "value": 2,
+                "element": 506
+              }
+            ],
+            "h": [
+              {
+                "value": 59,
+                "element": 367
+              },
+              {
+                "value": 27,
+                "element": 366
+              },
+              {
+                "value": 22,
+                "element": 627
+              },
+              {
+                "value": 21,
+                "element": 372
+              },
+              {
+                "value": 17,
+                "element": 350
+              },
+              {
+                "value": 15,
+                "element": 375
+              },
+              {
+                "value": 14,
+                "element": 368
+              },
+              {
+                "value": 9,
+                "element": 362
+              },
+              {
+                "value": 9,
+                "element": 379
+              },
+              {
+                "value": 6,
+                "element": 358
+              },
+              {
+                "value": 5,
+                "element": 377
+              },
+              {
+                "value": 5,
+                "element": 579
+              },
+              {
+                "value": 3,
+                "element": 359
+              },
+              {
+                "value": 3,
+                "element": 369
+              },
+              {
+                "value": 3,
+                "element": 378
+              },
+              {
+                "value": 2,
+                "element": 357
+              }
+            ]
+          },
+          {
+            "identifier": "defensive_contribution",
+            "a": [
+              {
+                "value": 14,
+                "element": 525
+              },
+              {
+                "value": 11,
+                "element": 112
+              },
+              {
+                "value": 11,
+                "element": 503
+              },
+              {
+                "value": 9,
+                "element": 512
+              },
+              {
+                "value": 7,
+                "element": 515
+              },
+              {
+                "value": 6,
+                "element": 499
+              },
+              {
+                "value": 6,
+                "element": 502
+              },
+              {
+                "value": 4,
+                "element": 514
+              },
+              {
+                "value": 4,
+                "element": 526
+              },
+              {
+                "value": 3,
+                "element": 455
+              },
+              {
+                "value": 1,
+                "element": 401
+              },
+              {
+                "value": 1,
+                "element": 506
+              },
+              {
+                "value": 1,
+                "element": 520
+              }
+            ],
+            "h": [
+              {
+                "value": 15,
+                "element": 375
+              },
+              {
+                "value": 13,
+                "element": 362
+              },
+              {
+                "value": 13,
+                "element": 372
+              },
+              {
+                "value": 8,
+                "element": 627
+              },
+              {
+                "value": 7,
+                "element": 366
+              },
+              {
+                "value": 7,
+                "element": 579
+              },
+              {
+                "value": 6,
+                "element": 358
+              },
+              {
+                "value": 6,
+                "element": 367
+              },
+              {
+                "value": 4,
+                "element": 368
+              },
+              {
+                "value": 2,
+                "element": 357
+              },
+              {
+                "value": 1,
+                "element": 379
+              }
+            ]
+          }
+        ],
+        "team_h_difficulty": 3,
+        "team_a_difficulty": 4,
+        "pulse_id": 0
+      },
+      {
+        "code": 2645348,
+        "event": 16,
+        "finished": false,
+        "finished_provisional": false,
+        "id": 154,
+        "kickoff_time": "2026-12-20T14:00:00Z",
+        "minutes": 0,
+        "provisional_start_time": false,
+        "started": false,
+        "team_a": 12,
+        "team_a_score": null,
+        "team_h": 5,
+        "team_h_score": null,
+        "stats": [],
+        "team_h_difficulty": 2,
+        "team_a_difficulty": 4,
+        "pulse_id": 0
+      },
+      {
+        "code": 2645353,
+        "event": 16,
+        "finished": false,
+        "finished_provisional": false,
+        "id": 159,
+        "kickoff_time": "2026-12-20T14:00:00Z",
+        "minutes": 0,
+        "provisional_start_time": false,
+        "started": false,
+        "team_a": 9,
+        "team_a_score": null,
+        "team_h": 18,
+        "team_h_score": null,
+        "stats": [],
+        "team_h_difficulty": 3,
+        "team_a_difficulty": 3,
+        "pulse_id": 0
+      },
+      {
+        "code": 2645354,
+        "event": 16,
+        "finished": false,
+        "finished_provisional": false,
+        "id": 160,
+        "kickoff_time": "2026-12-20T14:00:00Z",
+        "minutes": 0,
+        "provisional_start_time": false,
+        "started": false,
+        "team_a": 8,
+        "team_a_score": null,
+        "team_h": 20,
+        "team_h_score": null,
+        "stats": [],
+        "team_h_difficulty": 2,
+        "team_a_difficulty": 3,
+        "pulse_id": 0
+      },
+      {
+        "code": 2645346,
+        "event": 16,
+        "finished": false,
+        "finished_provisional": false,
+        "id": 151,
+        "kickoff_time": "2026-12-20T16:30:00Z",
+        "minutes": 0,
+        "provisional_start_time": false,
+        "started": false,
+        "team_a": 16,
+        "team_a_score": null,
+        "team_h": 1,
+        "team_h_score": null,
+        "stats": [],
+        "team_h_difficulty": 2,
+        "team_a_difficulty": 5,
+        "pulse_id": 0
+      },
+      {
+        "code": 2645349,
+        "event": 16,
+        "finished": false,
+        "finished_provisional": false,
+        "id": 155,
+        "kickoff_time": "2026-12-21T20:00:00Z",
+        "minutes": 0,
+        "provisional_start_time": false,
+        "started": false,
+        "team_a": 2,
+        "team_a_score": null,
+        "team_h": 6,
+        "team_h_score": null,
+        "stats": [],
+        "team_h_difficulty": 3,
+        "team_a_difficulty": 4,
+        "pulse_id": 0
+      }
+    ],
+    "newsScan": {
+      "schemaVersion": 1,
+      "eventId": 16,
+      "eventName": "Gameweek 16",
+      "deadlineTime": "2026-12-19T11:00:00Z",
+      "scanWindowStart": "2026-12-19T10:00:00.000Z",
+      "windowState": "closed",
+      "scannedAt": "2026-12-19T20:34:38.797Z",
+      "source": "official-fpl-bootstrap",
+      "alerts": [
+        {
+          "playerId": 579,
+          "playerName": "Araujo",
+          "teamId": 14,
+          "team": "LIV",
+          "status": "s",
+          "chanceOfPlaying": 0,
+          "news": "Suspended until 30 Dec",
+          "newsAdded": "2026-12-19T19:30:06.705410Z",
+          "kickoffTime": "2026-12-19T17:30:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 580,
+          "playerName": "Charles",
+          "teamId": 10,
+          "team": "FUL",
+          "status": "s",
+          "chanceOfPlaying": 0,
+          "news": "Suspended until 30 Dec",
+          "newsAdded": "2026-12-19T17:00:07.303262Z",
+          "kickoffTime": "2026-12-19T15:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 338,
+          "playerName": "Ampadu",
+          "teamId": 13,
+          "team": "LEE",
+          "status": "s",
+          "chanceOfPlaying": 0,
+          "news": "Suspended until 29 Dec",
+          "newsAdded": "2026-12-19T17:00:06.985867Z",
+          "kickoffTime": "2026-12-19T15:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 254,
+          "playerName": "Robinson",
+          "teamId": 10,
+          "team": "FUL",
+          "status": "s",
+          "chanceOfPlaying": 100,
+          "news": "Suspended until 30 Dec",
+          "newsAdded": "2026-12-19T16:00:06.510309Z",
+          "kickoffTime": "2026-12-19T15:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 464,
+          "playerName": "Wissa",
+          "teamId": 17,
+          "team": "NEW",
+          "status": "s",
+          "chanceOfPlaying": 0,
+          "news": "Suspended until 30 Dec",
+          "newsAdded": "2026-12-19T15:30:06.535492Z",
+          "kickoffTime": "2026-12-19T12:30:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 82,
+          "playerName": "Kelleher",
+          "teamId": 4,
+          "team": "BRE",
+          "status": "s",
+          "chanceOfPlaying": 0,
+          "news": "Suspended until 30 Dec",
+          "newsAdded": "2026-12-19T13:30:06.583768Z",
+          "kickoffTime": "2026-12-19T12:30:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 644,
+          "playerName": "Timber",
+          "teamId": 8,
+          "team": "CRY",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Ankle injury - Expected back 2 Jan",
+          "newsAdded": "2026-12-18T15:00:07.016936Z",
+          "kickoffTime": "2026-12-20T14:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 633,
+          "playerName": "Ahanor",
+          "teamId": 8,
+          "team": "CRY",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Hamstring injury - Expected back 6 Jan",
+          "newsAdded": "2026-12-18T15:00:06.993291Z",
+          "kickoffTime": "2026-12-20T14:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 601,
+          "playerName": "Williams-Barnett",
+          "teamId": 19,
+          "team": "TOT",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Fatigue - Expected back 26 Dec",
+          "newsAdded": "2026-12-18T15:00:06.952470Z",
+          "kickoffTime": "2026-12-19T17:30:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 490,
+          "playerName": "Wood",
+          "teamId": 18,
+          "team": "NFO",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Hamstring injury - Expected back 5 Jan",
+          "newsAdded": "2026-12-18T15:00:06.781277Z",
+          "kickoffTime": "2026-12-20T14:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 282,
+          "playerName": "Giles",
+          "teamId": 11,
+          "team": "HUL",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Calf injury - Expected back 26 Dec",
+          "newsAdded": "2026-12-17T22:00:06.258956Z",
+          "kickoffTime": "2026-12-19T15:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 673,
+          "playerName": "Browne",
+          "teamId": 20,
+          "team": "SUN",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Ankle injury - Unknown return date",
+          "newsAdded": "2026-12-15T19:00:06.448648Z",
+          "kickoffTime": "2026-12-20T14:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 374,
+          "playerName": "Endo",
+          "teamId": 14,
+          "team": "LIV",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Muscular injury - Expected back 30 Jan",
+          "newsAdded": "2026-12-15T15:30:05.386794Z",
+          "kickoffTime": "2026-12-19T17:30:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 295,
+          "playerName": "McBurnie",
+          "teamId": 11,
+          "team": "HUL",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Thigh injury - Unknown return date",
+          "newsAdded": "2026-12-14T21:30:06.231567Z",
+          "kickoffTime": "2026-12-19T15:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 147,
+          "playerName": "Tosin",
+          "teamId": 19,
+          "team": "TOT",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Calf injury - Unknown return date",
+          "newsAdded": "2026-12-14T21:30:06.083509Z",
+          "kickoffTime": "2026-12-19T17:30:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 160,
+          "playerName": "Garnacho",
+          "teamId": 2,
+          "team": "AVL",
+          "status": "n",
+          "chanceOfPlaying": 0,
+          "news": "Ineligible to face parent club - Expected back 21 Dec",
+          "newsAdded": "2026-12-13T19:00:06.022981Z",
+          "kickoffTime": "2026-12-21T20:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 37,
+          "playerName": "Lindelöf",
+          "teamId": 2,
+          "team": "AVL",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Hamstring injury - Expected back 2 Jan",
+          "newsAdded": "2026-12-13T18:00:05.153898Z",
+          "kickoffTime": "2026-12-21T20:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 618,
+          "playerName": "Goretzka",
+          "teamId": 2,
+          "team": "AVL",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Unspecified injury - Expected back 16 Jan",
+          "newsAdded": "2026-12-13T17:00:05.801147Z",
+          "kickoffTime": "2026-12-21T20:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 472,
+          "playerName": "Murillo",
+          "teamId": 18,
+          "team": "NFO",
+          "status": "s",
+          "chanceOfPlaying": 0,
+          "news": "Suspended until 27 Dec",
+          "newsAdded": "2026-12-13T16:00:05.631403Z",
+          "kickoffTime": "2026-12-20T14:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 549,
+          "playerName": "Talbi",
+          "teamId": 20,
+          "team": "SUN",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Hamstring injury - Expected back 16 Jan",
+          "newsAdded": "2026-12-13T15:00:06.260755Z",
+          "kickoffTime": "2026-12-20T14:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 170,
+          "playerName": "Emegha",
+          "teamId": 6,
+          "team": "CHE",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Hamstring injury - Unknown return date",
+          "newsAdded": "2026-12-12T18:00:05.679898Z",
+          "kickoffTime": "2026-12-21T20:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 93,
+          "playerName": "Schuster",
+          "teamId": 4,
+          "team": "BRE",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Ankle injury - Unknown return date",
+          "newsAdded": "2026-12-11T15:00:06.153300Z",
+          "kickoffTime": "2026-12-19T12:30:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 337,
+          "playerName": "Aaronson",
+          "teamId": 13,
+          "team": "LEE",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Foot injury - Unknown return date",
+          "newsAdded": "2026-12-11T13:30:06.410658Z",
+          "kickoffTime": "2026-12-19T15:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 356,
+          "playerName": "Virgil",
+          "teamId": 14,
+          "team": "LIV",
+          "status": "d",
+          "chanceOfPlaying": 25,
+          "news": "Knee injury - 25% chance of playing",
+          "newsAdded": "2026-12-10T07:00:06.082425Z",
+          "kickoffTime": "2026-12-19T17:30:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 268,
+          "playerName": "King",
+          "teamId": 10,
+          "team": "FUL",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Ankle injury - Expected back 16 Jan",
+          "newsAdded": "2026-12-06T17:00:06.555944Z",
+          "kickoffTime": "2026-12-19T15:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 450,
+          "playerName": "Livramento",
+          "teamId": 17,
+          "team": "NEW",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Hamstring injury - Unknown return date",
+          "newsAdded": "2026-12-06T14:30:06.617747Z",
+          "kickoffTime": "2026-12-19T12:30:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 269,
+          "playerName": "Sessegnon",
+          "teamId": 10,
+          "team": "FUL",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Thigh injury - Unknown return date",
+          "newsAdded": "2026-12-06T14:30:06.458086Z",
+          "kickoffTime": "2026-12-19T15:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 406,
+          "playerName": "Kovačić",
+          "teamId": 15,
+          "team": "MCI",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Unspecified injury - Unknown return date",
+          "newsAdded": "2026-12-05T21:30:05.970410Z",
+          "kickoffTime": "2026-12-19T15:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 336,
+          "playerName": "Okafor",
+          "teamId": 13,
+          "team": "LEE",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Thigh injury - Expected back 1 Jan",
+          "newsAdded": "2026-12-05T19:00:05.944794Z",
+          "kickoffTime": "2026-12-19T15:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 420,
+          "playerName": "Yoro",
+          "teamId": 16,
+          "team": "MUN",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Hamstring injury - Unknown return date",
+          "newsAdded": "2026-12-05T17:00:06.700257Z",
+          "kickoffTime": "2026-12-20T16:30:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 619,
+          "playerName": "Palacios",
+          "teamId": 12,
+          "team": "IPS",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Hamstring injury - Unknown return date",
+          "newsAdded": "2026-12-04T14:30:06.538624Z",
+          "kickoffTime": "2026-12-20T14:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 308,
+          "playerName": "Furlong",
+          "teamId": 12,
+          "team": "IPS",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Knee injury - Unknown return date",
+          "newsAdded": "2026-12-04T14:30:06.267186Z",
+          "kickoffTime": "2026-12-20T14:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 204,
+          "playerName": "Mitchell",
+          "teamId": 8,
+          "team": "CRY",
+          "status": "d",
+          "chanceOfPlaying": 25,
+          "news": "Knee injury - 25% chance of playing",
+          "newsAdded": "2026-12-03T17:00:06.221627Z",
+          "kickoffTime": "2026-12-20T14:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 576,
+          "playerName": "Stroud",
+          "teamId": 11,
+          "team": "HUL",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Calf injury - Unknown return date",
+          "newsAdded": "2026-12-03T16:30:05.584185Z",
+          "kickoffTime": "2026-12-19T15:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 486,
+          "playerName": "McAtee",
+          "teamId": 18,
+          "team": "NFO",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Hamstring injury - Expected back 2 Jan",
+          "newsAdded": "2026-12-02T20:00:06.129898Z",
+          "kickoffTime": "2026-12-20T14:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 561,
+          "playerName": "Anselmino",
+          "teamId": 6,
+          "team": "CHE",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Thigh injury - Unknown return date",
+          "newsAdded": "2026-12-01T14:30:05.580941Z",
+          "kickoffTime": "2026-12-21T20:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 21,
+          "playerName": "Nørgaard",
+          "teamId": 9,
+          "team": "EVE",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Achilles injury - Unknown return date",
+          "newsAdded": "2026-12-01T14:30:05.394959Z",
+          "kickoffTime": "2026-12-20T14:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 116,
+          "playerName": "Dunk",
+          "teamId": 5,
+          "team": "BHA",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Hip injury - Unknown return date",
+          "newsAdded": "2026-11-29T14:30:05.705898Z",
+          "kickoffTime": "2026-12-20T14:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 264,
+          "playerName": "Bobb",
+          "teamId": 10,
+          "team": "FUL",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Groin injury - Expected back 16 Jan",
+          "newsAdded": "2026-11-28T23:00:06.007355Z",
+          "kickoffTime": "2026-12-19T15:00:00Z",
+          "severity": "high"
+        },
+        {
+          "playerId": 108,
+          "playerName": "Wilson",
+          "teamId": 4,
+          "team": "BRE",
+          "status": "i",
+          "chanceOfPlaying": 0,
+          "news": "Hamstring injury - Unknown return date",
+          "newsAdded": "2026-11-28T16:30:05.448452Z",
+          "kickoffTime": "2026-12-19T12:30:00Z",
+          "severity": "high"
+        }
+      ],
+      "summary": {
+        "high": 40,
+        "medium": 0,
+        "low": 0,
+        "total": 40
+      }
+    },
+    "rows": [
+      {
+        "id": 29,
+        "code": 72147,
+        "name": "M.Bizot",
+        "firstName": "Marco",
+        "secondName": "Bizot",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "GKP",
+        "price": 45,
+        "ownership": 0.1,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.030017506925207757,
+        "volatility": 1.0487906646524834,
+        "risk": "High",
+        "confidence": "Low",
+        "dataQuality": 28,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0.011160714285714286,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.2632298036565097,
+          "attack": 0.008283127501455427,
+          "cleanSheet": 0.08402365538459615,
+          "saves": 0.08211600144532555,
+          "defensiveContribution": 0,
+          "bonus": 0.0030526861506812806,
+          "discipline": -0.035726281714095996,
+          "empiricalAnchor": 0.023253615684360754,
+          "calibrationAdjustment": -0.3982151011836251,
+          "fixtureDifficulty": -0.008739440981812896,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-09-17T07:30:09.058151Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 30,
+        "code": 101188,
+        "name": "Digne",
+        "firstName": "Lucas",
+        "secondName": "Digne",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "DEF",
+        "price": 45,
+        "ownership": 0,
+        "status": "u",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Medium",
+        "dataQuality": 51,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Has joined Paris Saint-Germain permanently",
+        "newsAdded": "2026-08-10T14:03:30.089007Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 32,
+        "code": 199796,
+        "name": "Cash",
+        "firstName": "Matty",
+        "secondName": "Cash",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "DEF",
+        "price": 43,
+        "ownership": 2.9,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 1.4379803596850367,
+        "volatility": 2.135898151189752,
+        "risk": "High",
+        "confidence": "High",
+        "dataQuality": 84,
+        "floor": 0,
+        "median": 1,
+        "ceiling": 3,
+        "sharpe": 0.8080780814848488,
+        "probabilities": {
+          "bust": 84.375,
+          "floor": 13.541666666666666,
+          "middle": 1.5625,
+          "haul": 0.5208333333333333
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.2750016151578947,
+          "attack": 0.32607039223195095,
+          "cleanSheet": 0.21989024268624818,
+          "saves": 0,
+          "defensiveContribution": 0.26891788214790757,
+          "bonus": 0.1373636829927222,
+          "discipline": -0.23824637382970074,
+          "empiricalAnchor": 0.05874474647832139,
+          "calibrationAdjustment": -0.6097618281803074,
+          "fixtureDifficulty": -0.04179065689521133,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-11-15T10:30:05.648897Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 33,
+        "code": 149484,
+        "name": "Mings",
+        "firstName": "Tyrone",
+        "secondName": "Mings",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "DEF",
+        "price": 44,
+        "ownership": 0.3,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.8906842569875975,
+        "volatility": 1.9530392226553261,
+        "risk": "High",
+        "confidence": "Medium",
+        "dataQuality": 67,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 3,
+        "sharpe": 0.571195477977541,
+        "probabilities": {
+          "bust": 89.32291666666666,
+          "floor": 8.984375,
+          "middle": 1.5625,
+          "haul": 0.13020833333333331
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.7774174798990877,
+          "attack": 0.171923548432679,
+          "cleanSheet": 0.16190097768295597,
+          "saves": 0,
+          "defensiveContribution": 0.19018789491081212,
+          "bonus": 0.08775879705596251,
+          "discipline": -0.04637652199792226,
+          "empiricalAnchor": 0.05593363027110747,
+          "calibrationAdjustment": -0.508061549267085,
+          "fixtureDifficulty": -0.02854583278070777,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-12-06T10:00:05.141137Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 34,
+        "code": 244954,
+        "name": "Pau",
+        "firstName": "Pau",
+        "secondName": "Torres",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "DEF",
+        "price": 44,
+        "ownership": 0.4,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 1.6064274026463468,
+        "volatility": 2.2433386136197098,
+        "risk": "High",
+        "confidence": "High",
+        "dataQuality": 84,
+        "floor": 0,
+        "median": 1,
+        "ceiling": 4,
+        "sharpe": 0.8442145072348395,
+        "probabilities": {
+          "bust": 74.86979166666666,
+          "floor": 20.703125,
+          "middle": 3.515625,
+          "haul": 0.9114583333333334
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.3073679034468368,
+          "attack": 0.49959203765080656,
+          "cleanSheet": 0.2580856690924096,
+          "saves": 0,
+          "defensiveContribution": 0.09697093188240152,
+          "bonus": 0.10749026610440826,
+          "discipline": -0.06678993547634847,
+          "empiricalAnchor": 0.058932379285880965,
+          "calibrationAdjustment": -0.6552218493400483,
+          "fixtureDifficulty": -0.0461561071833958,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-09-12T18:00:08.712707Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 35,
+        "code": 515597,
+        "name": "Bogarde",
+        "firstName": "Lamare",
+        "secondName": "Bogarde",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "MID",
+        "price": 48,
+        "ownership": 0,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.2633234154233503,
+        "volatility": 1.6451581579674006,
+        "risk": "High",
+        "confidence": "Low",
+        "dataQuality": 45,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 1,
+        "sharpe": 0.3247746566429356,
+        "probabilities": {
+          "bust": 98.17708333333334,
+          "floor": 1.6927083333333333,
+          "middle": 0.13020833333333331,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.35661158400000004,
+          "attack": 0.01602170901577603,
+          "cleanSheet": 0.01557014648829121,
+          "saves": 0,
+          "defensiveContribution": 0.0013121464188284163,
+          "bonus": 0.03276950223590149,
+          "discipline": -0.0482314769332494,
+          "empiricalAnchor": 0.012715104793604586,
+          "calibrationAdjustment": -0.12344530059580211,
+          "fixtureDifficulty": -0.00789323910243167,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 36,
+        "code": 441302,
+        "name": "Maatsen",
+        "firstName": "Ian",
+        "secondName": "Maatsen",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "DEF",
+        "price": 44,
+        "ownership": 0.5,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 1.6878741035009872,
+        "volatility": 2.203385486787094,
+        "risk": "High",
+        "confidence": "High",
+        "dataQuality": 86,
+        "floor": 0,
+        "median": 1,
+        "ceiling": 4,
+        "sharpe": 0.9282879018051491,
+        "probabilities": {
+          "bust": 76.43229166666666,
+          "floor": 19.270833333333336,
+          "middle": 3.3854166666666665,
+          "haul": 0.9114583333333334
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.462279271965076,
+          "attack": 0.4140782901266591,
+          "cleanSheet": 0.2575416823127175,
+          "saves": 0,
+          "defensiveContribution": 0.17609260605941326,
+          "bonus": 0.11943030968721252,
+          "discipline": -0.13563098853835628,
+          "empiricalAnchor": 0.05547325773237916,
+          "calibrationAdjustment": -0.6613903258441138,
+          "fixtureDifficulty": -0.04794417202745116,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-09-12T18:00:08.729468Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 37,
+        "code": 184667,
+        "name": "Lindelöf",
+        "firstName": "Victor",
+        "secondName": "Lindelöf",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "DEF",
+        "price": 45,
+        "ownership": 0.5,
+        "status": "i",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "High",
+        "dataQuality": 81,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Hamstring injury - Expected back 2 Jan",
+        "newsAdded": "2026-12-13T18:00:05.153898Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 38,
+        "code": 606798,
+        "name": "A.García",
+        "firstName": "Andrés",
+        "secondName": "García",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "DEF",
+        "price": 40,
+        "ownership": 0.9,
+        "status": "u",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Low",
+        "dataQuality": 38,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Has joined Getafe on loan for the rest of the season",
+        "newsAdded": "2026-10-21T13:24:48.628998Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 39,
+        "code": 578545,
+        "name": "Nedeljkovic",
+        "firstName": "Kosta",
+        "secondName": "Nedeljkovic",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "DEF",
+        "price": 40,
+        "ownership": 0.1,
+        "status": "u",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Low",
+        "dataQuality": 38,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Has joined Rangers on loan for the rest of the season",
+        "newsAdded": "2026-08-19T13:56:46.385411Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 41,
+        "code": 195546,
+        "name": "Buendía",
+        "firstName": "Emiliano",
+        "secondName": "Buendía Stati",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "MID",
+        "price": 57,
+        "ownership": 0.8,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 2.27807475833938,
+        "volatility": 3.1544063458452114,
+        "risk": "High",
+        "confidence": "Medium",
+        "dataQuality": 70,
+        "floor": 0,
+        "median": 1,
+        "ceiling": 5,
+        "sharpe": 0.7467694451275879,
+        "probabilities": {
+          "bust": 66.53645833333334,
+          "floor": 24.348958333333336,
+          "middle": 6.640625,
+          "haul": 2.473958333333333
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.2201376475168975,
+          "attack": 1.007719335636304,
+          "cleanSheet": 0.11708967904406108,
+          "saves": 0,
+          "defensiveContribution": 0.12983113909580668,
+          "bonus": 0.18173108242043454,
+          "discipline": -0.13144918396236197,
+          "empiricalAnchor": 0.0983100560025982,
+          "calibrationAdjustment": -0.3452949974143604,
+          "fixtureDifficulty": -0.05353815828068864,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 44,
+        "code": 215711,
+        "name": "Bailey",
+        "firstName": "Leon",
+        "secondName": "Bailey",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "MID",
+        "price": 54,
+        "ownership": 0,
+        "status": "u",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Medium",
+        "dataQuality": 51,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Has joined Olympiakos permanently",
+        "newsAdded": "2026-09-04T12:35:14.472260Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 45,
+        "code": 122806,
+        "name": "McGinn",
+        "firstName": "John",
+        "secondName": "McGinn",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "MID",
+        "price": 54,
+        "ownership": 3.5,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 3.1565001563967723,
+        "volatility": 3.3571504710504967,
+        "risk": "High",
+        "confidence": "High",
+        "dataQuality": 86,
+        "floor": 0,
+        "median": 2,
+        "ceiling": 7,
+        "sharpe": 0.9670464968159115,
+        "probabilities": {
+          "bust": 54.036458333333336,
+          "floor": 31.510416666666668,
+          "middle": 10.286458333333332,
+          "haul": 4.166666666666666
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.6670419228011084,
+          "attack": 1.474906540195769,
+          "cleanSheet": 0.16911691828745076,
+          "saves": 0,
+          "defensiveContribution": 0.11139799772244986,
+          "bonus": 0.26165987381565176,
+          "discipline": -0.14553071330801623,
+          "empiricalAnchor": 0.05696948675207542,
+          "calibrationAdjustment": -0.43906186986971685,
+          "fixtureDifficulty": -0.07337881686258152,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 46,
+        "code": 88894,
+        "name": "Barkley",
+        "firstName": "Ross",
+        "secondName": "Barkley",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "MID",
+        "price": 48,
+        "ownership": 0.2,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 1.1210267009183883,
+        "volatility": 2.510319848134661,
+        "risk": "High",
+        "confidence": "Medium",
+        "dataQuality": 70,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 3,
+        "sharpe": 0.4917243674876195,
+        "probabilities": {
+          "bust": 87.109375,
+          "floor": 10.026041666666668,
+          "middle": 2.473958333333333,
+          "haul": 0.390625
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.7268248129261453,
+          "attack": 0.39056273016696663,
+          "cleanSheet": 0.058711998138395095,
+          "saves": 0,
+          "defensiveContribution": 0.05213969647174189,
+          "bonus": 0.12086797851459924,
+          "discipline": -0.05011984392115153,
+          "empiricalAnchor": 0.040370955863879544,
+          "calibrationAdjustment": -0.2183316272421878,
+          "fixtureDifficulty": -0.027333843431848415,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-10-16T17:30:09.276181Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 47,
+        "code": 226944,
+        "name": "Kamara",
+        "firstName": "Boubacar",
+        "secondName": "Kamara",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "MID",
+        "price": 50,
+        "ownership": 0.3,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 2.6581479013445146,
+        "volatility": 3.0093589981402493,
+        "risk": "High",
+        "confidence": "High",
+        "dataQuality": 86,
+        "floor": 0,
+        "median": 2,
+        "ceiling": 5,
+        "sharpe": 0.956513590416607,
+        "probabilities": {
+          "bust": 63.671875,
+          "floor": 27.473958333333332,
+          "middle": 5.859375,
+          "haul": 2.994791666666667
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.6899610350490315,
+          "attack": 0.650271862601742,
+          "cleanSheet": 0.17178759309363759,
+          "saves": 0,
+          "defensiveContribution": 0.3067290338978835,
+          "bonus": 0.22166977052966985,
+          "discipline": -0.07137538328946266,
+          "empiricalAnchor": 0.04896687637947531,
+          "calibrationAdjustment": -0.35986288691746227,
+          "fixtureDifficulty": -0.061592056903305714,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-07-23T12:01:23.337269Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 48,
+        "code": 449871,
+        "name": "Onana",
+        "firstName": "Amadou",
+        "secondName": "Onana",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "MID",
+        "price": 49,
+        "ownership": 0,
+        "status": "i",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Medium",
+        "dataQuality": 51,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Knee injury - Unknown return date",
+        "newsAdded": "2026-07-23T12:01:23.352497Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 49,
+        "code": 469247,
+        "name": "Iling Jr",
+        "firstName": "Samuel",
+        "secondName": "Iling-Junior",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "MID",
+        "price": 50,
+        "ownership": 0,
+        "status": "u",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Low",
+        "dataQuality": 18,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Has joined Bolton Wanderers on loan for the rest of the season",
+        "newsAdded": "2026-08-17T13:52:28.532616Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 50,
+        "code": 645618,
+        "name": "Burrowes",
+        "firstName": "Bradley",
+        "secondName": "Burrowes",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "MID",
+        "price": 43,
+        "ownership": 0.4,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.24282520032765584,
+        "volatility": 1.6732950789451422,
+        "risk": "High",
+        "confidence": "Low",
+        "dataQuality": 18,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 1,
+        "sharpe": 0.2272050257417043,
+        "probabilities": {
+          "bust": 97.91666666666666,
+          "floor": 1.3020833333333335,
+          "middle": 0.5208333333333333,
+          "haul": 0.26041666666666663
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.2182976,
+          "attack": 0.13153399455225276,
+          "cleanSheet": 0.015296145960648292,
+          "saves": 0,
+          "defensiveContribution": 0.0017177421694645652,
+          "bonus": 0.02162405036523753,
+          "discipline": -0.008493783466666667,
+          "empiricalAnchor": 0.016268019097795457,
+          "calibrationAdjustment": -0.15341856835107612,
+          "fixtureDifficulty": -0.008086607524055767,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 51,
+        "code": 577285,
+        "name": "George Hemmings",
+        "firstName": "George",
+        "secondName": "Hemmings",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "MID",
+        "price": 42,
+        "ownership": 0.6,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 1.097301595717394,
+        "volatility": 2.416113413556836,
+        "risk": "High",
+        "confidence": "Low",
+        "dataQuality": 42,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 3,
+        "sharpe": 0.48838580043165386,
+        "probabilities": {
+          "bust": 85.67708333333334,
+          "floor": 10.9375,
+          "middle": 2.734375,
+          "haul": 0.6510416666666667
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.7603342080000001,
+          "attack": 0.3725003345548937,
+          "cleanSheet": 0.06344176294652536,
+          "saves": 0,
+          "defensiveContribution": 0.006432616756715647,
+          "bonus": 0.08277324150269272,
+          "discipline": -0.032512779904,
+          "empiricalAnchor": 0.05317624427737169,
+          "calibrationAdjustment": -0.20884403241680527,
+          "fixtureDifficulty": -0.026656033227228537,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-10-10T18:00:10.386738Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 52,
+        "code": 653481,
+        "name": "Alysson",
+        "firstName": "Alysson Edward Franco",
+        "secondName": "da Rocha dos Santos",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "MID",
+        "price": 50,
+        "ownership": 2,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 1.7502235028007036,
+        "volatility": 2.8584929553682157,
+        "risk": "High",
+        "confidence": "Medium",
+        "dataQuality": 56,
+        "floor": 0,
+        "median": 1,
+        "ceiling": 5,
+        "sharpe": 0.7211411292612095,
+        "probabilities": {
+          "bust": 73.69791666666666,
+          "floor": 19.270833333333336,
+          "middle": 5.208333333333334,
+          "haul": 1.8229166666666667
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.027673113263158,
+          "attack": 0.7029743098445637,
+          "cleanSheet": 0.09477643861092062,
+          "saves": 0,
+          "defensiveContribution": 0.02162464412996071,
+          "bonus": 0.19636117965302413,
+          "discipline": -0.11127892457108969,
+          "empiricalAnchor": 0.10021818082584574,
+          "calibrationAdjustment": -0.2821254389556793,
+          "fixtureDifficulty": -0.041476509015436314,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-09-19T11:30:09.355376Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 53,
+        "code": 614071,
+        "name": "Manzambi",
+        "firstName": "Johan",
+        "secondName": "Manzambi",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "MID",
+        "price": 62,
+        "ownership": 8.2,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 2.5798538786933802,
+        "volatility": 3.191188708898196,
+        "risk": "High",
+        "confidence": "Medium",
+        "dataQuality": 63,
+        "floor": 0,
+        "median": 2,
+        "ceiling": 6,
+        "sharpe": 0.8690456153927247,
+        "probabilities": {
+          "bust": 62.5,
+          "floor": 25.911458333333332,
+          "middle": 8.463541666666668,
+          "haul": 3.125
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.3945486922105261,
+          "attack": 1.0600563019136127,
+          "cleanSheet": 0.1379260306783012,
+          "saves": 0,
+          "defensiveContribution": 0.029233423736726164,
+          "bonus": 0.29500975131119117,
+          "discipline": -0.08975517952755971,
+          "empiricalAnchor": 0.1252289745941805,
+          "calibrationAdjustment": -0.37239411622359775,
+          "fixtureDifficulty": -0.06024995907993835,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-11-12T13:00:05.872260Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 54,
+        "code": 448089,
+        "name": "Gomes",
+        "firstName": "Joao",
+        "secondName": "Gomes",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "MID",
+        "price": 55,
+        "ownership": 0.1,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 2.004719607330547,
+        "volatility": 2.9267903891102374,
+        "risk": "High",
+        "confidence": "High",
+        "dataQuality": 79,
+        "floor": 0,
+        "median": 1,
+        "ceiling": 5,
+        "sharpe": 0.7237120939038341,
+        "probabilities": {
+          "bust": 72.265625,
+          "floor": 19.53125,
+          "middle": 5.989583333333334,
+          "haul": 2.213541666666667
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.224201674273684,
+          "attack": 0.588045719412389,
+          "cleanSheet": 0.11721560712064326,
+          "saves": 0,
+          "defensiveContribution": 0.2257784420427843,
+          "bonus": 0.22632884510843448,
+          "discipline": -0.1448027939057227,
+          "empiricalAnchor": 0.07219856477570169,
+          "calibrationAdjustment": -0.3042464514973666,
+          "fixtureDifficulty": -0.04712175630261051,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-09-16T19:30:08.742410Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 55,
+        "code": 178301,
+        "name": "Watkins",
+        "firstName": "Ollie",
+        "secondName": "Watkins",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "FWD",
+        "price": 78,
+        "ownership": 2.1,
+        "status": "u",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Medium",
+        "dataQuality": 51,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Has joined Al Hilal permanently",
+        "newsAdded": "2026-09-01T13:15:16.698799Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 56,
+        "code": 173879,
+        "name": "Abraham",
+        "firstName": "Tammy",
+        "secondName": "Abraham",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "FWD",
+        "price": 55,
+        "ownership": 0.2,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.5061241871174734,
+        "volatility": 2.115022054508462,
+        "risk": "High",
+        "confidence": "Low",
+        "dataQuality": 40,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 1,
+        "sharpe": 0.33957039952596657,
+        "probabilities": {
+          "bust": 95.18229166666666,
+          "floor": 3.7760416666666665,
+          "middle": 0.78125,
+          "haul": 0.26041666666666663
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.35419350400000005,
+          "attack": 0.3349187260520864,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0.00014599451770088096,
+          "bonus": 0.0712306353272138,
+          "discipline": -0.0009060908475654322,
+          "empiricalAnchor": 0.019892597290800486,
+          "calibrationAdjustment": -0.27335117922276275,
+          "fixtureDifficulty": -0.01590766053755588,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-08-15T16:00:07.558543Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 160,
+        "code": 493105,
+        "name": "Garnacho",
+        "firstName": "Alejandro",
+        "secondName": "Garnacho Ferreyra",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "MID",
+        "price": 56,
+        "ownership": 0.2,
+        "status": "n",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Medium",
+        "dataQuality": 52,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Ineligible to face parent club - Expected back 21 Dec",
+        "newsAdded": "2026-12-13T19:00:06.022981Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 166,
+        "code": 517052,
+        "name": "N.Jackson",
+        "firstName": "Nicolas",
+        "secondName": "Jackson",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "FWD",
+        "price": 71,
+        "ownership": 31.2,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 3.573650701904064,
+        "volatility": 3.71723012200347,
+        "risk": "High",
+        "confidence": "High",
+        "dataQuality": 80,
+        "floor": 0,
+        "median": 2,
+        "ceiling": 7,
+        "sharpe": 1.0503842765450424,
+        "probabilities": {
+          "bust": 51.5625,
+          "floor": 30.989583333333332,
+          "middle": 11.588541666666668,
+          "haul": 5.859375
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.7467145734644072,
+          "attack": 1.6622173915122427,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0.000031203980003371245,
+          "bonus": 0.49223268180324276,
+          "discipline": -0.10197760069490953,
+          "empiricalAnchor": 0.11276909472735293,
+          "calibrationAdjustment": -0.33833664288827503,
+          "fixtureDifficulty": -0.07983647642433356,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 582,
+        "code": 690838,
+        "name": "Madjo",
+        "firstName": "Brian",
+        "secondName": "Madjo",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "FWD",
+        "price": 53,
+        "ownership": 0.2,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.5082088758161034,
+        "volatility": 2.038473175882472,
+        "risk": "High",
+        "confidence": "Low",
+        "dataQuality": 39,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 1,
+        "sharpe": 0.38780705097860046,
+        "probabilities": {
+          "bust": 94.921875,
+          "floor": 4.036458333333334,
+          "middle": 0.9114583333333334,
+          "haul": 0.13020833333333331
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.4153594627368421,
+          "attack": 0.2959983763065773,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0.000005038963943972448,
+          "bonus": 0.0506366477118226,
+          "discipline": -0.02425730638482153,
+          "empiricalAnchor": 0.037568154511129444,
+          "calibrationAdjustment": -0.2671014980293904,
+          "fixtureDifficulty": -0.015822660690724355,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-08-15T16:00:07.974271Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 596,
+        "code": 487992,
+        "name": "Ruggeri",
+        "firstName": "Matteo",
+        "secondName": "Ruggeri",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "DEF",
+        "price": 43,
+        "ownership": 0,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.5385012828828231,
+        "volatility": 1.681265397863462,
+        "risk": "High",
+        "confidence": "Low",
+        "dataQuality": 36,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 2,
+        "sharpe": 0.4846262114298541,
+        "probabilities": {
+          "bust": 93.61979166666666,
+          "floor": 5.859375,
+          "middle": 0.5208333333333333,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.5491592825263159,
+          "attack": 0.12812154794366987,
+          "cleanSheet": 0.13370744458900258,
+          "saves": 0,
+          "defensiveContribution": 0.0888358242188591,
+          "bonus": 0.04649320473892113,
+          "discipline": -0.025355812711298248,
+          "empiricalAnchor": 0.048662267189329166,
+          "calibrationAdjustment": -0.4311224756119765,
+          "fixtureDifficulty": -0.019788239969281696,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-10-10T18:00:10.750593Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 597,
+        "code": 433969,
+        "name": "Suzuki",
+        "firstName": "Zion",
+        "secondName": "Suzuki",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "GKP",
+        "price": 51,
+        "ownership": 3.7,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 2.196162657127383,
+        "volatility": 2.0036770501775254,
+        "risk": "High",
+        "confidence": "Medium",
+        "dataQuality": 53,
+        "floor": 1,
+        "median": 2,
+        "ceiling": 4,
+        "sharpe": 1.5352640271862419,
+        "probabilities": {
+          "bust": 69.79166666666666,
+          "floor": 28.125,
+          "middle": 2.083333333333333,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.7768601494736842,
+          "attack": 0.050548636523456245,
+          "cleanSheet": 0.26699352843683694,
+          "saves": 0.5843723771045354,
+          "defensiveContribution": 0,
+          "bonus": 0.2559523945622035,
+          "discipline": -0.05179147974191033,
+          "empiricalAnchor": 0.14620456432347745,
+          "calibrationAdjustment": -0.8329775135549005,
+          "fixtureDifficulty": -0.061819187156781474,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 606,
+        "code": 569577,
+        "name": "Rowe",
+        "firstName": "Triston",
+        "secondName": "Rowe",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "DEF",
+        "price": 40,
+        "ownership": 0.1,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.026304,
+        "volatility": 1.2078921342036257,
+        "risk": "High",
+        "confidence": "Low",
+        "dataQuality": 18,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0.033482142857142856,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.1945984,
+          "attack": 0.05138557223042995,
+          "cleanSheet": 0.054640115639884156,
+          "saves": 0,
+          "defensiveContribution": 0.014931389191205149,
+          "bonus": 0.016005331952570544,
+          "discipline": -0.008728763733333334,
+          "empiricalAnchor": 0.016902792692356103,
+          "calibrationAdjustment": -0.3134308379731126,
+          "fixtureDifficulty": -0.00693336404026762,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 607,
+        "code": 571380,
+        "name": "Lynch",
+        "firstName": "Luka",
+        "secondName": "Lynch",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "MID",
+        "price": 45,
+        "ownership": 0,
+        "status": "u",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Low",
+        "dataQuality": 18,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Has joined Oxford United on loan until January",
+        "newsAdded": "2026-09-04T12:35:39.820426Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 611,
+        "code": 214590,
+        "name": "Wan-Bissaka",
+        "firstName": "Aaron",
+        "secondName": "Wan-Bissaka",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "DEF",
+        "price": 45,
+        "ownership": 0.2,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.8843648473129123,
+        "volatility": 1.955065459077637,
+        "risk": "High",
+        "confidence": "Medium",
+        "dataQuality": 68,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 3,
+        "sharpe": 0.5125584578684507,
+        "probabilities": {
+          "bust": 89.32291666666666,
+          "floor": 9.635416666666668,
+          "middle": 0.78125,
+          "haul": 0.26041666666666663
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.7682973715836654,
+          "attack": 0.15309899071876792,
+          "cleanSheet": 0.16339912744571564,
+          "saves": 0,
+          "defensiveContribution": 0.2207991583987441,
+          "bonus": 0.08325097034189576,
+          "discipline": -0.046195383774730724,
+          "empiricalAnchor": 0.04939801469636529,
+          "calibrationAdjustment": -0.5076834020975113,
+          "fixtureDifficulty": -0.028409147947151547,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-10-17T19:30:10.120990Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 618,
+        "code": 119090,
+        "name": "Goretzka",
+        "firstName": "Leon",
+        "secondName": "Goretzka",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "MID",
+        "price": 59,
+        "ownership": 0.1,
+        "status": "i",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Low",
+        "dataQuality": 41,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Unspecified injury - Expected back 16 Jan",
+        "newsAdded": "2026-12-13T17:00:05.801147Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 630,
+        "code": 245719,
+        "name": "Harwood-Bellis",
+        "firstName": "Taylor",
+        "secondName": "Harwood-Bellis",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "DEF",
+        "price": 45,
+        "ownership": 0,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.9247972140147187,
+        "volatility": 1.9088216285925799,
+        "risk": "High",
+        "confidence": "Medium",
+        "dataQuality": 59,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 3,
+        "sharpe": 0.6275252607387211,
+        "probabilities": {
+          "bust": 89.58333333333334,
+          "floor": 8.984375,
+          "middle": 1.0416666666666665,
+          "haul": 0.390625
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.8899686161728533,
+          "attack": 0.21833864234426162,
+          "cleanSheet": 0.17739223319909952,
+          "saves": 0,
+          "defensiveContribution": 0.09061336370356081,
+          "bonus": 0.0662127837722765,
+          "discipline": -0.08511865220200779,
+          "empiricalAnchor": 0.07039962735732547,
+          "calibrationAdjustment": -0.5030094003326508,
+          "fixtureDifficulty": -0.029138910496885106,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 631,
+        "code": 638987,
+        "name": "Mbaye",
+        "firstName": "Ibrahim",
+        "secondName": "Mbaye",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "MID",
+        "price": 60,
+        "ownership": 0.1,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.739882664247438,
+        "volatility": 2.201850124854776,
+        "risk": "High",
+        "confidence": "Low",
+        "dataQuality": 47,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 2,
+        "sharpe": 0.4043935765609366,
+        "probabilities": {
+          "bust": 91.27604166666666,
+          "floor": 5.598958333333334,
+          "middle": 2.213541666666667,
+          "haul": 0.9114583333333334
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.5107124547368422,
+          "attack": 0.2900591198751702,
+          "cleanSheet": 0.03396199437354284,
+          "saves": 0,
+          "defensiveContribution": 0.005024477806252078,
+          "bonus": 0.05084656676318871,
+          "discipline": -0.019958744671812873,
+          "empiricalAnchor": 0.049583967838463375,
+          "calibrationAdjustment": -0.1803471724742085,
+          "fixtureDifficulty": -0.018780200749421327,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 667,
+        "code": 481283,
+        "name": "Wright",
+        "firstName": "James",
+        "secondName": "Wright",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "GKP",
+        "price": 40,
+        "ownership": 0.4,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.017288,
+        "volatility": 1.0426861513165901,
+        "risk": "High",
+        "confidence": "Low",
+        "dataQuality": 18,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0.0037202380952380955,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.1531248,
+          "attack": 0.0048280116743894185,
+          "cleanSheet": 0.05439844792912037,
+          "saves": 0.05138606665216372,
+          "defensiveContribution": 0,
+          "bonus": 0.01779328444617862,
+          "discipline": -0.002965065955555556,
+          "empiricalAnchor": 0.01845544677153979,
+          "calibrationAdjustment": -0.2797329915178364,
+          "fixtureDifficulty": -0.006061652888119107,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 672,
+        "code": 671103,
+        "name": "Cissé",
+        "firstName": "Modou Kéba",
+        "secondName": "Cissé",
+        "teamId": 2,
+        "team": "AVL",
+        "position": "DEF",
+        "price": 45,
+        "ownership": 0,
+        "status": "a",
+        "fixture": "CHE (A)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.026304,
+        "volatility": 1.2078921342036257,
+        "risk": "High",
+        "confidence": "Low",
+        "dataQuality": 18,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0.011160714285714286,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.1945984,
+          "attack": 0.05138557223042995,
+          "cleanSheet": 0.054640115639884156,
+          "saves": 0,
+          "defensiveContribution": 0.014931389191205149,
+          "bonus": 0.016005331952570544,
+          "discipline": -0.008728763733333334,
+          "empiricalAnchor": 0.018562888403212498,
+          "calibrationAdjustment": -0.315090933683969,
+          "fixtureDifficulty": -0.006967243544570789,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 28,
+        "code": 98980,
+        "name": "Martinez",
+        "firstName": "Emiliano",
+        "secondName": "Martínez Romero",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "GKP",
+        "price": 49,
+        "ownership": 3.1,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 2.0422757265604767,
+        "volatility": 2.1676846996207533,
+        "risk": "High",
+        "confidence": "Medium",
+        "dataQuality": 73,
+        "floor": 0,
+        "median": 2,
+        "ceiling": 4,
+        "sharpe": 1.151241635206985,
+        "probabilities": {
+          "bust": 73.30729166666666,
+          "floor": 24.479166666666664,
+          "middle": 2.213541666666667,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.4963070404520777,
+          "attack": 0.048532866726306155,
+          "cleanSheet": 0.5617798318788381,
+          "saves": 0.6028099612068223,
+          "defensiveContribution": 0,
+          "bonus": 0.13875433270331067,
+          "discipline": -0.04936656151435719,
+          "empiricalAnchor": 0.0838750856973389,
+          "calibrationAdjustment": -0.8404168305898603,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-10-17T13:30:08.724000Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 40,
+        "code": 244850,
+        "name": "Rogers",
+        "firstName": "Morgan",
+        "secondName": "Rogers",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "MID",
+        "price": 80,
+        "ownership": 42,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 3.729015294168401,
+        "volatility": 3.4366401668764706,
+        "risk": "High",
+        "confidence": "High",
+        "dataQuality": 86,
+        "floor": 1,
+        "median": 3,
+        "ceiling": 7,
+        "sharpe": 1.1006839807433864,
+        "probabilities": {
+          "bust": 49.609375,
+          "floor": 33.07291666666667,
+          "middle": 12.5,
+          "haul": 4.817708333333334
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.9029990934881322,
+          "attack": 1.7383221795942616,
+          "cleanSheet": 0.262117987881253,
+          "saves": 0,
+          "defensiveContribution": 0.07445617998817393,
+          "bonus": 0.31321182616649657,
+          "discipline": -0.15472229793879502,
+          "empiricalAnchor": 0.09647742516522222,
+          "calibrationAdjustment": -0.5038471001763432,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 101,
+        "code": 56979,
+        "name": "Henderson",
+        "firstName": "Jordan",
+        "secondName": "Henderson",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "MID",
+        "price": 49,
+        "ownership": 0.8,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 1.6036711515175164,
+        "volatility": 2.712264426590842,
+        "risk": "High",
+        "confidence": "Medium",
+        "dataQuality": 66,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 4,
+        "sharpe": 0.5969379782917592,
+        "probabilities": {
+          "bust": 79.55729166666666,
+          "floor": 13.932291666666666,
+          "middle": 5.078125,
+          "haul": 1.4322916666666665
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.044126378069806,
+          "attack": 0.5188905260227334,
+          "cleanSheet": 0.1283226477762823,
+          "saves": 0,
+          "defensiveContribution": 0.03953660232630382,
+          "bonus": 0.15145516293368586,
+          "discipline": -0.09919071361318382,
+          "empiricalAnchor": 0.07949725345638259,
+          "calibrationAdjustment": -0.25896670545449374,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-10-31T13:30:08.172741Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 136,
+        "code": 50175,
+        "name": "Welbeck",
+        "firstName": "Danny",
+        "secondName": "Welbeck",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "FWD",
+        "price": 57,
+        "ownership": 0.6,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 1.1109647660495428,
+        "volatility": 2.6106824128558106,
+        "risk": "High",
+        "confidence": "Medium",
+        "dataQuality": 67,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 3,
+        "sharpe": 0.44733010288645975,
+        "probabilities": {
+          "bust": 86.58854166666666,
+          "floor": 9.114583333333332,
+          "middle": 2.994791666666667,
+          "haul": 1.3020833333333335
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.7160972821252561,
+          "attack": 0.4918606294700545,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0.0004316863214117457,
+          "bonus": 0.17500796183549883,
+          "discipline": -0.05185166887222177,
+          "empiricalAnchor": 0.057314054149121274,
+          "calibrationAdjustment": -0.27789517897957805,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-08-20T14:00:07.949090Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 140,
+        "code": 215059,
+        "name": "Sánchez",
+        "firstName": "Robert",
+        "secondName": "Lynch Sánchez",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "GKP",
+        "price": 49,
+        "ownership": 0.5,
+        "status": "u",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Medium",
+        "dataQuality": 54,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Has joined Como on loan for the rest of the season",
+        "newsAdded": "2026-09-02T16:20:41.841936Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 141,
+        "code": 508479,
+        "name": "Jörgensen",
+        "firstName": "Filip",
+        "secondName": "Jörgensen",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "GKP",
+        "price": 50,
+        "ownership": 0,
+        "status": "u",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Low",
+        "dataQuality": 32,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Has joined RC Strasbourg on loan for the rest of the season",
+        "newsAdded": "2026-08-12T14:07:02.607115Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 142,
+        "code": 225796,
+        "name": "James",
+        "firstName": "Reece",
+        "secondName": "James",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "DEF",
+        "price": 52,
+        "ownership": 2.9,
+        "status": "i",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Medium",
+        "dataQuality": 61,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Knee injury - Unknown return date",
+        "newsAdded": "2026-10-10T13:30:08.699019Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 143,
+        "code": 180736,
+        "name": "Chalobah",
+        "firstName": "Trevoh",
+        "secondName": "Chalobah",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "DEF",
+        "price": 55,
+        "ownership": 0.1,
+        "status": "u",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Medium",
+        "dataQuality": 51,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Has joined Como permanently",
+        "newsAdded": "2026-08-10T14:03:50.769483Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 144,
+        "code": 482609,
+        "name": "Gusto",
+        "firstName": "Malo",
+        "secondName": "Gusto",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "DEF",
+        "price": 47,
+        "ownership": 0.7,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.9013551425432991,
+        "volatility": 1.9894305475510647,
+        "risk": "High",
+        "confidence": "Medium",
+        "dataQuality": 70,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 3,
+        "sharpe": 0.6311618977747872,
+        "probabilities": {
+          "bust": 89.19270833333334,
+          "floor": 9.765625,
+          "middle": 1.0416666666666665,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.7499204737623021,
+          "attack": 0.23905471001020998,
+          "cleanSheet": 0.2803763352810434,
+          "saves": 0,
+          "defensiveContribution": 0.06130827624048662,
+          "bonus": 0.08461649790291109,
+          "discipline": -0.051899763387934235,
+          "empiricalAnchor": 0.05306638978475996,
+          "calibrationAdjustment": -0.5150877770504798,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-10-29T22:00:09.886054Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 145,
+        "code": 444463,
+        "name": "Fofana",
+        "firstName": "Wesley",
+        "secondName": "Fofana",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "DEF",
+        "price": 50,
+        "ownership": 0.2,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 1.527738191223115,
+        "volatility": 2.3375098960003964,
+        "risk": "High",
+        "confidence": "Medium",
+        "dataQuality": 71,
+        "floor": 0,
+        "median": 1,
+        "ceiling": 4,
+        "sharpe": 0.7756258739378918,
+        "probabilities": {
+          "bust": 78.77604166666666,
+          "floor": 17.708333333333336,
+          "middle": 2.994791666666667,
+          "haul": 0.5208333333333333
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.0877700923475435,
+          "attack": 0.20680182766503447,
+          "cleanSheet": 0.43475995769973635,
+          "saves": 0,
+          "defensiveContribution": 0.40562477951830234,
+          "bonus": 0.10351791842357673,
+          "discipline": -0.130538192363234,
+          "empiricalAnchor": 0.0767186191708675,
+          "calibrationAdjustment": -0.656916811238712,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-07-23T12:01:23.464591Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 146,
+        "code": 242880,
+        "name": "B.Badiashile",
+        "firstName": "Benoît",
+        "secondName": "Badiashile Mukinayi",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "DEF",
+        "price": 45,
+        "ownership": 0,
+        "status": "u",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Medium",
+        "dataQuality": 51,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Has joined Napoli on loan for the rest of the season",
+        "newsAdded": "2026-08-25T14:03:47.079414Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 148,
+        "code": 551210,
+        "name": "Hato",
+        "firstName": "Jorrel",
+        "secondName": "Hato",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "DEF",
+        "price": 44,
+        "ownership": 0.4,
+        "status": "i",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Medium",
+        "dataQuality": 52,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Back injury - Unknown return date",
+        "newsAdded": "2026-10-29T22:00:09.909621Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 149,
+        "code": 460028,
+        "name": "Colwill",
+        "firstName": "Levi",
+        "secondName": "Samuels Colwill",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "DEF",
+        "price": 48,
+        "ownership": 0.9,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 2.31439081496415,
+        "volatility": 2.491009544220119,
+        "risk": "High",
+        "confidence": "High",
+        "dataQuality": 86,
+        "floor": 0,
+        "median": 2,
+        "ceiling": 5,
+        "sharpe": 0.9745472419599234,
+        "probabilities": {
+          "bust": 65.10416666666666,
+          "floor": 27.083333333333332,
+          "middle": 5.989583333333334,
+          "haul": 1.8229166666666667
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.6256255825362156,
+          "attack": 0.6652236769096728,
+          "cleanSheet": 0.5933556300190753,
+          "saves": 0,
+          "defensiveContribution": 0.19304844643609126,
+          "bonus": 0.17308213254442345,
+          "discipline": -0.17971927402949758,
+          "empiricalAnchor": 0.06967296941087654,
+          "calibrationAdjustment": -0.8258983488627076,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 150,
+        "code": 574458,
+        "name": "M.Sarr",
+        "firstName": "Mamadou",
+        "secondName": "Sarr",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "DEF",
+        "price": 45,
+        "ownership": 0,
+        "status": "u",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Low",
+        "dataQuality": 38,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Has joined Real Sociedad on loan for the rest of the season",
+        "newsAdded": "2026-08-29T00:34:23.077418Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 151,
+        "code": 577016,
+        "name": "Acheampong",
+        "firstName": "Josh",
+        "secondName": "Acheampong",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "DEF",
+        "price": 45,
+        "ownership": 0.6,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 1.6861718256757219,
+        "volatility": 2.38155761736596,
+        "risk": "High",
+        "confidence": "High",
+        "dataQuality": 80,
+        "floor": 0,
+        "median": 1,
+        "ceiling": 4,
+        "sharpe": 0.7687232280003354,
+        "probabilities": {
+          "bust": 76.5625,
+          "floor": 19.010416666666664,
+          "middle": 3.7760416666666665,
+          "haul": 0.6510416666666667
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.204088501962121,
+          "attack": 0.2444855732799916,
+          "cleanSheet": 0.4405906305109824,
+          "saves": 0,
+          "defensiveContribution": 0.32392097719014784,
+          "bonus": 0.1450063200039046,
+          "discipline": -0.06386652456739483,
+          "empiricalAnchor": 0.08237910460389576,
+          "calibrationAdjustment": -0.6904327573079265,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-11-08T15:00:09.230933Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 152,
+        "code": 620109,
+        "name": "Palestra",
+        "firstName": "Marco",
+        "secondName": "Palestra",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "DEF",
+        "price": 52,
+        "ownership": 0.5,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.8905424449228427,
+        "volatility": 1.9707247449817245,
+        "risk": "High",
+        "confidence": "Low",
+        "dataQuality": 47,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 3,
+        "sharpe": 0.5141331234339979,
+        "probabilities": {
+          "bust": 86.06770833333334,
+          "floor": 11.067708333333332,
+          "middle": 2.34375,
+          "haul": 0.5208333333333333
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.7341315789473685,
+          "attack": 0.1928740316041826,
+          "cleanSheet": 0.2877104692068682,
+          "saves": 0,
+          "defensiveContribution": 0.06298785782620525,
+          "bonus": 0.06781104075847791,
+          "discipline": -0.036830565614035096,
+          "empiricalAnchor": 0.09313871316529107,
+          "calibrationAdjustment": -0.5112806809715158,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-08-24T18:30:07.421239Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 154,
+        "code": 244851,
+        "name": "Palmer",
+        "firstName": "Cole",
+        "secondName": "Palmer",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "MID",
+        "price": 95,
+        "ownership": 16.9,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 3.396379002272075,
+        "volatility": 3.29819758573958,
+        "risk": "High",
+        "confidence": "High",
+        "dataQuality": 86,
+        "floor": 1,
+        "median": 2,
+        "ceiling": 7,
+        "sharpe": 1.0584389035646562,
+        "probabilities": {
+          "bust": 51.5625,
+          "floor": 33.07291666666667,
+          "middle": 10.286458333333332,
+          "haul": 5.078125
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.8578354614958448,
+          "attack": 1.5327302207088407,
+          "cleanSheet": 0.25501989052081575,
+          "saves": 0,
+          "defensiveContribution": 0.02593294277701428,
+          "bonus": 0.22524301708281083,
+          "discipline": -0.15027535905707368,
+          "empiricalAnchor": 0.10688360850757633,
+          "calibrationAdjustment": -0.4569907797637538,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-09-21T13:00:09.022726Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 156,
+        "code": 247632,
+        "name": "Neto",
+        "firstName": "Pedro",
+        "secondName": "Lomba Neto",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "MID",
+        "price": 65,
+        "ownership": 5.1,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 3.019077894892823,
+        "volatility": 3.276886581082443,
+        "risk": "High",
+        "confidence": "High",
+        "dataQuality": 86,
+        "floor": 0,
+        "median": 2,
+        "ceiling": 7,
+        "sharpe": 0.9603869883159508,
+        "probabilities": {
+          "bust": 56.640625,
+          "floor": 26.953125,
+          "middle": 12.109375,
+          "haul": 4.296875
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.6556461778786764,
+          "attack": 1.2584713551651172,
+          "cleanSheet": 0.2233380653896465,
+          "saves": 0,
+          "defensiveContribution": 0.0467741516533859,
+          "bonus": 0.352013768380382,
+          "discipline": -0.1771019633975699,
+          "empiricalAnchor": 0.07870626020541636,
+          "calibrationAdjustment": -0.41876992038223104,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 157,
+        "code": 624773,
+        "name": "Estêvão",
+        "firstName": "Estêvão",
+        "secondName": "Almeida de Oliveira Gonçalves",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "MID",
+        "price": 63,
+        "ownership": 1,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.8837448299526252,
+        "volatility": 2.383053160159735,
+        "risk": "High",
+        "confidence": "Medium",
+        "dataQuality": 53,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 3,
+        "sharpe": 0.41828575814614133,
+        "probabilities": {
+          "bust": 89.32291666666666,
+          "floor": 7.421875,
+          "middle": 2.604166666666667,
+          "haul": 0.6510416666666667
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.5367572269473685,
+          "attack": 0.3977679198833342,
+          "cleanSheet": 0.049027190389906765,
+          "saves": 0,
+          "defensiveContribution": 0.012348836420803422,
+          "bonus": 0.10343921546953168,
+          "discipline": -0.0618331383540689,
+          "empiricalAnchor": 0.04647980675955149,
+          "calibrationAdjustment": -0.20024222756380228,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 158,
+        "code": 463936,
+        "name": "Gittens",
+        "firstName": "Jamie",
+        "secondName": "Bynoe-Gittens",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "MID",
+        "price": 58,
+        "ownership": 0,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.40134867831878135,
+        "volatility": 1.8481552936608876,
+        "risk": "High",
+        "confidence": "Low",
+        "dataQuality": 38,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 1,
+        "sharpe": 0.30213288321578363,
+        "probabilities": {
+          "bust": 96.484375,
+          "floor": 2.734375,
+          "middle": 0.5208333333333333,
+          "haul": 0.26041666666666663
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.35338240000000004,
+          "attack": 0.15209500086765024,
+          "cleanSheet": 0.02053542630731688,
+          "saves": 0,
+          "defensiveContribution": 0.0016090500667085255,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0.01852179797246249,
+          "calibrationAdjustment": -0.14479499689535674,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-09-26T05:30:09.245832Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 159,
+        "code": 486672,
+        "name": "Caicedo",
+        "firstName": "Moisés",
+        "secondName": "Caicedo Corozo",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "MID",
+        "price": 53,
+        "ownership": 1.2,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 2.2310572205622274,
+        "volatility": 2.9381452664990073,
+        "risk": "High",
+        "confidence": "High",
+        "dataQuality": 83,
+        "floor": 0,
+        "median": 1,
+        "ceiling": 5,
+        "sharpe": 0.8112267984322974,
+        "probabilities": {
+          "bust": 69.921875,
+          "floor": 22.005208333333336,
+          "middle": 5.46875,
+          "haul": 2.604166666666667
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.4137710866526316,
+          "attack": 0.5841869519509927,
+          "cleanSheet": 0.18567479699774447,
+          "saves": 0,
+          "defensiveContribution": 0.2528252876648955,
+          "bonus": 0.18168155694022117,
+          "discipline": -0.1406056219651704,
+          "empiricalAnchor": 0.07369294199023031,
+          "calibrationAdjustment": -0.3201697796693179,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-12-13T14:00:06.087368Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 161,
+        "code": 514356,
+        "name": "Lavia",
+        "firstName": "Roméo",
+        "secondName": "Lavia",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "MID",
+        "price": 50,
+        "ownership": 0.2,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 2.2287117043094877,
+        "volatility": 3.014094569919971,
+        "risk": "High",
+        "confidence": "High",
+        "dataQuality": 79,
+        "floor": 0,
+        "median": 1,
+        "ceiling": 6,
+        "sharpe": 0.8271818783134081,
+        "probabilities": {
+          "bust": 66.015625,
+          "floor": 23.567708333333336,
+          "middle": 7.682291666666667,
+          "haul": 2.734375
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.321532992575315,
+          "attack": 0.6532959758141034,
+          "cleanSheet": 0.17138272750329514,
+          "saves": 0,
+          "defensiveContribution": 0.2690744939427325,
+          "bonus": 0.15991866135058963,
+          "discipline": -0.08964445579540743,
+          "empiricalAnchor": 0.07169249456871278,
+          "calibrationAdjustment": -0.32854118564985324,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 163,
+        "code": 491007,
+        "name": "D.Essugo",
+        "firstName": "Dário",
+        "secondName": "Luís Essugo",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "MID",
+        "price": 45,
+        "ownership": 0.1,
+        "status": "u",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Low",
+        "dataQuality": 18,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Has joined RC Strasbourg on loan for the rest of the season",
+        "newsAdded": "2026-09-02T16:20:41.865225Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 164,
+        "code": 593117,
+        "name": "Quenda",
+        "firstName": "Geovany",
+        "secondName": "Quenda",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "MID",
+        "price": 52,
+        "ownership": 0,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.7306328779979573,
+        "volatility": 2.1956695015689216,
+        "risk": "High",
+        "confidence": "Low",
+        "dataQuality": 41,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 2,
+        "sharpe": 0.43154424236852196,
+        "probabilities": {
+          "bust": 92.1875,
+          "floor": 6.25,
+          "middle": 1.4322916666666665,
+          "haul": 0.13020833333333331
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.5007831275789474,
+          "attack": 0.282417504866714,
+          "cleanSheet": 0.043852769882213156,
+          "saves": 0,
+          "defensiveContribution": 0.007686321142820992,
+          "bonus": 0.04978055439480752,
+          "discipline": -0.0194734901860117,
+          "empiricalAnchor": 0.04524150425967461,
+          "calibrationAdjustment": -0.17965541394120887,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-07-24T20:30:10.609931Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 165,
+        "code": 475168,
+        "name": "João Pedro",
+        "firstName": "João Pedro",
+        "secondName": "Junqueira de Jesus",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "FWD",
+        "price": 75,
+        "ownership": 22.6,
+        "status": "d",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.5567413608509569,
+        "volatility": 2.1635337703740145,
+        "risk": "High",
+        "confidence": "Medium",
+        "dataQuality": 69,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 2,
+        "sharpe": 0.3329504743451738,
+        "probabilities": {
+          "bust": 92.44791666666666,
+          "floor": 5.078125,
+          "middle": 1.5625,
+          "haul": 0.9114583333333334
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.3637050321816119,
+          "attack": 0.3497412640683012,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0.00004665153587622042,
+          "bonus": 0.12709157113556915,
+          "discipline": -0.022381578912380316,
+          "empiricalAnchor": 0.03151796720031435,
+          "calibrationAdjustment": -0.29297954635833556,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Thigh injury - 75% chance of playing",
+        "newsAdded": "2026-10-24T16:30:09.687729Z",
+        "chanceOfPlayingThisRound": 75
+      },
+      {
+        "id": 168,
+        "code": 499309,
+        "name": "Marc Guiu",
+        "firstName": "Marc",
+        "secondName": "Guiu Paz",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "FWD",
+        "price": 50,
+        "ownership": 0.1,
+        "status": "u",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Low",
+        "dataQuality": 38,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Has joined RB Leipzig permanently",
+        "newsAdded": "2026-09-01T13:24:48.857362Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 169,
+        "code": 567119,
+        "name": "Mheuka",
+        "firstName": "Shumaira",
+        "secondName": "Mheuka",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "FWD",
+        "price": 45,
+        "ownership": 0.4,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.12432454033919763,
+        "volatility": 1.5954718740881757,
+        "risk": "High",
+        "confidence": "Low",
+        "dataQuality": 18,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0.24521256747288805,
+        "probabilities": {
+          "bust": 98.95833333333334,
+          "floor": 0.9114583333333334,
+          "middle": 0.13020833333333331,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.2182976,
+          "attack": 0.15128839324103793,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0.000005026324477306757,
+          "bonus": 0.02326378317988436,
+          "discipline": -0.007721621333333335,
+          "empiricalAnchor": 0.018729467174893835,
+          "calibrationAdjustment": -0.2795381082477625,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 170,
+        "code": 503037,
+        "name": "Emegha",
+        "firstName": "Emmanuel",
+        "secondName": "Emegha",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "FWD",
+        "price": 49,
+        "ownership": 0.7,
+        "status": "i",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Low",
+        "dataQuality": 40,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Hamstring injury - Unknown return date",
+        "newsAdded": "2026-12-12T18:00:05.679898Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 200,
+        "code": 437499,
+        "name": "Lacroix",
+        "firstName": "Maxence",
+        "secondName": "Lacroix",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "DEF",
+        "price": 58,
+        "ownership": 3.7,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 1.774740470909422,
+        "volatility": 2.540592264798479,
+        "risk": "High",
+        "confidence": "Medium",
+        "dataQuality": 66,
+        "floor": 0,
+        "median": 1,
+        "ceiling": 4,
+        "sharpe": 0.678101922646539,
+        "probabilities": {
+          "bust": 76.69270833333334,
+          "floor": 17.578125,
+          "middle": 3.7760416666666665,
+          "haul": 1.953125
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.1097524991290857,
+          "attack": 0.31704835768343576,
+          "cleanSheet": 0.4130884253276622,
+          "saves": 0,
+          "defensiveContribution": 0.49118041636669085,
+          "bonus": 0.1314491819987762,
+          "discipline": -0.06978411120689436,
+          "empiricalAnchor": 0.10864068354090861,
+          "calibrationAdjustment": -0.7266349819302427,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-10-28T23:00:10.088612Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 560,
+        "code": 549939,
+        "name": "Penders",
+        "firstName": "Mike",
+        "secondName": "Penders",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "GKP",
+        "price": 44,
+        "ownership": 0.2,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.6430609569081083,
+        "volatility": 1.5644814831687923,
+        "risk": "High",
+        "confidence": "Low",
+        "dataQuality": 28,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 2,
+        "sharpe": 0.5571388875992752,
+        "probabilities": {
+          "bust": 95.96354166666666,
+          "floor": 3.90625,
+          "middle": 0.13020833333333331,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.6572179157894736,
+          "attack": 0.02245301223113433,
+          "cleanSheet": 0.2846454830279714,
+          "saves": 0.20814463956580836,
+          "defensiveContribution": 0,
+          "bonus": 0.07903854167531264,
+          "discipline": -0.03486818045214301,
+          "empiricalAnchor": 0.09074294819014785,
+          "calibrationAdjustment": -0.6643134031195967,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 561,
+        "code": 622758,
+        "name": "Anselmino",
+        "firstName": "Aaron",
+        "secondName": "Anselmino",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "DEF",
+        "price": 45,
+        "ownership": 0,
+        "status": "i",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0,
+        "volatility": 0,
+        "risk": "Low",
+        "confidence": "Low",
+        "dataQuality": 18,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0,
+          "attack": 0,
+          "cleanSheet": 0,
+          "saves": 0,
+          "defensiveContribution": 0,
+          "bonus": 0,
+          "discipline": 0,
+          "empiricalAnchor": 0,
+          "calibrationAdjustment": 0,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "Thigh injury - Unknown return date",
+        "newsAdded": "2026-12-01T14:30:05.580941Z",
+        "chanceOfPlayingThisRound": 0
+      },
+      {
+        "id": 568,
+        "code": 543158,
+        "name": "Barco",
+        "firstName": "Valentín",
+        "secondName": "Barco",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "MID",
+        "price": 53,
+        "ownership": 0.1,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.425346285159072,
+        "volatility": 1.8533009779868825,
+        "risk": "High",
+        "confidence": "Low",
+        "dataQuality": 47,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 1,
+        "sharpe": 0.32620818131370394,
+        "probabilities": {
+          "bust": 95.96354166666666,
+          "floor": 2.994791666666667,
+          "middle": 0.9114583333333334,
+          "haul": 0.13020833333333331
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.3963154947368421,
+          "attack": 0.15221951417016502,
+          "cleanSheet": 0.0271347264045171,
+          "saves": 0,
+          "defensiveContribution": 0.015072091168439541,
+          "bonus": 0.005651485747588686,
+          "discipline": -0.04417562599659553,
+          "empiricalAnchor": 0.01720156694801936,
+          "calibrationAdjustment": -0.1440729680199042,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 583,
+        "code": 498444,
+        "name": "Chavarria",
+        "firstName": "Pep",
+        "secondName": "Chavarría",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "DEF",
+        "price": 49,
+        "ownership": 0.2,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 1.4231561090601486,
+        "volatility": 2.2171925482162202,
+        "risk": "High",
+        "confidence": "Medium",
+        "dataQuality": 63,
+        "floor": 0,
+        "median": 1,
+        "ceiling": 3,
+        "sharpe": 0.7994391709238167,
+        "probabilities": {
+          "bust": 80.20833333333334,
+          "floor": 16.015625,
+          "middle": 3.7760416666666665,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 1.1097097701052634,
+          "attack": 0.27216340387581867,
+          "cleanSheet": 0.40858700424896843,
+          "saves": 0,
+          "defensiveContribution": 0.07242345917303668,
+          "bonus": 0.12048916263891074,
+          "discipline": -0.06288826506197469,
+          "empiricalAnchor": 0.12466087281263256,
+          "calibrationAdjustment": -0.6219892987325069,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": "2026-10-17T12:00:10.154091Z",
+        "chanceOfPlayingThisRound": 100
+      },
+      {
+        "id": 662,
+        "code": 636846,
+        "name": "Nicoll-Jazuli",
+        "firstName": "Mahdi",
+        "secondName": "Nicoll-Jazuli",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "MID",
+        "price": 45,
+        "ownership": 0,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.56837988846084,
+        "volatility": 2.0369264303564587,
+        "risk": "High",
+        "confidence": "Low",
+        "dataQuality": 18,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 2,
+        "sharpe": 0.37755098791473746,
+        "probabilities": {
+          "bust": 93.359375,
+          "floor": 4.6875,
+          "middle": 1.5625,
+          "haul": 0.390625
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.4117354324210527,
+          "attack": 0.2342360176292485,
+          "cleanSheet": 0.030004782835230115,
+          "saves": 0,
+          "defensiveContribution": 0.0034739367628659986,
+          "bonus": 0.03678148051310664,
+          "discipline": -0.01438842553094737,
+          "empiricalAnchor": 0.03051703149449072,
+          "calibrationAdjustment": -0.16398036766420732,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 669,
+        "code": 499857,
+        "name": "Sharman-Lowe",
+        "firstName": "Teddy",
+        "secondName": "Sharman-Lowe",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "GKP",
+        "price": 39,
+        "ownership": 0.1,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.017288,
+        "volatility": 1.0426861513165901,
+        "risk": "High",
+        "confidence": "Low",
+        "dataQuality": 18,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0.007440476190476191,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.1531248,
+          "attack": 0.0050754188676706115,
+          "cleanSheet": 0.07682495502804514,
+          "saves": 0.05138606665216372,
+          "defensiveContribution": 0,
+          "bonus": 0.01786636472480937,
+          "discipline": -0.002965065955555556,
+          "empiricalAnchor": 0.02120043686707218,
+          "calibrationAdjustment": -0.3052249761842055,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      },
+      {
+        "id": 670,
+        "code": 616109,
+        "name": "Subuloye",
+        "firstName": "Olutayo",
+        "secondName": "Subuloye",
+        "teamId": 6,
+        "team": "CHE",
+        "position": "DEF",
+        "price": 40,
+        "ownership": 0,
+        "status": "a",
+        "fixture": "AVL (H)",
+        "kickoffTime": "2026-12-21T20:00:00Z",
+        "fixtureId": 155,
+        "projected": 0.02774978485882131,
+        "volatility": 1.2088417843740231,
+        "risk": "High",
+        "confidence": "Low",
+        "dataQuality": 18,
+        "floor": 0,
+        "median": 0,
+        "ceiling": 0,
+        "sharpe": 0.022321428571428572,
+        "probabilities": {
+          "bust": 100,
+          "floor": 0,
+          "middle": 0,
+          "haul": 0
+        },
+        "simulations": 768,
+        "components": {
+          "appearance": 0.1945984,
+          "attack": 0.0540187804863496,
+          "cleanSheet": 0.07699025964447546,
+          "saves": 0,
+          "defensiveContribution": 0.014931389191205149,
+          "bonus": 0.01607106878278925,
+          "discipline": -0.008728763733333334,
+          "empiricalAnchor": 0.019779470797739916,
+          "calibrationAdjustment": -0.33991082031040476,
+          "fixtureDifficulty": 0,
+          "sportsbookMarket": 0
+        },
+        "news": "",
+        "newsAdded": null,
+        "chanceOfPlayingThisRound": null
+      }
+    ],
+    "forecastMode": "fixture",
+    "fixtureId": 155,
+    "fixtureKickoffTime": "2026-12-21T20:00:00Z"
+  }
+}
