@@ -1,0 +1,467 @@
+{
+  "gameweek": 16,
+  "modelVersion": "1.4.6",
+  "final": false,
+  "generatedAt": "2026-12-21T23:40:03.968Z",
+  "snapshotHash": "f82dcebd83bc2bb750a8b3e8da71175f15b544990bd97ec79330a7f386a51bae",
+  "actualsFetchedAt": "2026-12-21T23:40:03.968Z",
+  "actualsSource": "https://fantasy.premierleague.com/api/event/16/live/",
+  "actualsFinality": {
+    "fixtureCount": 10,
+    "started": 10,
+    "finished": 0,
+    "finishedProvisional": 10,
+    "ninetyMinutes": 10
+  },
+  "forecastProvenance": "predeadline-fallback",
+  "provenanceNote": "The final deadline capture was missed, so this report uses the latest saved GW16 checkpoint from before the deadline. The forecast fingerprint is f82dcebd83bc2bb750a8b3e8da71175f15b544990bd97ec79330a7f386a51bae. These points are provisional and will be checked again until FPL marks every fixture finished.",
+  "training": {
+    "trainedThroughGameweek": 15,
+    "targetGameweek": 16,
+    "updatedAt": "2026-12-19T07:03:18.985Z",
+    "source": "Official FPL live feed + 3 completed-season priors",
+    "method": "Walk-forward, minutes-weighted current-season blending",
+    "validation": "Historical walk-forward replay and archived Modelbook reports"
+  },
+  "overall": {
+    "count": 683,
+    "mae": 1.011,
+    "rmse": 2.182,
+    "bias": 0.376,
+    "within1": 73.4,
+    "within2": 87.3,
+    "within3": 91.1
+  },
+  "activeCohort": {
+    "count": 310,
+    "mae": 1.952,
+    "rmse": 3.191,
+    "bias": 1.105,
+    "within1": 49.4,
+    "within2": 73.5,
+    "within3": 80.3
+  },
+  "flatTwoBaseline": {
+    "count": 310,
+    "mae": 2.003,
+    "rmse": 3.268,
+    "bias": 0.971,
+    "within1": 65.8,
+    "within2": 76.8,
+    "within3": 80.3
+  },
+  "topPickResults": [
+    {
+      "count": 10,
+      "matchedPlayers": 10,
+      "fieldPlayers": 683,
+      "playersWithMinutes": 10,
+      "totalActual": 42,
+      "averageActual": 4.2,
+      "fieldAverageActual": 1.35,
+      "uplift": 2.85
+    },
+    {
+      "count": 20,
+      "matchedPlayers": 20,
+      "fieldPlayers": 683,
+      "playersWithMinutes": 20,
+      "totalActual": 100,
+      "averageActual": 5,
+      "fieldAverageActual": 1.35,
+      "uplift": 3.65
+    },
+    {
+      "count": 50,
+      "matchedPlayers": 50,
+      "fieldPlayers": 683,
+      "playersWithMinutes": 50,
+      "totalActual": 235,
+      "averageActual": 4.7,
+      "fieldAverageActual": 1.35,
+      "uplift": 3.35
+    }
+  ],
+  "topPickResultsNote": "This is selection signal from the frozen forecast pool, not a guaranteed squad result.",
+  "byPosition": {
+    "GKP": {
+      "count": 21,
+      "mae": 1.802,
+      "rmse": 2.645,
+      "bias": 0.124,
+      "within1": 47.6,
+      "within2": 71.4,
+      "within3": 76.2
+    },
+    "DEF": {
+      "count": 104,
+      "mae": 1.898,
+      "rmse": 2.822,
+      "bias": 1.16,
+      "within1": 47.1,
+      "within2": 70.2,
+      "within3": 79.8
+    },
+    "MID": {
+      "count": 155,
+      "mae": 1.994,
+      "rmse": 3.461,
+      "bias": 1.184,
+      "within1": 50.3,
+      "within2": 74.8,
+      "within3": 81.3
+    },
+    "FWD": {
+      "count": 30,
+      "mae": 2.021,
+      "rmse": 3.296,
+      "bias": 1.194,
+      "within1": 53.3,
+      "within2": 80,
+      "within3": 80
+    }
+  },
+  "largestMisses": [
+    {
+      "id": 453,
+      "name": "Barnes",
+      "position": "MID",
+      "projected": 3.345025212095505,
+      "actual": 18,
+      "error": 14.654974787904495,
+      "absoluteError": 14.654974787904495,
+      "minutes": 90
+    },
+    {
+      "id": 52,
+      "name": "Alysson",
+      "position": "MID",
+      "projected": 1.7539158686072023,
+      "actual": 15,
+      "error": 13.246084131392799,
+      "absoluteError": 13.246084131392799,
+      "minutes": 72
+    },
+    {
+      "id": 367,
+      "name": "Gakpo",
+      "position": "MID",
+      "projected": 2.2590529729202613,
+      "actual": 15,
+      "error": 12.740947027079738,
+      "absoluteError": 12.740947027079738,
+      "minutes": 87
+    },
+    {
+      "id": 127,
+      "name": "Gomez",
+      "position": "MID",
+      "projected": 3.540986687664009,
+      "actual": 16,
+      "error": 12.45901331233599,
+      "absoluteError": 12.45901331233599,
+      "minutes": 79
+    },
+    {
+      "id": 647,
+      "name": "Osorio",
+      "position": "MID",
+      "projected": 0.9384342933861817,
+      "actual": 13,
+      "error": 12.061565706613818,
+      "absoluteError": 12.061565706613818,
+      "minutes": 45
+    },
+    {
+      "id": 426,
+      "name": "B.Fernandes",
+      "position": "MID",
+      "projected": 3.681683397923259,
+      "actual": 15,
+      "error": 11.318316602076742,
+      "absoluteError": 11.318316602076742,
+      "minutes": 90
+    },
+    {
+      "id": 115,
+      "name": "De Cuyper",
+      "position": "DEF",
+      "projected": 3.3614462659937288,
+      "actual": 14,
+      "error": 10.63855373400627,
+      "absoluteError": 10.63855373400627,
+      "minutes": 86
+    },
+    {
+      "id": 343,
+      "name": "James",
+      "position": "MID",
+      "projected": 0.5012311700494836,
+      "actual": 11,
+      "error": 10.498768829950517,
+      "absoluteError": 10.498768829950517,
+      "minutes": 28
+    },
+    {
+      "id": 346,
+      "name": "Calvert-Lewin",
+      "position": "FWD",
+      "projected": 1.1635530560888445,
+      "actual": 11,
+      "error": 9.836446943911156,
+      "absoluteError": 9.836446943911156,
+      "minutes": 90
+    },
+    {
+      "id": 53,
+      "name": "Manzambi",
+      "position": "MID",
+      "projected": 2.583512036806371,
+      "actual": 11,
+      "error": 8.416487963193628,
+      "absoluteError": 8.416487963193628,
+      "minutes": 77
+    },
+    {
+      "id": 488,
+      "name": "I.Sangaré",
+      "position": "MID",
+      "projected": 0.6440733960835664,
+      "actual": 9,
+      "error": 8.355926603916433,
+      "absoluteError": 8.355926603916433,
+      "minutes": 90
+    },
+    {
+      "id": 411,
+      "name": "Haaland",
+      "position": "FWD",
+      "projected": 5.095126712435883,
+      "actual": 13,
+      "error": 7.904873287564117,
+      "absoluteError": 7.904873287564117,
+      "minutes": 90
+    }
+  ],
+  "bestPredictions": [
+    {
+      "id": 60,
+      "name": "Hill",
+      "position": "DEF",
+      "projected": 3.6434119220908103,
+      "actual": 5,
+      "error": 1.3565880779091897,
+      "absoluteError": 1.3565880779091897,
+      "minutes": 90
+    },
+    {
+      "id": 13,
+      "name": "Rice",
+      "position": "MID",
+      "projected": 3.31286452188232,
+      "actual": 4,
+      "error": 0.6871354781176802,
+      "absoluteError": 0.6871354781176802,
+      "minutes": 90
+    },
+    {
+      "id": 558,
+      "name": "Schlager",
+      "position": "MID",
+      "projected": 2.885152653947811,
+      "actual": 4,
+      "error": 1.1148473460521888,
+      "absoluteError": 1.1148473460521888,
+      "minutes": 77
+    },
+    {
+      "id": 210,
+      "name": "Wharton",
+      "position": "MID",
+      "projected": 2.7274502654125556,
+      "actual": 4,
+      "error": 1.2725497345874444,
+      "absoluteError": 1.2725497345874444,
+      "minutes": 90
+    },
+    {
+      "id": 372,
+      "name": "Mac Allister",
+      "position": "MID",
+      "projected": 2.688804357436341,
+      "actual": 4,
+      "error": 1.3111956425636588,
+      "absoluteError": 1.3111956425636588,
+      "minutes": 90
+    }
+  ],
+  "bestPredictionsNote": "High-output players scoring at least 4 points where the pre-deadline forecast was within 1.5 points of the official result.",
+  "kickoffCapture": {
+    "captured": 10,
+    "total": 10,
+    "missingFixtures": []
+  },
+  "preKickoff": {
+    "aggregateHash": "6febf330a0fe79883bfb198fe66b416cfcd251861c3d07b3739bbc6ea66ef350",
+    "fixtureHashes": [
+      {
+        "fixtureId": 151,
+        "contentHash": "a261f81ba18034ac862d1b3d9ac415f6193fec2060689ec7403fa4f600a4c8dc",
+        "capturedAt": "2026-12-20T14:47:49.281Z",
+        "modelVersion": "1.4.6"
+      },
+      {
+        "fixtureId": 152,
+        "contentHash": "a527410eb9200329d60b3766563b78b40d0ef68b7b630ad52c16a94e6bb00479",
+        "capturedAt": "2026-12-19T13:10:37.413Z",
+        "modelVersion": "1.4.6"
+      },
+      {
+        "fixtureId": 153,
+        "contentHash": "c20788ef835453ff05a4c138d3afc8f181045fc905830441575f08c1226c524e",
+        "capturedAt": "2026-12-19T07:03:19.577Z",
+        "modelVersion": "1.4.6"
+      },
+      {
+        "fixtureId": 154,
+        "contentHash": "42c30358483437a249f6bc1caf7ec631911c66334b8875f43a86e9a8548b4953",
+        "capturedAt": "2026-12-20T08:30:34.849Z",
+        "modelVersion": "1.4.6"
+      },
+      {
+        "fixtureId": 155,
+        "contentHash": "cdd658e3fa47263adf3ee4158dedae175652182ecaa9a2d94449cefd531d8f0e",
+        "capturedAt": "2026-12-21T17:14:43.970Z",
+        "modelVersion": "1.4.6"
+      },
+      {
+        "fixtureId": 156,
+        "contentHash": "409cde0c73c0a845152fdbeee0a5786a44bafe0f5efadd9e856197d6c6adf8ed",
+        "capturedAt": "2026-12-19T13:10:37.611Z",
+        "modelVersion": "1.4.6"
+      },
+      {
+        "fixtureId": 157,
+        "contentHash": "e3eb43e19af391acd20d35fe1781ef9b911d5883843796dbeb38cee5376e1e14",
+        "capturedAt": "2026-12-19T13:10:38.012Z",
+        "modelVersion": "1.4.6"
+      },
+      {
+        "fixtureId": 158,
+        "contentHash": "f21adbae15cb74f24c859d5ac32f8d52fa37b8e7f4005c5628a8bb9382a0e853",
+        "capturedAt": "2026-12-19T13:10:37.816Z",
+        "modelVersion": "1.4.6"
+      },
+      {
+        "fixtureId": 159,
+        "contentHash": "902d947197bef72ca2c311e2c35c765da33c4890948d7e9fea3419f71f7f38b1",
+        "capturedAt": "2026-12-20T08:30:35.059Z",
+        "modelVersion": "1.4.6"
+      },
+      {
+        "fixtureId": 160,
+        "contentHash": "6fe8e9b191d51f4ee4da179cf8db50141a75e90084f1000adb45def1449c13b9",
+        "capturedAt": "2026-12-20T08:30:35.159Z",
+        "modelVersion": "1.4.6"
+      }
+    ],
+    "modelVersion": "1.4.6",
+    "overall": {
+      "count": 683,
+      "mae": 1.011,
+      "rmse": 2.182,
+      "bias": 0.377,
+      "within1": 73.4,
+      "within2": 87.3,
+      "within3": 91.1
+    },
+    "activeCohort": {
+      "count": 310,
+      "mae": 1.952,
+      "rmse": 3.192,
+      "bias": 1.106,
+      "within1": 49.4,
+      "within2": 73.5,
+      "within3": 80.3
+    },
+    "flatTwoBaseline": {
+      "count": 310,
+      "mae": 2.003,
+      "rmse": 3.268,
+      "bias": 0.971,
+      "within1": 65.8,
+      "within2": 76.8,
+      "within3": 80.3
+    },
+    "byPosition": {
+      "GKP": {
+        "count": 21,
+        "mae": 1.803,
+        "rmse": 2.645,
+        "bias": 0.124,
+        "within1": 47.6,
+        "within2": 71.4,
+        "within3": 76.2
+      },
+      "DEF": {
+        "count": 104,
+        "mae": 1.899,
+        "rmse": 2.822,
+        "bias": 1.16,
+        "within1": 47.1,
+        "within2": 70.2,
+        "within3": 79.8
+      },
+      "MID": {
+        "count": 155,
+        "mae": 1.994,
+        "rmse": 3.461,
+        "bias": 1.185,
+        "within1": 50.3,
+        "within2": 74.8,
+        "within3": 81.3
+      },
+      "FWD": {
+        "count": 30,
+        "mae": 2.021,
+        "rmse": 3.296,
+        "bias": 1.195,
+        "within1": 53.3,
+        "within2": 80,
+        "within3": 80
+      }
+    },
+    "topPickResults": [
+      {
+        "count": 10,
+        "matchedPlayers": 10,
+        "fieldPlayers": 683,
+        "playersWithMinutes": 10,
+        "totalActual": 42,
+        "averageActual": 4.2,
+        "fieldAverageActual": 1.35,
+        "uplift": 2.85
+      },
+      {
+        "count": 20,
+        "matchedPlayers": 20,
+        "fieldPlayers": 683,
+        "playersWithMinutes": 20,
+        "totalActual": 100,
+        "averageActual": 5,
+        "fieldAverageActual": 1.35,
+        "uplift": 3.65
+      },
+      {
+        "count": 50,
+        "matchedPlayers": 50,
+        "fieldPlayers": 683,
+        "playersWithMinutes": 50,
+        "totalActual": 235,
+        "averageActual": 4.7,
+        "fieldAverageActual": 1.35,
+        "uplift": 3.35
+      }
+    ]
+  }
+}
