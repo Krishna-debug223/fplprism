@@ -25,11 +25,13 @@ import gw15Report from "@/public/modelbook/data/gw15-report.json";
 import gw15Meta from "@/public/modelbook/data/gw15-snapshot-meta.json";
 import gw16Report from "@/public/modelbook/data/gw16-report.json";
 import gw16Meta from "@/public/modelbook/data/gw16-snapshot-meta.json";
+import gw17Report from "@/public/modelbook/data/gw17-report.json";
+import gw17Meta from "@/public/modelbook/data/gw17-snapshot-meta.json";
 // Modelbook archive imports are registered below.
 
 // GW7 has no recoverable original deadline snapshot; its separate audit reconstruction stays archived.
 // The archive workflow advances this when it publishes each future report.
-export const CURRENT_GAMEWEEK = 17;
+export const CURRENT_GAMEWEEK = 18;
 export const SNAPSHOT_URL = `/api/ledger/snapshot?event=${CURRENT_GAMEWEEK}`;
 export const ROLLING_URL = `${SNAPSHOT_URL}&view=rolling`;
 export const LOCKED_URL = `/modelbook/data/gw${CURRENT_GAMEWEEK}-locked.json`;
@@ -98,6 +100,7 @@ export type SnapshotMeta = {
 };
 
 const ARCHIVE: Record<number, { report: ModelbookReport; meta?: SnapshotMeta }> = {
+  17: { report: gw17Report as ModelbookReport, meta: gw17Meta as SnapshotMeta },
   16: { report: gw16Report as ModelbookReport, meta: gw16Meta as SnapshotMeta },
   15: { report: gw15Report as ModelbookReport, meta: gw15Meta as SnapshotMeta },
   14: { report: gw14Report as ModelbookReport, meta: gw14Meta as SnapshotMeta },
