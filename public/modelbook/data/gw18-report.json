@@ -1,20 +1,20 @@
 {
   "gameweek": 18,
   "modelVersion": "1.4.6",
-  "final": false,
-  "generatedAt": "2026-12-31T03:50:55.132Z",
+  "final": true,
+  "generatedAt": "2026-12-31T11:52:04.621Z",
   "snapshotHash": "6f4bafab52a512207014010e52fb0509245856685d3211bde581afda25f463c3",
-  "actualsFetchedAt": "2026-12-31T03:50:55.132Z",
+  "actualsFetchedAt": "2026-12-31T11:52:04.621Z",
   "actualsSource": "https://fantasy.premierleague.com/api/event/18/live/",
   "actualsFinality": {
     "fixtureCount": 10,
     "started": 10,
-    "finished": 0,
+    "finished": 10,
     "finishedProvisional": 10,
     "ninetyMinutes": 10
   },
   "forecastProvenance": "predeadline-fallback",
-  "provenanceNote": "The final deadline capture was missed, so this report uses the latest saved GW18 checkpoint from before the deadline. The forecast fingerprint is 6f4bafab52a512207014010e52fb0509245856685d3211bde581afda25f463c3. These points are provisional and will be checked again until FPL marks every fixture finished.",
+  "provenanceNote": "The final deadline capture was missed, so this report uses the latest saved GW18 checkpoint from before the deadline. The forecast fingerprint is 6f4bafab52a512207014010e52fb0509245856685d3211bde581afda25f463c3. FPL has marked every fixture finished.",
   "training": {
     "trainedThroughGameweek": 17,
     "targetGameweek": 18,
@@ -25,30 +25,30 @@
   },
   "overall": {
     "count": 691,
-    "mae": 1.059,
-    "rmse": 2.287,
-    "bias": 0.423,
-    "within1": 72.6,
+    "mae": 1.055,
+    "rmse": 2.283,
+    "bias": 0.424,
+    "within1": 72.8,
     "within2": 85.7,
     "within3": 89.6
   },
   "activeCohort": {
     "count": 307,
-    "mae": 2.101,
-    "rmse": 3.385,
-    "bias": 1.235,
-    "within1": 46.6,
+    "mae": 2.091,
+    "rmse": 3.379,
+    "bias": 1.238,
+    "within1": 46.9,
     "within2": 69.7,
     "within3": 76.5
   },
   "flatTwoBaseline": {
     "count": 307,
-    "mae": 2.121,
-    "rmse": 3.447,
-    "bias": 1.091,
-    "within1": 62.2,
+    "mae": 2.111,
+    "rmse": 3.439,
+    "bias": 1.094,
+    "within1": 62.5,
     "within2": 75.2,
-    "within3": 80.1
+    "within3": 79.8
   },
   "topPickResults": [
     {
@@ -56,30 +56,30 @@
       "matchedPlayers": 10,
       "fieldPlayers": 691,
       "playersWithMinutes": 10,
-      "totalActual": 59,
-      "averageActual": 5.9,
+      "totalActual": 57,
+      "averageActual": 5.7,
       "fieldAverageActual": 1.37,
-      "uplift": 4.53
+      "uplift": 4.33
     },
     {
       "count": 20,
       "matchedPlayers": 20,
       "fieldPlayers": 691,
       "playersWithMinutes": 20,
-      "totalActual": 122,
-      "averageActual": 6.1,
+      "totalActual": 120,
+      "averageActual": 6,
       "fieldAverageActual": 1.37,
-      "uplift": 4.73
+      "uplift": 4.63
     },
     {
       "count": 50,
       "matchedPlayers": 50,
       "fieldPlayers": 691,
       "playersWithMinutes": 50,
-      "totalActual": 243,
-      "averageActual": 4.86,
+      "totalActual": 241,
+      "averageActual": 4.82,
       "fieldAverageActual": 1.37,
-      "uplift": 3.49
+      "uplift": 3.45
     }
   ],
   "topPickResultsNote": "This is selection signal from the frozen forecast pool, not a guaranteed squad result.",
@@ -96,17 +96,17 @@
     "DEF": {
       "count": 102,
       "mae": 2.209,
-      "rmse": 3.24,
-      "bias": 1.072,
-      "within1": 43.1,
+      "rmse": 3.262,
+      "bias": 1.112,
+      "within1": 44.1,
       "within2": 64.7,
       "within3": 69.6
     },
     "MID": {
       "count": 153,
-      "mae": 2.067,
-      "rmse": 3.58,
-      "bias": 1.399,
+      "mae": 2.047,
+      "rmse": 3.556,
+      "bias": 1.38,
       "within1": 48.4,
       "within2": 73.9,
       "within3": 83
@@ -388,30 +388,30 @@
     "modelVersion": "1.4.6",
     "overall": {
       "count": 691,
-      "mae": 1.059,
-      "rmse": 2.287,
-      "bias": 0.423,
-      "within1": 72.6,
+      "mae": 1.055,
+      "rmse": 2.283,
+      "bias": 0.424,
+      "within1": 72.8,
       "within2": 85.7,
       "within3": 89.6
     },
     "activeCohort": {
       "count": 307,
-      "mae": 2.1,
-      "rmse": 3.385,
-      "bias": 1.235,
-      "within1": 46.6,
+      "mae": 2.091,
+      "rmse": 3.379,
+      "bias": 1.238,
+      "within1": 46.9,
       "within2": 69.7,
       "within3": 76.5
     },
     "flatTwoBaseline": {
       "count": 307,
-      "mae": 2.121,
-      "rmse": 3.447,
-      "bias": 1.091,
-      "within1": 62.2,
+      "mae": 2.111,
+      "rmse": 3.439,
+      "bias": 1.094,
+      "within1": 62.5,
       "within2": 75.2,
-      "within3": 80.1
+      "within3": 79.8
     },
     "byPosition": {
       "GKP": {
@@ -426,17 +426,17 @@
       "DEF": {
         "count": 102,
         "mae": 2.209,
-        "rmse": 3.24,
-        "bias": 1.073,
-        "within1": 43.1,
+        "rmse": 3.262,
+        "bias": 1.113,
+        "within1": 44.1,
         "within2": 64.7,
         "within3": 69.6
       },
       "MID": {
         "count": 153,
-        "mae": 2.067,
-        "rmse": 3.58,
-        "bias": 1.399,
+        "mae": 2.047,
+        "rmse": 3.556,
+        "bias": 1.38,
         "within1": 48.4,
         "within2": 73.9,
         "within3": 83
@@ -457,30 +457,30 @@
         "matchedPlayers": 10,
         "fieldPlayers": 691,
         "playersWithMinutes": 10,
-        "totalActual": 59,
-        "averageActual": 5.9,
+        "totalActual": 57,
+        "averageActual": 5.7,
         "fieldAverageActual": 1.37,
-        "uplift": 4.53
+        "uplift": 4.33
       },
       {
         "count": 20,
         "matchedPlayers": 20,
         "fieldPlayers": 691,
         "playersWithMinutes": 20,
-        "totalActual": 122,
-        "averageActual": 6.1,
+        "totalActual": 120,
+        "averageActual": 6,
         "fieldAverageActual": 1.37,
-        "uplift": 4.73
+        "uplift": 4.63
       },
       {
         "count": 50,
         "matchedPlayers": 50,
         "fieldPlayers": 691,
         "playersWithMinutes": 50,
-        "totalActual": 243,
-        "averageActual": 4.86,
+        "totalActual": 241,
+        "averageActual": 4.82,
         "fieldAverageActual": 1.37,
-        "uplift": 3.49
+        "uplift": 3.45
       }
     ]
   }
